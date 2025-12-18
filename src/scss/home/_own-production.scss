@@ -1,0 +1,78 @@
+@use "../variables" as *;
+@use "../mixins/btn-row" as *;
+
+.own-production {
+  padding-top: clamp(3rem, 1.415rem + 6.76vw, 7.5rem);
+
+  &__title {
+    max-width: 387px;
+    color: $dark-2-500;
+    margin-bottom: clamp(1rem, 0.523rem + 2.04vw, 1.5rem);
+  }
+
+  &__text {
+    max-width: 787px;
+    margin-bottom: clamp(1.5rem, 0.62rem + 3.76vw, 4rem);
+  }
+
+  &__row {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  &__item {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 10px;
+    background-color: $dark-2-500;
+    padding: 24px;
+    overflow: hidden;
+
+    &::before {
+      position: absolute;
+      content: '';
+      top: 0;
+      right: 0;
+      width: 228px;
+      height: 228px;
+      background: url("/images/own-production/ruler.svg") no-repeat;
+      background-size: cover;
+      z-index: 0;
+    }
+  }
+
+  &__item-text {
+    position: relative;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 125%;
+    color: $dark-2-200;
+  }
+
+  &__item-bottom {
+    position: relative;
+  }
+
+  &__item-title {
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 120%;
+    letter-spacing: -0.02em;
+    color: $white;
+  }
+
+  &__item-btn {
+    transition: .2s;
+    @include btn-row-styles(215px, $dark-2-700);
+
+    &:hover {
+      opacity: .8;
+
+      span {
+        transform: rotate(45deg);
+      }
+    }
+  }
+}

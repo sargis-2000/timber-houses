@@ -1,0 +1,38 @@
+@use "../mixins/media" as *;
+@use "../variables" as *;
+
+.notification {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  background-color: $dark-2-950;
+  padding: 12px;
+
+  @include media(650px) {
+    display: none;
+  }
+
+  &__text {
+    flex: 1;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 125%;
+    margin: 0;
+    color: $dark-2-400;
+    text-align: center;
+
+    span {
+      color: $white;
+    }
+  }
+
+  &__btn {
+    background-color: transparent;
+    border: none;
+    padding: 0;
+
+    &:hover {
+      opacity: 0.7;
+    }
+  }
+}

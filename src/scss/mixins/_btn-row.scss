@@ -1,0 +1,24 @@
+@mixin btn-row-styles($max-width, $bg-color) {
+  max-width: $max-width;
+
+  button {
+    background-color: $bg-color;
+  }
+
+  span {
+    background-color: $bg-color;
+  }
+}
+
+@mixin btn-row-hover($bg-color) {
+  &:hover {
+    button {
+      background-color: $bg-color;
+    }
+
+    span {
+      background-color: $bg-color;
+      transform: rotate(45deg);
+    }
+  }
+}
