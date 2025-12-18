@@ -9,7 +9,7 @@
   <title>Главная</title>
   <link
     rel="stylesheet"
-    href="../dist/home/home.css"
+    href="dist/home/home.css"
   >
 </head>
 <body>
@@ -20,7 +20,7 @@
 
     <button class="notification__btn" type="button">
       <img
-        src="../images/notification/cross.svg"
+        src="images/notification/cross.svg"
         alt="cross"
         width="24"
         height="24"
@@ -33,7 +33,7 @@
       <div class="header__row">
         <a class="header__logo" href="#">
           <img
-            src="../images/header/logo.svg"
+            src="images/header/logo.svg"
             alt="logo"
             width="131"
             height="37"
@@ -84,7 +84,7 @@
 
             <button class="burger-btn" type="button">
               <img
-                src="../images/header/burger-icon.svg"
+                src="images/header/burger-icon.svg"
                 alt="burger-icon"
                 width="52"
                 height="14"
@@ -99,7 +99,7 @@
 
             <a class="header__tel-mob" href="tel:+78007008409">
               <img
-                src="../images/header/phone.svg"
+                src="images/header/phone.svg"
                 alt="phone"
                 width="24"
                 height="24"
@@ -225,7 +225,7 @@
     <section class="home-hero">
       <img
         class="home-hero__img"
-        src="../images/home-hero/img.jpg"
+        src="images/home-hero/img.jpg"
         alt="img"
         width="1920"
         height="740"
@@ -472,9 +472,9 @@
               </h3>
 
               <div class="btn-wrapper own-production__item-btn">
-                <button>
+                <a href="#">
                   Домокомплекты
-                </button>
+                </a>
 
                 <span>
                   <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -484,11 +484,60 @@
               </div>
             </div>
           </div>
+          
+          <div class="own-production__desc">
+            <p class="own-production__row-text">
+              Домокомплекты изготавливается нами из профилированного бруса хвойных пород дерева — сосна и ель 1-2 сорта. На заводе имеются сушильные камеры, в которых в короткий срок (до 1 недели) можно изготовить сухой проф брус. А производство домокомплектов происходит в сухом цеху.
+            </p>
+
+            <p class="own-production__row-text">
+              Готовится домокомплект по индивидуальному проекту, для готового или точно спланированного фундамента. Доставка и сборка возможна и нашими специалистами. Если заказать домокомплект для самостоятельной сборки, то у вас будут все необходимые чертежи и схемы для сборки
+            </p>
+
+            <img
+              class="own-production__desc-img"
+              src="/images/own-production/img.jpg"
+              alt="prod-img"
+              width="652"
+              height="500"
+            >
+          </div>
+        </div>
+
+        <div class="own-production__bottom">
+          <div class="own-production__bottom-card">
+            <div class="own-production__bottom-header">
+              <img
+                src="/images/own-production/img2.png"
+                alt="prod-img"
+                width="438"
+                height="298"
+              >
+
+              <button class="own-production__bottom-play-btn" type="button">
+                <img
+                  src="/images/own-production/play-icon.png"
+                  alt="play-icon"
+                  width="86"
+                  height="86"
+                >
+              </button>
+            </div>
+
+            <p class="own-production__bottom-text">
+              Проведем экскурсию по нашему
+              производству и построенным объектам
+            </p>
+          </div>
+
+          <button class="own-production__bottom-btn" type="button">
+            Записаться на экскурсию
+          </button>
         </div>
       </div>
     </section>
   </main>
 
-  <script src="./js/scripts.js"></script>
+  <script src="src/js/scripts.js"></script>
 </body>
 </html>

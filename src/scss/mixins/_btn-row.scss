@@ -1,8 +1,14 @@
-@mixin btn-row-styles($max-width, $bg-color) {
+@mixin btn-row-styles($max-width, $bg-color, $is-btn) {
   max-width: $max-width;
 
-  button {
-    background-color: $bg-color;
+  @if $is-btn {
+    button {
+      background-color: $bg-color;
+    }
+  } @else {
+    a {
+      background-color: $bg-color;
+    }
   }
 
   span {
@@ -10,10 +16,16 @@
   }
 }
 
-@mixin btn-row-hover($bg-color) {
+@mixin btn-row-hover($bg-color, $is-btn) {
   &:hover {
-    button {
-      background-color: $bg-color;
+    @if $is-btn {
+      button {
+        background-color: $bg-color;
+      }
+    } @else {
+      a {
+        background-color: $bg-color;
+      }
     }
 
     span {
