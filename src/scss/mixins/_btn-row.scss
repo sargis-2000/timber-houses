@@ -4,15 +4,19 @@
   @if $is-btn {
     button {
       background-color: $bg-color;
+      flex: 1;
+      text-align: left;
     }
   } @else {
     a {
       background-color: $bg-color;
+      flex: 1;
     }
   }
 
   span {
     background-color: $bg-color;
+    flex-shrink: 0;
   }
 }
 
@@ -32,5 +36,15 @@
       background-color: $bg-color;
       transform: rotate(45deg);
     }
+  }
+}
+
+@mixin btn-row-mobile() {
+  display: none;
+  width: 100%;
+  max-width: unset;
+
+  button, a, span {
+    border-radius: 0;
   }
 }

@@ -1,18 +1,42 @@
 @use "../variables" as *;
 @use "../mixins/btn-row" as *;
+@use "../mixins/btn-bg" as *;
+@use "../mixins/media" as *;
 
 .own-production {
   padding-top: clamp(3rem, 1.415rem + 6.76vw, 7.5rem);
+
+  .container {
+    @include media(1199px) {
+      padding-inline: 0;
+    }
+  }
 
   &__title {
     max-width: 387px;
     color: $dark-2-500;
     margin-bottom: clamp(1rem, 0.523rem + 2.04vw, 1.5rem);
+
+    @include media(1199px) {
+      max-width: unset;
+    }
+
+    @include media(767px) {
+      padding-inline: 15px;
+    }
   }
 
   &__text {
     max-width: 787px;
     margin-bottom: clamp(1.5rem, 0.62rem + 3.76vw, 4rem);
+
+    @include media(1199px) {
+      max-width: unset;
+    }
+
+    @include media(767px) {
+      padding-inline: 15px;
+    }
   }
 
   &__row {
@@ -20,6 +44,24 @@
     justify-content: space-between;
     align-items: start;
     gap: 18px;
+
+    @include media(1199px) {
+      align-items: unset;
+    }
+
+    @include media(767px) {
+      flex-direction: column;
+      gap: 24px;
+    }
+  }
+
+  &__row-start {
+    flex: 1;
+
+    @include media(1199px) {
+      display: flex;
+      flex-direction: column;
+    }
   }
 
   &__item {
@@ -45,6 +87,16 @@
       background: url("/images/own-production/ruler.svg") no-repeat;
       background-size: cover;
       z-index: 0;
+    }
+
+    @include media(1199px) {
+      max-width: unset;
+      margin-top: 32px;
+      min-height: unset;
+    }
+
+    @include media(767px) {
+      margin-top: 0;
     }
   }
 
@@ -88,6 +140,12 @@
     grid-template-columns: repeat(2, 1fr);
     gap: clamp(2rem, 0.857rem + 2.38vw, 3rem) 52px;
     flex: 1;
+
+    @include media(1199px) {
+      grid-template-columns: repeat(1, 1fr);
+      max-width: unset;
+      gap: 32px;
+    }
   }
 
   &__row-text {
@@ -95,10 +153,40 @@
     line-height: 125%;
     font-size: clamp(0.75rem, 0.607rem + 0.3vw, 0.875rem);
     margin-bottom: 0;
+
+    &:nth-child(1) {
+      @include media(1199px) {
+        display: none;
+      }
+
+      @include media(767px) {
+        display: block;
+      }
+    }
+
+    @include media(767px) {
+      padding-inline: 32px;
+    }
+  }
+
+  &__row-text--tablet {
+    display: none;
+
+    @include media(1199px) {
+      display: block !important;
+    }
+
+    @include media(767px) {
+      display: none !important;
+    }
   }
 
   &__desc-img {
     grid-column: span 2;
+
+    @include media(767px) {
+      grid-column: unset;
+    }
   }
 
   &__bottom {
@@ -107,6 +195,13 @@
     align-items: end;
     gap: 16px;
     margin-top: -46px;
+
+    @include media(1199px) {
+      margin-top: 24px;
+      flex-direction: column;
+      align-items: unset;
+      max-width: unset;
+    }
   }
 
   &__bottom-card {
@@ -148,6 +243,12 @@
     left: 50%;
     transform: translate(-50%, -50%);
     background-color: transparent;
+    padding: 0;
+
+    @include media(767px) {
+      width: 94px;
+      height: 94px;
+    }
   }
 
   &__bottom-btn {
@@ -155,12 +256,25 @@
     font-size: 14px;
     line-height: 125%;
     padding: 19px 24px;
-    border-radius: 100px;
-    background-color: $dark-2-500;
-    color: $white;
+    @include btn-bg($dark-2-500, $white, 100px);
+    @include btn-bg-hover($dark-2-700, $white, true);
 
-    &:hover {
-      background-color: $dark-2-700;
+    @include media(1199px) {
+      align-self: start;
+    }
+
+    @include media(767px) {
+      display: none;
+    }
+  }
+
+  &__bottom-btn-mobile {
+    @include btn-row-styles(unset, $dark-2-500, false);
+    @include btn-row-mobile();
+
+    @include media(767px) {
+      display: flex;
+      margin-top: 16px;
     }
   }
 }

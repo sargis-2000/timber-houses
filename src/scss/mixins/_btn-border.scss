@@ -1,0 +1,13 @@
+@mixin btn-border($border-color, $color, $radius) {
+  border: 1px solid $border-color;
+  color: $color;
+  border-radius: $radius;
+}
+
+@mixin btn-border-hover($bg-color, $color) {
+  &:hover {
+    border-color: $bg-color;
+    color: $color;
+    background-color: $bg-color;
+  }
+}

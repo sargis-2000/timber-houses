@@ -1,4 +1,5 @@
 @use "../mixins/media" as *;
+@use "../mixins/btn-row" as *;
 @use "../variables" as *;
 
 .home-hero {
@@ -78,56 +79,11 @@
   }
 
   &__btn-wrapper {
-    display: flex;
-    color: $white;
-    cursor: pointer;
-
+    @include btn-row-styles(232px, $dark-2-500, true);
+    @include btn-row-hover($dark-2-700, true);
     @include media(650px) {
-      width: 100%;
-    }
-
-    button {
-      padding: 19px 24px;
-      background-color: $dark-2-500;
-      border: none;
-      border-radius: 100px;
-      font-size: 14px;
-      font-weight: 500;
-      color: inherit;
-      transition: .2s;
-
-      @include media(650px) {
-        border-radius: 0;
-        flex: 1;
-        text-align: left;
-      }
-    }
-
-    span {
+      @include btn-row-mobile();
       display: flex;
-      justify-content: center;
-      align-items: center;
-      width: 56px;
-      border-radius: 100%;
-      background-color: $dark-2-500;
-      color: inherit;
-      transition: .2s;
-
-      @include media(650px) {
-        border-radius: 0;
-        width: 64px;
-      }
-    }
-
-    &:hover button,
-    &:hover span {
-      background-color: $dark-2-700;
-    }
-
-    &:hover span {
-      @media (min-width: 651px) {
-        transform: rotate(45deg);
-      }
     }
   }
 
