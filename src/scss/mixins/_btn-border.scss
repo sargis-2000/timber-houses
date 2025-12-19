@@ -2,6 +2,7 @@
   border: 1px solid $border-color;
   color: $color;
   border-radius: $radius;
+  background-color: transparent;
 }
 
 @mixin btn-border-hover($bg-color, $color) {

@@ -1,0 +1,121 @@
+@use "../variables" as *;
+@use "../mixins/media" as *;
+
+.profiles-produced {
+  padding-block: clamp(4rem, 8.33vw, 7.5rem);
+  overflow: hidden;
+
+  .container {
+    padding-inline: 0;
+  }
+
+  &__row {
+    display: flex;
+    justify-content: space-between;
+    align-self: start;
+    gap: 24px;
+    margin-bottom: 64px;
+    padding-inline: 15px;
+
+    @include media(1199px) {
+      flex-direction: column;
+      margin-bottom: 32px;
+    }
+
+    @include media(1199px) {
+      margin-bottom: 48px;
+    }
+  }
+
+  &__title {
+    flex: 1;
+    margin-bottom: 0;
+  }
+
+  &__text {
+    flex: 1;
+    font-size: clamp(1rem, 0.824rem + 0.75vw, 1.5rem);
+    margin-bottom: 0;
+  }
+
+  &__slider {
+    overflow: visible;
+    padding-inline: 15px;
+  }
+
+  &__slide {
+    width: 540px;
+    display: flex;
+    border: 1px solid $dark-2-100;
+    height: unset;
+
+    @include media(767px) {
+      flex-direction: column;
+      width: 240px;
+    }
+  }
+
+  &__img {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 207px;
+    background-color: $dark-2-50;
+    padding: 20px;
+    flex: 1;
+
+    @include media(767px) {
+      max-width: unset;
+      flex: unset;
+      padding: 38px;
+    }
+  }
+
+  &__desc {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 24px 16px;
+    flex: 1;
+
+    @include media(767px) {
+      padding: 16px;
+    }
+  }
+
+  &__desc-title {
+    font-weight: 500;
+    font-size: clamp(0.75rem, 0.511rem + 1.02vw, 1rem);
+    line-height: 125%;
+    letter-spacing: -0.02em;
+    color: $dark-2-500;
+    margin-bottom: 4px;
+  }
+
+  &__desc-options {
+    font-weight: 500;
+    font-size: clamp(0.75rem, 0.631rem + 0.51vw, 0.875rem);
+    line-height: 125%;
+    color: $dark-2-600;
+  }
+
+  &__desc-text {
+    font-weight: 500;
+    font-size: clamp(0.625rem, 0.506rem + 0.51vw, 0.75rem);
+    line-height: 125%;
+    color: $dark-2-700;
+    margin-bottom: 0;
+  }
+
+  &__price {
+    font-weight: 500;
+    font-size: clamp(0.625rem, 0.386rem + 1.02vw, 0.875rem);
+    line-height: 125%;
+    color: $dark-2-700;
+  }
+
+  @include media(767px) {
+    padding-bottom: 0;
+  }
+}

@@ -9,6 +9,10 @@
   <title>Главная</title>
   <link
     rel="stylesheet"
+    href="dist/swiper-bundle.min.css"
+  >
+  <link
+    rel="stylesheet"
     href="dist/home/home.css"
   >
 </head>
@@ -554,8 +558,120 @@
         </div>
       </div>
     </section>
+    
+    <section class="profiles-produced">
+      <div class="container">
+        <div class="profiles-produced__row">
+          <h2 class="section-title profiles-produced__title">
+            Выпускаемые профили
+          </h2>
+
+          <p class="section-text profiles-produced__text">
+            Высокотехнологичный строительный материал, незаменимый для современного домостроения из-за его прочностных характеристик и стабильности размеров, также ему присуща идеальная геометрия и высокое качество обработки поверхности.
+          </p>
+        </div>
+
+        <div class="profiles-produced__slider swiper">
+          <div class="swiper-wrapper">
+            <div class="profiles-produced__slide swiper-slide">
+              <div class="profiles-produced__img">
+                <img
+                  src="/images/profiles-produced/img.png"
+                  alt="slide-img"
+                  width="165"
+                  height="165"
+                >
+              </div>
+
+              <div class="profiles-produced__desc">
+                <div class="profiles-produced__desc-start">
+                  <h3 class="profiles-produced__desc-title">
+                    Финский профиль
+                  </h3>
+
+                  <span class="profiles-produced__desc-options">
+                    180, 140мм х 246, 204, 160мм
+                  </span>
+                </div>
+
+                <p class="profiles-produced__desc-text">
+                  Конструкция профиля практически плоская, обеспечивает качественное примыкание изделий друг к другу за счет большой площади опоры и легкий монтаж в любых условия.
+                </p>
+
+                <span class="profiles-produced__price">
+                  57 000,00 ₽
+                </span>
+              </div>
+            </div>
+
+            <div class="profiles-produced__slide swiper-slide">
+              <div class="profiles-produced__img">
+                <img
+                  src="/images/profiles-produced/img2.png"
+                  alt="slide-img"
+                  width="165"
+                  height="165"
+                >
+              </div>
+
+              <div class="profiles-produced__desc">
+                <div class="profiles-produced__desc-start">
+                  <h3 class="profiles-produced__desc-title">
+                    Немецкий профиль
+                  </h3>
+
+                  <span class="profiles-produced__desc-options">
+                    270мм х 246, 204мм
+                  </span>
+                </div>
+
+                <p class="profiles-produced__desc-text">
+                  Геометрия глубоких пазов и гребней профиля создаёт продольное соединение, непреодолимое для холода и ветра, обеспечивает комфортную укладку и плотное прилегание элементов конструкции.
+                </p>
+
+                <span class="profiles-produced__price">
+                  60 000,00 ₽
+                </span>
+              </div>
+            </div>
+
+            <div class="profiles-produced__slide swiper-slide">
+              <div class="profiles-produced__img">
+                <img
+                  src="/images/profiles-produced/img3.png"
+                  alt="slide-img"
+                  width="165"
+                  height="165"
+                >
+              </div>
+
+              <div class="profiles-produced__desc">
+                <div class="profiles-produced__desc-start">
+                  <h3 class="profiles-produced__desc-title">
+                    Конструкционная балка
+                  </h3>
+
+                  <span class="profiles-produced__desc-options">
+                    180, 140мм х 246, 204, 160мм
+                  </span>
+                </div>
+
+                <p class="profiles-produced__desc-text">
+                  Балка, срощенная при помощи клея по длине из высушенных и строганных целиковых ламелей хвойных пород древесины (ель, сосна), снимает внутреннее напряжение материала, избежать его деформации после монтажа.
+                </p>
+
+                <span class="profiles-produced__price">
+                  60 000,00 ₽
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 
-  <script src="src/js/scripts.js"></script>
+  <script src="src/js/swiper/swiper-bundle.min.js"></script>
+  <script src="src/js/main.js" type="module"></script>
 </body>
 </html>

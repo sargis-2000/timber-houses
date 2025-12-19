@@ -7,7 +7,7 @@
   padding-top: clamp(3rem, 1.415rem + 6.76vw, 7.5rem);
 
   .container {
-    @include media(1199px) {
+    @include media(767px) {
       padding-inline: 0;
     }
   }
@@ -97,6 +97,7 @@
 
     @include media(767px) {
       margin-top: 0;
+      margin-inline: 15px;
     }
   }
 
@@ -207,6 +208,12 @@
   &__bottom-card {
     background-color: $dark-2-50;
     padding: 8px;
+
+    @include media(767px) {
+      padding: 0;
+      background-color: transparent;
+      margin-inline: 16px;
+    }
   }
 
   &__bottom-header {
