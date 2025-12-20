@@ -9,6 +9,7 @@
 @use "./profiles-produced" as *;
 @use "./quality-wood" as *;
 @use "./project-type" as *;
+@use "./choice" as *;
 
 // Bootstrap 4 Grid System с кастомной шириной контейнера
 $container-max-widths: (

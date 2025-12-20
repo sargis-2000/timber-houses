@@ -1174,6 +1174,7 @@ input {
   display: flex;
   justify-content: center;
   align-items: center;
+  flex-shrink: 0;
   width: 56px;
   height: 56px;
   border-radius: 100%;
@@ -1196,6 +1197,102 @@ input {
 @media (max-width: 1199px) {
   .project-type {
     padding-bottom: 64px;
+  }
+}
+
+.choice {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #ffb300;
+  padding: 100px 40px;
+  overflow: hidden;
+}
+.choice__title {
+  position: relative;
+  z-index: 1;
+  font-size: clamp(2.25rem, 1.534rem + 3.05vw, 3rem);
+  margin-bottom: 16px;
+  text-align: center;
+}
+.choice__text {
+  position: relative;
+  z-index: 1;
+  max-width: 546px;
+  font-size: clamp(1rem, 0.523rem + 2.04vw, 1.5rem);
+  text-align: center;
+  margin-bottom: 32px;
+}
+.choice__btn-wrapper {
+  position: relative;
+  z-index: 1;
+  max-width: 220px;
+}
+.choice__btn-wrapper a {
+  background-color: #202020;
+  flex: 1;
+}
+.choice__btn-wrapper span {
+  background-color: #202020;
+  flex-shrink: 0;
+}
+.choice__btn-wrapper:hover a {
+  background-color: #4d4d4d;
+}
+.choice__btn-wrapper:hover span {
+  background-color: #4d4d4d;
+  transform: rotate(45deg);
+}
+@media (max-width: 767px) {
+  .choice__btn-wrapper {
+    display: none;
+    width: 100%;
+    max-width: unset;
+  }
+  .choice__btn-wrapper button, .choice__btn-wrapper a, .choice__btn-wrapper span {
+    border-radius: 0;
+  }
+  .choice__btn-wrapper {
+    display: flex;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+  }
+}
+.choice::before {
+  position: absolute;
+  content: "";
+  width: clamp(24.875rem, 18.613rem + 26.72vw, 31.438rem);
+  height: clamp(24.875rem, 18.613rem + 26.72vw, 31.438rem);
+  background: url("/images/common/star.svg") no-repeat;
+  background-size: cover;
+  left: calc(clamp(13.688rem, 10.527rem + 13.49vw, 17rem) * -1);
+}
+@media (max-width: 767px) {
+  .choice::before {
+    top: 18px;
+  }
+}
+.choice::after {
+  position: absolute;
+  content: "";
+  width: clamp(24.875rem, 18.613rem + 26.72vw, 31.438rem);
+  height: clamp(24.875rem, 18.613rem + 26.72vw, 31.438rem);
+  background: url("/images/common/star.svg") no-repeat;
+  background-size: cover;
+  right: -242px;
+  top: 110px;
+}
+@media (max-width: 767px) {
+  .choice::after {
+    display: none;
+  }
+}
+@media (max-width: 767px) {
+  .choice {
+    padding-bottom: clamp(13.125rem, 7.34rem + 24.68vw, 19.188rem);
   }
 }
 

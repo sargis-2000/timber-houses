@@ -1,0 +1,79 @@
+@use "../variables" as *;
+@use "../mixins/btn-row" as *;
+@use "../mixins/media" as *;
+
+.choice {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: $yellow-500;
+  padding: 100px 40px;
+  overflow: hidden;
+
+  &__title {
+    position: relative;
+    z-index: 1;
+    font-size: clamp(2.25rem, 1.534rem + 3.05vw, 3rem);
+    margin-bottom: 16px;
+    text-align: center;
+  }
+
+  &__text {
+    position: relative;
+    z-index: 1;
+    max-width: 546px;
+    font-size: clamp(1rem, 0.523rem + 2.04vw, 1.5rem);
+    text-align: center;
+    margin-bottom: 32px;
+  }
+
+  &__btn-wrapper {
+    position: relative;
+    z-index: 1;
+    @include btn-row-styles(220px, $dark-2-500, false);
+    @include btn-row-hover($dark-2-700, false);
+
+    @include media(767px) {
+      @include btn-row-mobile();
+      display: flex;
+      position: absolute;
+      bottom: 0;
+      left: 0;
+    }
+  }
+
+  &::before {
+    position: absolute;
+    content: '';
+    width: clamp(24.875rem, 18.613rem + 26.72vw, 31.438rem);
+    height: clamp(24.875rem, 18.613rem + 26.72vw, 31.438rem);
+    background: url("/images/common/star.svg") no-repeat;
+    background-size: cover;
+    left: calc(clamp(13.688rem, 10.527rem + 13.49vw, 17rem) * -1);
+
+    @include media(767px) {
+      top: 18px;
+    }
+  }
+
+  &::after {
+    position: absolute;
+    content: '';
+    width: clamp(24.875rem, 18.613rem + 26.72vw, 31.438rem);
+    height: clamp(24.875rem, 18.613rem + 26.72vw, 31.438rem);
+    background: url("/images/common/star.svg") no-repeat;
+    background-size: cover;
+    right: -242px;
+    top: 110px;
+
+    @include media(767px) {
+      display: none;
+    }
+  }
+
+  @include media(767px) {
+    padding-bottom: clamp(13.125rem, 7.34rem + 24.68vw, 19.188rem);
+  }
+}
