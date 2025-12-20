@@ -69,8 +69,8 @@ input {
 }
 
 .section-title {
-  font-size: clamp(1rem, 0.429rem + 1.19vw, 1.5rem);
-  font-weight: 600;
+  font-size: clamp(2.25rem, 1.393rem + 1.79vw, 3rem);
+  font-weight: 500;
   line-height: 105%;
   letter-spacing: -0.03em;
 }
@@ -638,7 +638,7 @@ input {
   }
 }
 .own-production__title {
-  max-width: 387px;
+  max-width: 763px;
   color: #202020;
   margin-bottom: clamp(1rem, 0.523rem + 2.04vw, 1.5rem);
 }
@@ -1053,7 +1053,7 @@ input {
 }
 
 .quality-wood__title {
-  max-width: 790px;
+  max-width: 728px;
   margin-bottom: clamp(1.5rem, -0.214rem + 3.57vw, 3rem);
 }
 @media (max-width: 767px) {
@@ -1115,6 +1115,87 @@ input {
 @media (max-width: 767px) {
   .quality-wood {
     padding-top: 64px;
+  }
+}
+
+.project-type {
+  padding-top: clamp(4rem, 8.33vw, 7.5rem);
+  padding-bottom: 60px;
+}
+.project-type__list {
+  display: flex;
+  align-items: flex-end;
+  gap: 16px;
+}
+@media (max-width: 1199px) {
+  .project-type__list {
+    align-items: unset;
+  }
+}
+@media (max-width: 767px) {
+  .project-type__list {
+    flex-direction: column;
+    gap: 43px;
+  }
+}
+.project-type__item {
+  position: relative;
+  flex: 1;
+  overflow: hidden;
+}
+.project-type__item img {
+  width: 100%;
+  transition: 0.2s;
+}
+@media (max-width: 1199px) {
+  .project-type__item img {
+    flex-grow: 1;
+  }
+}
+.project-type__item:hover span {
+  transform: rotate(45deg);
+}
+.project-type__item:hover img {
+  transform: scale(1.03);
+}
+@media (max-width: 1199px) {
+  .project-type__item {
+    display: flex;
+    flex-direction: column;
+  }
+}
+.project-type__item-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: clamp(1rem, -0.143rem + 2.38vw, 2rem);
+}
+.project-type__item-row span {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 100%;
+  background-color: #f2f2f2;
+  color: #202020;
+  transition: 0.2s;
+}
+.project-type__title {
+  margin-bottom: 0;
+}
+.project-type__link {
+  display: block;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+@media (max-width: 1199px) {
+  .project-type {
+    padding-bottom: 64px;
   }
 }
 

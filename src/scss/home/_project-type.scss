@@ -1,0 +1,80 @@
+@use "../mixins/btn-link-circle" as *;
+@use "../variables" as *;
+@use "../mixins/media" as *;
+
+.project-type {
+  padding-top: clamp(4rem, 8.33vw, 7.5rem);
+  padding-bottom: 60px;
+
+  &__list {
+    display: flex;
+    align-items: flex-end;
+    gap: 16px;
+
+    @include media(1199px) {
+      align-items: unset;
+    }
+
+    @include media(767px) {
+      flex-direction: column;
+      gap: 43px;
+    }
+  }
+
+  &__item {
+    position: relative;
+    flex: 1;
+    overflow: hidden;
+
+    img {
+      width: 100%;
+      transition: .2s;
+
+      @include media(1199px) {
+        flex-grow: 1;
+      }
+    }
+
+    &:hover span {
+      transform: rotate(45deg);
+    }
+
+    &:hover img {
+      transform: scale(1.03);
+    }
+
+    @include media(1199px) {
+      display: flex;
+      flex-direction: column;
+    }
+  }
+
+  &__item-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: clamp(1rem, -0.143rem + 2.38vw, 2rem);
+
+    span {
+      @include btn-link-circle($dark-2-50, $dark-2-500);
+    }
+  }
+
+  &__title {
+    margin-bottom: 0;
+  }
+
+  &__link {
+    display: block;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+  }
+
+  @include media(1199px) {
+    padding-bottom: 64px;
+  }
+}

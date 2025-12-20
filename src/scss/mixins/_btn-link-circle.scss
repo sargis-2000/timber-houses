@@ -1,0 +1,11 @@
+@mixin btn-link-circle($bg-color, $color) {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 100%;
+  background-color: $bg-color;
+  color: $color;
+  transition: .2s;
+}

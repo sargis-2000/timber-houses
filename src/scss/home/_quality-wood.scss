@@ -3,7 +3,7 @@
 
 .quality-wood {
   &__title {
-    max-width: 790px;
+    max-width: 728px;
     margin-bottom: clamp(1.5rem, -0.214rem + 3.57vw, 3rem);
 
     @include media(767px) {
