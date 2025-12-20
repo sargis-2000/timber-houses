@@ -349,13 +349,13 @@ input {
   flex-direction: column;
   justify-content: end;
   position: relative;
-  height: calc(100vh - 65px - 66px);
-  height: calc(100dvh - 65px - 66px);
+  min-height: calc(100vh - 65px - 66px);
+  min-height: calc(100dvh - 65px - 66px);
 }
 @media (max-width: 650px) {
   .home-hero {
-    height: calc(100vh - 65px);
-    height: calc(100dvh - 65px);
+    min-height: calc(100vh - 65px);
+    min-height: calc(100dvh - 65px);
   }
 }
 .home-hero__img {

@@ -7,12 +7,12 @@
   flex-direction: column;
   justify-content: end;
   position: relative;
-  height: calc(100vh - 65px - 66px);
-  height: calc(100dvh - 65px - 66px);
+  min-height: calc(100vh - 65px - 66px);
+  min-height: calc(100dvh - 65px - 66px);
 
   @include media(650px) {
-    height: calc(100vh - 65px);
-    height: calc(100dvh - 65px);
+    min-height: calc(100vh - 65px);
+    min-height: calc(100dvh - 65px);
   }
 
   &__img {
