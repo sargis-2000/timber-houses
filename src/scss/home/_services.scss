@@ -99,6 +99,10 @@
       &:nth-last-child(2) {
         border-bottom: 1px solid $dark-2-800;
       }
+
+      &::before {
+        display: none;
+      }
     }
   }
 
