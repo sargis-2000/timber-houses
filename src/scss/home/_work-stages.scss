@@ -1,0 +1,105 @@
+@use "../variables" as *;
+@use "../mixins/media" as *;
+
+.work-stages {
+  background-color: $dark-2-950;
+  padding-block: clamp(4rem, 0.66rem + 14.25vw, 7.5rem);
+
+  &__title {
+    font-size: clamp(2.25rem, 1.534rem + 3.05vw, 3rem);
+    color: $dark-50;
+    margin-bottom: clamp(2.188rem, 1.293rem + 3.82vw, 3.125rem);
+
+    @include media(767px) {
+      padding-inline: 15px;
+    }
+  }
+
+  .container {
+    @include media(767px) {
+      padding-inline: 0;
+    }
+  }
+
+  &__list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+
+    @include media(1199px) {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    @include media(767px) {
+      grid-template-columns: repeat(1, 1fr);
+    }
+  }
+
+  &__item {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: clamp(1.5rem, 0.357rem + 2.38vw, 2.5rem);
+    border-right: 2px solid $dark-2-900;
+
+    &:nth-child(1) {
+      padding-left: 0;
+    }
+
+    &:nth-child(-n + 3) {
+      border-bottom: 2px solid $dark-2-900;
+    }
+
+    &:nth-child(3n) {
+      border-right: 0;
+    }
+
+    &:nth-child(4n) {
+      padding-left: 0;
+    }
+
+    @include media(1199px) {
+      &:nth-child(2n + 1) {
+        border-right: 2px solid $dark-2-900;
+        padding-left: 0;
+      }
+
+      &:not(:nth-last-of-type(-n + 2)) {
+        border-bottom: 1px solid $dark-2-900;
+      }
+
+      &:nth-child(2n) {
+        padding-left: clamp(1.5rem, 0.357rem + 2.38vw, 2.5rem);
+        border-right: 0;
+      }
+    }
+
+    @include media(767px) {
+      border-right: 0 !important;
+      padding-inline: 15px !important;
+    }
+
+    span {
+      font-weight: 500;
+      font-size: clamp(0.75rem, 0.607rem + 0.3vw, 0.875rem);
+      line-height: 125%;
+      color: $dark-2-50;
+      margin-bottom: clamp(2rem, 0.429rem + 3.27vw, 3.375rem);
+    }
+
+    h3 {
+      font-weight: 500;
+      font-size: clamp(1.125rem, 0.696rem + 0.89vw, 1.5rem);
+      line-height: 120%;
+      letter-spacing: -0.02em;
+      color: $white;
+      margin-bottom: 8px;
+    }
+
+    p {
+      font-weight: 500;
+      font-size: clamp(0.75rem, 0.607rem + 0.3vw, 0.875rem);
+      line-height: 125%;
+      color: $dark-2-200;
+    }
+  }
+}
