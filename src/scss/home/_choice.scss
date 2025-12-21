@@ -1,5 +1,4 @@
 @use "../variables" as *;
-@use "../mixins/btn-row" as *;
 @use "../mixins/media" as *;
 
 .choice {
@@ -32,11 +31,8 @@
   &__btn-wrapper {
     position: relative;
     z-index: 1;
-    @include btn-row-styles(220px, $dark-2-500, false);
-    @include btn-row-hover($dark-2-700, false);
 
     @include media(767px) {
-      @include btn-row-mobile();
       display: flex;
       position: absolute;
       bottom: 0;

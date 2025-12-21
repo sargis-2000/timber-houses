@@ -82,7 +82,7 @@
               +7 800 700 84 09
             </a>
 
-            <button class="header__btn" type="button">
+            <button class="btn-border dark-500 header__btn" type="button">
               Рассчитать проект
             </button>
 
@@ -227,13 +227,25 @@
 
   <main>
     <section class="home-hero">
-      <img
-        class="home-hero__img"
-        src="images/home-hero/img.jpg"
-        alt="img"
-        width="1920"
-        height="740"
-      >
+      <picture>
+        <source
+          media="(max-width: 767px)"
+          srcset="/images/home-hero/img-tablet.jpg"
+        >
+
+        <source
+          media="(max-width: 1199px)"
+          srcset="/images/home-hero/img-tablet.jpg"
+        >
+        <img
+          src="images/home-hero/img.jpg"
+          alt="img"
+          width="1920"
+          height="740"
+          loading="lazy"
+        >
+      </picture>
+
       <div class="container">
         <div class="home-hero__content">
           <h1 class="home-hero__title">
@@ -241,7 +253,7 @@
             с гарантией на 25 лет
           </h1>
 
-          <div class="btn-wrapper home-hero__btn-wrapper">
+          <div class="btn-wrapper dark-500 home-hero__btn-wrapper is-mobile-btn">
             <button>
               Рассчитать проект
             </button>
@@ -271,7 +283,7 @@
                 <input type="tel" id="project-tel" placeholder="+7 (912) 713 03 40" required>
               </label>
 
-              <button type="submit">
+              <button class="btn-bg dark-500" type="submit">
                 Рассчитать проект
               </button>
             </form>
@@ -480,7 +492,7 @@
                   из клееного бруса
                 </h3>
 
-                <div class="btn-wrapper own-production__item-btn">
+                <div class="btn-wrapper dark-700 own-production__item-btn">
                   <a href="#">
                     Домокомплекты
                   </a>
@@ -504,34 +516,50 @@
               Готовится домокомплект по индивидуальному проекту, для готового или точно спланированного фундамента. Доставка и сборка возможна и нашими специалистами. Если заказать домокомплект для самостоятельной сборки, то у вас будут все необходимые чертежи и схемы для сборки
             </p>
 
-            <img
-              class="own-production__desc-img"
-              src="/images/own-production/img.jpg"
-              alt="prod-img"
-              width="652"
-              height="500"
-            >
+            <picture>
+              <source
+                media="(max-width: 767px)"
+                srcset="/images/own-production/img-mobile.jpg"
+              >
+              <source
+                media="(max-width: 1199px)"
+                srcset="/images/own-production/img-tablet.jpg"
+              >
+              <img
+                src="/images/own-production/img.jpg"
+                alt="prod-img"
+                width="652"
+                height="500"
+                loading="lazy"
+              >
+            </picture>
           </div>
         </div>
 
         <div class="own-production__bottom">
           <div class="own-production__bottom-card">
             <div class="own-production__bottom-header">
-              <img
-                src="/images/own-production/img2.png"
-                alt="prod-img"
-                width="438"
-                height="298"
-              >
-
-              <button class="own-production__bottom-play-btn" type="button">
-                <img
-                  src="/images/own-production/play-icon.png"
-                  alt="play-icon"
-                  width="86"
-                  height="86"
+              <picture>
+                <source
+                  media="(max-width: 767px)"
+                  srcset="/images/own-production/img2-mobile.jpg"
                 >
-              </button>
+
+                <source
+                  media="(max-width: 1199px)"
+                  srcset="/images/own-production/img2-tablet.jpg"
+                >
+
+                <img
+                  src="/images/own-production/img2.png"
+                  alt="prod-img"
+                  width="438"
+                  height="298"
+                  loading="lazy"
+                >
+              </picture>
+
+              <button class="own-production__bottom-play-btn" type="button"></button>
             </div>
 
             <p class="own-production__bottom-text">
@@ -540,12 +568,12 @@
             </p>
           </div>
 
-          <a class="own-production__bottom-btn" href="#">
+          <a class="btn-bg dark-500 own-production__bottom-btn" href="#">
             Записаться на экскурсию
           </a>
         </div>
 
-        <div class="btn-wrapper own-production__bottom-btn-mobile">
+        <div class="btn-wrapper dark-500 is-mobile-btn own-production__bottom-btn-mobile">
           <a href="#">
             Записаться на экскурсию
           </a>
@@ -575,12 +603,23 @@
           <div class="swiper-wrapper">
             <div class="profiles-produced__slide swiper-slide">
               <div class="profiles-produced__img">
-                <img
-                  src="/images/profiles-produced/img.png"
-                  alt="slide-img"
-                  width="165"
-                  height="165"
-                >
+                <picture>
+                  <source
+                    media="(max-width: 767px)"
+                    srcset="/images/profiles-produced/img.png"
+                  >
+                  <source
+                    media="(max-width: 1199px)"
+                    srcset="/images/profiles-produced/img.png"
+                  >
+                  <img
+                    src="/images/profiles-produced/img.png"
+                    alt="slide-img"
+                    width="165"
+                    height="165"
+                    loading="lazy"
+                  >
+                </picture>
               </div>
 
               <div class="profiles-produced__desc">
@@ -606,12 +645,23 @@
 
             <div class="profiles-produced__slide swiper-slide">
               <div class="profiles-produced__img">
-                <img
-                  src="/images/profiles-produced/img2.png"
-                  alt="slide-img"
-                  width="165"
-                  height="165"
-                >
+                <picture>
+                  <source
+                    media="(max-width: 767px)"
+                    srcset="/images/profiles-produced/img2.png"
+                  >
+                  <source
+                    media="(max-width: 1199px)"
+                    srcset="/images/profiles-produced/img2.png"
+                  >
+                  <img
+                    src="/images/profiles-produced/img2.png"
+                    alt="slide-img"
+                    width="165"
+                    height="165"
+                    loading="lazy"
+                  >
+                </picture>
               </div>
 
               <div class="profiles-produced__desc">
@@ -637,12 +687,23 @@
 
             <div class="profiles-produced__slide swiper-slide">
               <div class="profiles-produced__img">
-                <img
-                  src="/images/profiles-produced/img3.png"
-                  alt="slide-img"
-                  width="165"
-                  height="165"
-                >
+                <picture>
+                  <source
+                    media="(max-width: 767px)"
+                    srcset="/images/profiles-produced/img3.png"
+                  >
+                  <source
+                    media="(max-width: 1199px)"
+                    srcset="/images/profiles-produced/img3.png"
+                  >
+                  <img
+                    src="/images/profiles-produced/img3.png"
+                    alt="slide-img"
+                    width="165"
+                    height="165"
+                    loading="lazy"
+                  >
+                </picture>
               </div>
 
               <div class="profiles-produced__desc">
@@ -678,12 +739,23 @@
         </h2>
 
         <div class="quality-wood__content">
-          <img
-            src="/images/quality-wood/img.jpg"
-            alt="img"
-            width="1320"
-            height="600"
-          >
+          <picture>
+            <source
+              media="(max-width: 767px)"
+              srcset="/images/quality-wood/img-mobile.jpg"
+            >
+            <source
+              media="(max-width: 1199px)"
+              srcset="/images/quality-wood/img-tablet.jpg"
+            >
+            <img
+              src="/images/quality-wood/img.jpg"
+              alt="img"
+              width="1320"
+              height="600"
+              loading="lazy"
+            >
+          </picture>
 
           <ol class="quality-wood__list">
             <li class="quality-wood__item">
@@ -756,19 +828,30 @@
                 Жилые дома
               </h2>
 
-              <span>
+              <span class="btn-link-circle dark-50">
                 <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
                   <path d="M10.9996 10H20.5856L7.51465 23.071L8.92865 24.485L21.9996 11.414V21H23.9996V8H10.9996V10Z" fill="currentColor" />
                 </svg>
               </span>
             </div>
 
-            <img
-              src="/images/project-type/img.jpg"
-              alt="type-img"
-              width="652"
-              height="712"
-            >
+            <picture>
+              <source
+                media="(max-width: 767px)"
+                srcset="/images/project-type/img-mobile.jpg"
+              >
+              <source
+                media="(max-width: 1199px)"
+                srcset="/images/project-type/img-tablet.jpg"
+              >
+              <img
+                src="/images/project-type/img.jpg"
+                alt="type-img"
+                width="652"
+                height="712"
+                loading="lazy"
+              >
+            </picture>
           </li>
 
           <li class="project-type__item">
@@ -778,19 +861,30 @@
                 Бани
               </h2>
 
-              <span>
+              <span class="btn-link-circle dark-50">
                 <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
                   <path d="M10.9996 10H20.5856L7.51465 23.071L8.92865 24.485L21.9996 11.414V21H23.9996V8H10.9996V10Z" fill="currentColor" />
                 </svg>
               </span>
             </div>
 
-            <img
-              src="/images/project-type/img2.jpg"
-              alt="type-img"
-              width="652"
-              height="533"
-            >
+            <picture>
+              <source
+                media="(max-width: 767px)"
+                srcset="/images/project-type/img2-mobile.jpg"
+              >
+              <source
+                media="(max-width: 1199px)"
+                srcset="/images/project-type/img2-tablet.jpg"
+              >
+              <img
+                src="/images/project-type/img2.jpg"
+                alt="type-img"
+                width="652"
+                height="533"
+                loading="lazy"
+              >
+            </picture>
           </li>
         </ul>
       </div>
@@ -805,7 +899,7 @@
         Учтем потребности к вашему будущему дому. Мы открыты к общению
       </p>
 
-      <div class="btn-wrapper choice__btn-wrapper">
+      <div class="btn-wrapper dark-500 is-mobile-btn choice__btn-wrapper">
         <a href="#">
           Обсудить проект
         </a>
@@ -835,16 +929,16 @@
               >
 
               <img
-                class="services__list-img"
                 src="/images/services-home/img.jpg"
                 alt="services-img"
                 width="220"
                 height="517"
+                loading="lazy"
               >
             </picture>
 
             <div class="services__list-content">
-              <span class="services__list-circle">
+              <span class="btn-link-circle dark-500 services__list-circle">
                 <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
                   <path d="M10.9999 10H20.5859L7.51489 23.071L8.92889 24.485L21.9999 11.414V21H23.9999V8H10.9999V10Z" fill="currentColor" />
                 </svg>
@@ -873,16 +967,16 @@
               >
 
               <img
-                class="services__list-img"
                 src="/images/services-home/img.jpg"
                 alt="services-img"
                 width="220"
                 height="517"
+                loading="lazy"
               >
             </picture>
 
             <div class="services__list-content">
-              <span class="services__list-circle">
+              <span class="btn-link-circle dark-500 services__list-circle">
                 <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
                   <path d="M10.9999 10H20.5859L7.51489 23.071L8.92889 24.485L21.9999 11.414V21H23.9999V8H10.9999V10Z" fill="currentColor" />
                 </svg>
@@ -911,16 +1005,16 @@
               >
 
               <img
-                class="services__list-img"
                 src="/images/services-home/img.jpg"
                 alt="services-img"
                 width="220"
                 height="517"
+                loading="lazy"
               >
             </picture>
 
             <div class="services__list-content">
-              <span class="services__list-circle">
+              <span class="btn-link-circle dark-500 services__list-circle">
                 <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
                   <path d="M10.9999 10H20.5859L7.51489 23.071L8.92889 24.485L21.9999 11.414V21H23.9999V8H10.9999V10Z" fill="currentColor" />
                 </svg>
@@ -948,16 +1042,16 @@
               >
 
               <img
-                class="services__list-img"
                 src="/images/services-home/img.jpg"
                 alt="services-img"
                 width="220"
                 height="517"
+                loading="lazy"
               >
             </picture>
 
             <div class="services__list-content">
-              <span class="services__list-circle">
+              <span class="btn-link-circle dark-500 services__list-circle">
                 <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
                   <path d="M10.9999 10H20.5859L7.51489 23.071L8.92889 24.485L21.9999 11.414V21H23.9999V8H10.9999V10Z" fill="currentColor" />
                 </svg>
@@ -985,16 +1079,16 @@
               >
 
               <img
-                class="services__list-img"
                 src="/images/services-home/img.jpg"
                 alt="services-img"
                 width="220"
                 height="517"
+                loading="lazy"
               >
             </picture>
 
             <div class="services__list-content">
-              <span class="services__list-circle">
+              <span class="btn-link-circle dark-500 services__list-circle">
                 <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
                   <path d="M10.9999 10H20.5859L7.51489 23.071L8.92889 24.485L21.9999 11.414V21H23.9999V8H10.9999V10Z" fill="currentColor" />
                 </svg>
@@ -1023,16 +1117,16 @@
               >
 
               <img
-                class="services__list-img"
                 src="/images/services-home/img.jpg"
                 alt="services-img"
                 width="220"
                 height="517"
+                loading="lazy"
               >
             </picture>
 
             <div class="services__list-content">
-              <span class="services__list-circle">
+              <span class="btn-link-circle dark-500 services__list-circle">
                 <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
                   <path d="M10.9999 10H20.5859L7.51489 23.071L8.92889 24.485L21.9999 11.414V21H23.9999V8H10.9999V10Z" fill="currentColor" />
                 </svg>
@@ -1061,12 +1155,23 @@
 
         <ul class="benefits__list list-unstyled">
           <li class="benefits__list-item">
-            <img
-              src="/images/benefits-home/icon.svg"
-              alt="icon"
-              width="40"
-              height="40"
-            >
+            <picture>
+              <source
+                media="(max-width: 767px)"
+                srcset="/images/benefits-home/icon.svg"
+              >
+              <source
+                media="(max-width: 1199px)"
+                srcset="/images/benefits-home/icon.svg"
+              >
+              <img
+                src="/images/benefits-home/icon.svg"
+                alt="icon"
+                width="40"
+                height="40"
+                loading="lazy"
+              >
+            </picture>
 
             <p class="benefits__list-text">
               Индивидуальное проектирование
@@ -1074,12 +1179,23 @@
           </li>
 
           <li class="benefits__list-item">
-            <img
-              src="/images/benefits-home/icon2.svg"
-              alt="icon"
-              width="40"
-              height="40"
-            >
+            <picture>
+              <source
+                media="(max-width: 767px)"
+                srcset="/images/benefits-home/icon2.svg"
+              >
+              <source
+                media="(max-width: 1199px)"
+                srcset="/images/benefits-home/icon2.svg"
+              >
+              <img
+                src="/images/benefits-home/icon2.svg"
+                alt="icon"
+                width="40"
+                height="40"
+                loading="lazy"
+              >
+            </picture>
 
             <p class="benefits__list-text">
               Строительство
@@ -1088,12 +1204,23 @@
           </li>
 
           <li class="benefits__list-item">
-            <img
-              src="/images/benefits-home/icon3.svg"
-              alt="icon"
-              width="40"
-              height="40"
-            >
+            <picture>
+              <source
+                media="(max-width: 767px)"
+                srcset="/images/benefits-home/icon3.svg"
+              >
+              <source
+                media="(max-width: 1199px)"
+                srcset="/images/benefits-home/icon3.svg"
+              >
+              <img
+                src="/images/benefits-home/icon3.svg"
+                alt="icon"
+                width="40"
+                height="40"
+                loading="lazy"
+              >
+            </picture>
 
             <p class="benefits__list-text">
               Открытая
@@ -1102,12 +1229,23 @@
           </li>
 
           <li class="benefits__list-item">
-            <img
-              src="/images/benefits-home/icon4.svg"
-              alt="icon"
-              width="40"
-              height="40"
-            >
+            <picture>
+              <source
+                media="(max-width: 767px)"
+                srcset="/images/benefits-home/icon4.svg"
+              >
+              <source
+                media="(max-width: 1199px)"
+                srcset="/images/benefits-home/icon4.svg"
+              >
+              <img
+                src="/images/benefits-home/icon4.svg"
+                alt="icon"
+                width="40"
+                height="40"
+                loading="lazy"
+              >
+            </picture>
 
             <p class="benefits__list-text">
               Эксклюзивное
@@ -1126,13 +1264,24 @@
         </h2>
 
         <div class="about__content">
-          <img
-            class="about__img"
-            src="/images/home-about/img.jpg"
-            alt="about-img"
-            width="429"
-            height="500"
-          >
+          <picture>
+            <source
+              media="(max-width: 767px)"
+              srcset="/images/home-about/img-mobile.jpg"
+            >
+            <source
+              media="(max-width: 1199px)"
+              srcset="/images/home-about/img-tablet.jpg"
+            >
+            <img
+              class="about__img"
+              src="/images/home-about/img.jpg"
+              alt="about-img"
+              width="429"
+              height="500"
+              loading="lazy"
+            >
+          </picture>
 
           <div class="about__items">
             <dl class="about__list">
@@ -1179,7 +1328,7 @@
               </div>
             </dl>
 
-            <div class="btn-wrapper about__btn-wrapper">
+            <div class="btn-wrapper dark-500 is-mobile-btn about__btn-wrapper">
               <a href="#">
                 О компании
               </a>
@@ -1194,6 +1343,25 @@
         </div>
       </div>
     </section>
+
+    <div class="projects-slider swiper">
+      <div class="swiper-wrapper">
+        <div class="projects-slider__slide swiper-slide">
+          <img
+            src="/images/home-projects/img.jpg"
+            alt="project-img"
+            width="1920"
+            height="720"
+          >
+        </div>
+      </div>
+
+      <div class="container">
+        <h2>
+          Проект Васко
+        </h2>
+      </div>
+    </div>
   </main>
 
   <script src="src/js/swiper/swiper-bundle.min.js"></script>

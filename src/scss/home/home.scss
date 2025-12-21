@@ -1,3 +1,4 @@
+@use "../reset" as *;
 @use "../variables" as *;
 @use "../mixins/media" as *;
 @use "../fonts" as *;
@@ -13,28 +14,3 @@
 @use "./services" as *;
 @use "./benefits" as *;
 @use "./about" as *;
-
-// Bootstrap 4 Grid System с кастомной шириной контейнера
-$container-max-widths: (
-  sm: 570px,
-  md: 750px,
-  lg: 990px,
-  xl: 1350px
-);
-
-@import "../../../node_modules/bootstrap/scss/functions";
-@import "../../../node_modules/bootstrap/scss/variables";
-@import "../../../node_modules/bootstrap/scss/mixins";
-@import "../../../node_modules/bootstrap/scss/reboot";
-@import "../../../node_modules/bootstrap/scss/grid";
-@import "../../../node_modules/bootstrap/scss/utilities/display";
-@import "../../../node_modules/bootstrap/scss/utilities/flex";
-@import "../../../node_modules/bootstrap/scss/utilities/spacing";
-@import "../../../node_modules/bootstrap/scss/utilities/text";
-
-// Сбрасываем стили списков
-.list-unstyled {
-  padding-left: 0;
-  list-style: none;
-  margin-bottom: 0;
-}

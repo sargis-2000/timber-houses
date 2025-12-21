@@ -3,9 +3,6 @@
     "scss": "sass --quiet src/scss/home/home.scss dist/home.css",
     "scss:watch": "sass --quiet --watch src/scss:dist"
   },
-  "dependencies": {
-    "bootstrap": "^4.6.2"
-  },
   "devDependencies": {
     "sass": "^1.96.0"
   }

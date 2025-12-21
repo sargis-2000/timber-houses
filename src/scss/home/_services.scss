@@ -1,5 +1,4 @@
 @use "../variables" as *;
-@use "../mixins/btn-link-circle" as *;
 @use "../mixins/media" as *;
 
 .services {
@@ -53,6 +52,17 @@
       opacity: 0;
     }
 
+    img {
+      width: 100%;
+      transition: .2s;
+      opacity: 0;
+      object-fit: cover;
+
+      @include media(767px) {
+        display: none;
+      }
+    }
+
     &:last-child {
       border-right: 0;
     }
@@ -61,7 +71,7 @@
       opacity: 1;
     }
 
-    &:hover .services__list-img {
+    &:hover img {
       opacity: unset;
     }
 
@@ -104,21 +114,6 @@
         display: none;
       }
     }
-  }
-
-  &__list-img {
-    width: 100%;
-    transition: .2s;
-    opacity: 0;
-    object-fit: cover;
-
-    @include media(767px) {
-      display: none;
-    }
-  }
-
-  &__list-circle {
-    @include btn-link-circle($dark-2-500, $white);
   }
 
   &__list-content {

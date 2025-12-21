@@ -1,5 +1,4 @@
 @use "../mixins/media" as *;
-@use "../mixins/btn-border" as *;
 @use "../variables" as *;
 
 .header {
@@ -80,11 +79,6 @@
 
   &__btn {
     padding: 16px;
-    font-size: 14px;
-    font-weight: 500;
-    line-height: 125%;
-    @include btn-border($dark-2-500, $dark-2-500, 50px);
-    @include btn-border-hover($dark-2-500, $white);
 
     @include media(650px) {
       display: none;

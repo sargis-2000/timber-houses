@@ -1,5 +1,4 @@
 @use "../mixins/media" as *;
-@use "../mixins/btn-row" as *;
 @use "../variables" as *;
 
 .home-hero {
@@ -15,7 +14,7 @@
     min-height: calc(100dvh - 65px);
   }
 
-  &__img {
+  img {
     position: absolute;
     top: 0;
     left: 0;
@@ -43,7 +42,7 @@
     position: relative;
     z-index: 1;
 
-    @include media(650px) {
+    @include media(767px) {
       padding: 0;
     }
   }
@@ -60,7 +59,7 @@
       align-items: flex-start;
     }
 
-    @include media(650px) {
+    @include media(767px) {
       padding-bottom: 0;
     }
   }
@@ -73,18 +72,13 @@
     flex: 1;
     line-height: 1;
 
-    @include media(650px) {
+    @include media(767px) {
       padding-inline: 16px;
     }
   }
 
   &__btn-wrapper {
-    @include btn-row-styles(232px, $dark-2-500, true);
-    @include btn-row-hover($dark-2-700, true);
-    @include media(650px) {
-      @include btn-row-mobile();
-      display: flex;
-    }
+    max-width: 232px;
   }
 
   &__modal {

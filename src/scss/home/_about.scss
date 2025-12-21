@@ -1,12 +1,13 @@
 @use "../variables" as *;
-@use "../mixins/btn-row" as *;
 @use "../mixins/media" as *;
 
 .about {
   padding-block: clamp(4rem, 8.33vw, 7.5rem);
 
   .container {
-    padding-inline: 0;
+    @include media(767px) {
+      padding-inline: 0;
+    }
   }
 
   &__title {
@@ -96,12 +97,7 @@
   }
 
   &__btn-wrapper {
-    @include btn-row-styles(184px, $dark-2-500, false);
-    @include btn-row-hover($dark-2-700, false);
-    @include media(767px) {
-      @include btn-row-mobile();
-    }
-    display: flex;
+    max-width: 184px;
   }
 
   @include media(767px) {
