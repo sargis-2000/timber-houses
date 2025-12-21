@@ -1,0 +1,180 @@
+@use "../variables" as *;
+@use "../mixins/media" as *;
+
+.design {
+  padding-block: clamp(4rem, 8.33vw, 7.5rem);
+
+  .container {
+    @include media(767px) {
+      padding-inline: 0;
+    }
+  }
+
+  &__title {
+    max-width: 956px;
+    margin-bottom: clamp(1.5rem, -1.357rem + 5.95vw, 4rem);
+
+    @include media(767px) {
+      padding-inline: 15px;
+    }
+  }
+
+  &__content {
+    display: flex;
+    gap: 16px;
+
+    @include media(1199px) {
+      flex-direction: column;
+    }
+  }
+
+  &__slider {
+    margin: 0;
+    flex: 1;
+    max-height: 528px;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    @include media(767px) {
+      margin-inline: 15px;
+    }
+  }
+
+  &__items {
+    max-width: 429px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 10px;
+    flex: 1;
+
+    @include media(1199px) {
+      max-width: unset;
+      gap: 0;
+    }
+  }
+
+  &__btns {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+    li {
+      @include media(767px) {
+        flex-shrink: 0;
+      }
+    }
+
+    @include media(1199px) {
+      flex-direction: row;
+      gap: 24px;
+    }
+
+    @include media(767px) {
+      overflow-y: auto;
+      padding-inline: 15px;
+    }
+  }
+
+  &__btns-btn {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-weight: 500;
+    font-size: clamp(1.125rem, 0.696rem + 0.89vw, 1.5rem);
+    line-height: 120%;
+    letter-spacing: -0.02em;
+    color: $dark-2-400;
+
+    &:hover {
+      color: $dark-2-500;
+      opacity: 1;
+    }
+
+    &:hover svg {
+      opacity: 1;
+    }
+
+    svg {
+      transition: .2s;
+      opacity: 0;
+
+      @include media(1199px) {
+        display: none;
+      }
+    }
+  }
+
+  &__btns-btn--active {
+    color: $dark-2-500;
+
+    svg {
+      opacity: 1;
+    }
+  }
+
+  &__text {
+    max-width: 289px;
+    font-size: clamp(0.75rem, 0.607rem + 0.3vw, 0.875rem);
+    margin-bottom: 24px;
+
+    @include media(1199px) {
+      display: none;
+    }
+  }
+
+  &__text--mobile {
+    @include media(1199px) {
+      max-width: 350px;
+      display: block;
+      margin-bottom: 0;
+    }
+
+    @include media(767px) {
+      max-width: unset;
+      padding-inline: 15px;
+    }
+  }
+
+  &__btn-wrapper {
+    max-width: 232px;
+
+    @include media(1199px) {
+      display: none;
+    }
+  }
+
+  &__btn-wrapper--mobile {
+    @include media(1199px) {
+      display: flex;
+    }
+  }
+
+  &__bottom {
+    display: none;
+
+    @include media(1199px) {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+
+    @include media(767px) {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+  }
+
+  @include media(1199px) {
+    padding-bottom: 16px;
+  }
+
+  @include media(767px) {
+    padding-bottom: 0;
+  }
+}
