@@ -1464,6 +1464,53 @@ input {
   }
 }
 
+.benefits {
+  padding-top: clamp(4rem, 8.33vw, 7.5rem);
+}
+.benefits__title {
+  margin-bottom: clamp(2rem, -0.286rem + 4.76vw, 4rem);
+}
+.benefits__list {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+@media (max-width: 767px) {
+  .benefits__list {
+    grid-template-columns: repeat(1, 1fr);
+  }
+}
+.benefits__list-item {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding-inline: 16px;
+  gap: clamp(2rem, 0.092rem + 8.14vw, 4rem);
+}
+@media (max-width: 767px) {
+  .benefits__list-item {
+    flex-direction: row;
+    justify-content: unset;
+    align-items: center;
+    padding: 24px;
+    border-bottom: 1px solid #e6e6e6;
+  }
+}
+.benefits__list-item:not(:last-child) {
+  border-right: 1px solid #e6e6e6;
+}
+@media (max-width: 767px) {
+  .benefits__list-item:not(:last-child) {
+    border-right: 0;
+  }
+}
+.benefits__list-text {
+  font-weight: 500;
+  font-size: clamp(1.125rem, 0.696rem + 0.89vw, 1.5rem);
+  line-height: 120%;
+  letter-spacing: -0.02em;
+  margin-bottom: 0;
+}
+
 *,
 *::before,
 *::after {
