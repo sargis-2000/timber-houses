@@ -12,6 +12,7 @@
 @use "./choice" as *;
 @use "./services" as *;
 @use "./benefits" as *;
+@use "./about" as *;
 
 // Bootstrap 4 Grid System с кастомной шириной контейнера
 $container-max-widths: (

@@ -4,8 +4,18 @@
 .benefits {
   padding-top: clamp(4rem, 8.33vw, 7.5rem);
 
+  .container {
+    @include media(767px) {
+      padding-inline: 0;
+    }
+  }
+
   &__title {
     margin-bottom: clamp(2rem, -0.286rem + 4.76vw, 4rem);
+
+    @include media(767px) {
+      padding-inline: 15px;
+    }
   }
 
   &__list {

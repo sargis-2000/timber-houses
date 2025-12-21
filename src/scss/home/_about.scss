@@ -1,0 +1,110 @@
+@use "../variables" as *;
+@use "../mixins/btn-row" as *;
+@use "../mixins/media" as *;
+
+.about {
+  padding-block: clamp(4rem, 8.33vw, 7.5rem);
+
+  .container {
+    padding-inline: 0;
+  }
+
+  &__title {
+    max-width: 698px;
+    margin-bottom: clamp(2rem, -0.286rem + 4.76vw, 4rem);
+
+    @include media(767px) {
+      padding-inline: 15px;
+    }
+  }
+
+  &__img {
+    width: 100%;
+    flex: 1;
+    max-width: 429px;
+
+    @include media(767px) {
+      max-width: unset;
+      padding-inline: 15px;
+    }
+  }
+
+  &__content {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+
+    @include media(767px) {
+      flex-direction: column;
+    }
+
+    @include media(767px) {
+      gap: 32px;
+    }
+  }
+
+  &__items {
+    max-width: 652px;
+    flex: 1;
+
+    @include media(767px) {
+      max-width: unset;
+    }
+  }
+
+  &__list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 32px 16px;
+    margin-bottom: clamp(2rem, -1.429rem + 7.14vw, 5rem);
+
+    @include media(1199px) {
+      grid-template-columns: repeat(1, 1fr);
+      gap: 16px;
+    }
+
+    @include media(767px) {
+      gap: 24px;
+      padding-inline: 15px;
+      margin-bottom: clamp(1.5rem, 1.023rem + 2.04vw, 2rem);
+    }
+  }
+
+  &__list-title {
+    font-weight: 500;
+    font-size: clamp(1.5rem, 0.357rem + 2.38vw, 2.5rem);
+    letter-spacing: -0.02em;
+    color: $dark-2-500;
+    margin-bottom: 16px;
+
+    @include media(1199px) {
+      margin-bottom: 0;
+    }
+
+    @include media(767px) {
+      margin-bottom: 16px;
+    }
+  }
+
+  &__list-text {
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 125%;
+    letter-spacing: 0.02em;
+    color: $dark-2-600;
+    margin-bottom: 0;
+  }
+
+  &__btn-wrapper {
+    @include btn-row-styles(184px, $dark-2-500, false);
+    @include btn-row-hover($dark-2-700, false);
+    @include media(767px) {
+      @include btn-row-mobile();
+    }
+    display: flex;
+  }
+
+  @include media(767px) {
+    padding-bottom: 0;
+  }
+}
