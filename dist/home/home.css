@@ -2494,4 +2494,126 @@ input {
   }
 }
 
+.advantages {
+  padding-block: clamp(4rem, 8.33vw, 7.5rem);
+  background-color: #0e0c0c;
+}
+@media (max-width: 1440px) {
+  .advantages .container {
+    padding-inline: 0;
+    max-width: unset;
+  }
+}
+.advantages__title {
+  max-width: 816px;
+  color: #fff;
+  margin-bottom: clamp(1.5rem, 0.069rem + 6.11vw, 3rem);
+}
+@media (max-width: 1440px) {
+  .advantages__title {
+    padding-inline: 60px;
+  }
+}
+@media (max-width: 1199px) {
+  .advantages__title {
+    padding-inline: 24px;
+  }
+}
+@media (max-width: 1199px) {
+  .advantages__title {
+    padding-inline: 15px;
+  }
+}
+.advantages__list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+@media (max-width: 1199px) {
+  .advantages__list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 767px) {
+  .advantages__list {
+    grid-template-columns: repeat(1, 1fr);
+  }
+}
+.advantages__list-item {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: clamp(1.5rem, 0.357rem + 2.38vw, 2.5rem);
+  border-right: 1px solid #333;
+}
+.advantages__list-item div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: clamp(2rem, -2.429rem + 9.23vw, 5.875rem);
+}
+.advantages__list-item:nth-child(3n) {
+  border-right: 0;
+}
+@media (max-width: 1199px) {
+  .advantages__list-item:nth-child(3n) {
+    border-right: 1px solid #333;
+  }
+}
+.advantages__list-item:first-child {
+  padding-left: 0;
+}
+@media (max-width: 1440px) {
+  .advantages__list-item:first-child {
+    padding-left: 60px;
+  }
+}
+.advantages__list-item:nth-child(4n) {
+  padding-left: 0;
+}
+@media (max-width: 1440px) {
+  .advantages__list-item:nth-child(4n) {
+    padding-left: 60px;
+  }
+}
+@media (max-width: 1199px) {
+  .advantages__list-item:nth-child(4n) {
+    border-bottom: 1px solid #333;
+  }
+}
+.advantages__list-item:nth-child(-n+3) {
+  border-bottom: 1px solid #333;
+}
+@media (max-width: 767px) {
+  .advantages__list-item:last-child {
+    border-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+@media (max-width: 1199px) {
+  .advantages__list-item {
+    padding-inline: 24px !important;
+  }
+}
+@media (max-width: 767px) {
+  .advantages__list-item {
+    padding-inline: 15px !important;
+    border-bottom: 1px solid #333;
+  }
+}
+.advantages__list-title {
+  max-width: 304px;
+  font-weight: 500;
+  font-size: clamp(1.125rem, 0.696rem + 0.89vw, 1.5rem);
+  line-height: 120%;
+  letter-spacing: -0.02em;
+  color: #fff;
+}
+.advantages__list-text {
+  font-weight: 500;
+  font-size: clamp(0.75rem, 0.464rem + 0.6vw, 1rem);
+  line-height: 125%;
+  letter-spacing: -0.02em;
+  color: #e8e5e3;
+}
+
 /*# sourceMappingURL=home.css.map */
