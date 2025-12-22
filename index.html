@@ -1364,6 +1364,7 @@
                 alt="project-img"
                 width="1920"
                 height="720"
+                loading="lazy"
               >
             </picture>
           </div>
@@ -1385,6 +1386,7 @@
                 alt="project-img"
                 width="1920"
                 height="720"
+                loading="lazy"
               >
             </picture>
           </div>
@@ -1722,6 +1724,88 @@
             </div>
           </li>
         </ul>
+      </div>
+    </section>
+
+    <section class="preliminary-calculation">
+      <div class="container">
+        <div class="preliminary-calculation__content">
+          <div class="preliminary-calculation__desc">
+            <h2 class="section-title preliminary-calculation__title">
+              Предварительный расчет стоимости проектирования
+            </h2>
+
+            <div class="preliminary-calculation__text">
+              <span class="preliminary-calculation__desc-icon"></span>
+
+              Онлайн калькулятор расчета стоимости систем вентиляции выдает ориентировочные цены. После сбора исходных данных стоимость
+              может измениться в обе стороны на 10-15%.
+            </div>
+          </div>
+
+          <div class="preliminary-calculation__items">
+            <form>
+              <ul>
+                <li class="select-item">
+                  <label for="project-type"></label>
+                  <select id="project-type" required>
+                    <option value="">
+                      Тип проекта
+                    </option>
+
+                    <option value="проект 1">
+                      проект 1
+                    </option>
+                  </select>
+                </li>
+
+                <li>
+                  <label for="object-area"></label>
+                  <input type="text" id="object-area" placeholder="Площадь объекта м2" required>
+                </li>
+
+                <li class="select-item">
+                  <label for="material-type"></label>
+                  <select id="material-type" required>
+                    <option value="">
+                      Тип материала
+                    </option>
+
+                    <option value="материал 1">
+                      материал 1
+                    </option>
+                  </select>
+                </li>
+              </ul>
+
+              <div class="preliminary-calculation__form-bottom">
+                <p>
+                  Предварительная стоимость
+                </p>
+
+                <b>
+                  0 ₽
+                </b>
+
+                <button class="btn-bg dark-400 preliminary-calculation__btn" type="submit">
+                  Получить подробную смету
+                </button>
+
+                <div class="btn-wrapper dark-600 is-mobile-btn preliminary-calculation__btn-mobile">
+                  <button type="submit">
+                    Получить подробную смету
+                  </button>
+
+                  <span>
+                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M11 10H20.586L7.51501 23.071L8.92901 24.485L22 11.414V21H24V8H11V10Z" fill="currentColor" />
+                    </svg>
+                  </span>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
       </div>
     </section>
   </main>

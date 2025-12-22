@@ -115,6 +115,12 @@ input {
     }
   }
 
+  &.dark-600 {
+    button, a, span {
+      background-color: $dark-2-600;
+    }
+  }
+
   &.dark-700 {
     button, a, span {
       background-color: $dark-2-700;
@@ -123,6 +129,10 @@ input {
 
   &:hover span {
     transform: rotate(45deg);
+
+    @include media(767px) {
+      transform: rotate(0);
+    }
   }
 
   &.is-mobile-btn {
@@ -143,6 +153,11 @@ input {
   line-height: 125%;
   border-radius: 100px;
   padding: 19px 24px;
+
+  &.dark-400 {
+    background-color: $dark-2-400;
+    color: $white;
+  }
 
   &.dark-500 {
     background-color: $dark-2-500;
