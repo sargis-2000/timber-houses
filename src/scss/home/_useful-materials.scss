@@ -23,6 +23,10 @@
     @include media(1199px) {
       padding-inline: 24px;
     }
+
+    @include media(767px) {
+      padding-inline: 15px;
+    }
   }
 
   &__btn-wrapper {

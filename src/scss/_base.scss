@@ -196,6 +196,11 @@ input {
       color: $white;
     }
   }
+
+  &.white {
+    border: 1px solid $white;
+    color: $white;
+  }
 }
 
 .btn-link-circle {
