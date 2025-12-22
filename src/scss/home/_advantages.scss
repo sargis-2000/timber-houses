@@ -1,0 +1,125 @@
+@use "../variables" as *;
+@use "../mixins/media" as *;
+
+.advantages {
+  padding-block: clamp(4rem, 8.33vw, 7.5rem);
+  background-color: $dark-950;
+
+  .container {
+    @include media(1440px) {
+      padding-inline: 0;
+      max-width: unset;
+    }
+  }
+
+  &__title {
+    max-width: 816px;
+    color: $white;
+    margin-bottom: clamp(1.5rem, 0.069rem + 6.11vw, 3rem);
+
+    @include media(1440px) {
+      padding-inline: 60px;
+    }
+
+    @include media(1199px) {
+      padding-inline: 24px;
+    }
+
+    @include media(1199px) {
+      padding-inline: 15px;
+    }
+  }
+
+  &__list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+
+    @include media(1199px) {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    @include media(767px) {
+      grid-template-columns: repeat(1, 1fr);
+    }
+  }
+
+  &__list-item {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: clamp(1.5rem, 0.357rem + 2.38vw, 2.5rem);
+    border-right: 1px solid $dark-2-800;
+
+    div {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: clamp(2rem, -2.429rem + 9.23vw, 5.875rem);
+    }
+
+    &:nth-child(3n) {
+      border-right: 0;
+
+      @include media(1199px) {
+        border-right: 1px solid $dark-2-800;
+      }
+    }
+
+    &:first-child {
+      padding-left: 0;
+
+      @include media(1440px) {
+        padding-left: 60px;
+      }
+    }
+
+    &:nth-child(4n) {
+      padding-left: 0;
+
+      @include media(1440px) {
+        padding-left: 60px;
+      }
+
+      @include media(1199px) {
+        border-bottom: 1px solid $dark-2-800;
+      }
+    }
+
+    &:nth-child(-n+3) {
+      border-bottom: 1px solid $dark-2-800;
+    }
+
+    &:last-child {
+      @include media(767px) {
+        border-bottom: 0;
+        padding-bottom: 0;
+      }
+    }
+
+    @include media(1199px) {
+      padding-inline: 24px !important;
+    }
+
+    @include media(767px) {
+      padding-inline: 15px !important;
+      border-bottom: 1px solid $dark-2-800;
+    }
+  }
+
+  &__list-title {
+    max-width: 304px;
+    font-weight: 500;
+    font-size: clamp(1.125rem, 0.696rem + 0.89vw, 1.5rem);
+    line-height: 120%;
+    letter-spacing: -0.02em;
+    color: $white;
+  }
+
+  &__list-text {
+    font-weight: 500;
+    font-size: clamp(0.75rem, 0.464rem + 0.6vw, 1rem);
+    line-height: 125%;
+    letter-spacing: -0.02em;
+    color: $dark-100;
+  }
+}
