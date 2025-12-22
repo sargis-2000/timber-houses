@@ -1,0 +1,120 @@
+@use "../variables" as *;
+@use "../mixins/media" as *;
+
+.useful-materials {
+  padding-block: clamp(4rem, 8.33vw, 7.5rem);
+  background-color: $dark-2-950;
+
+  .container {
+    @include media(1199px) {
+      padding-inline: 0;
+    }
+  }
+
+  &__title {
+    color: $white;
+  }
+
+  &__row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: clamp(1.5rem, -0.214rem + 3.57vw, 3rem);
+
+    @include media(1199px) {
+      padding-inline: 24px;
+    }
+  }
+
+  &__btn-wrapper {
+    @include media(767px) {
+      display: none;
+    }
+  }
+
+  &__btn-wrapper-mobile {
+    display: none;
+
+    @include media(767px) {
+      display: flex;
+    }
+  }
+
+  &__list {
+    display: flex;
+    gap: clamp(0.25rem, -0.036rem + 0.6vw, 0.5rem);
+
+    @include media(1199px) {
+      overflow-y: auto;
+    }
+  }
+
+  &__item {
+    flex: 1;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    article {
+      position: relative;
+      height: 100%;
+
+      &::before {
+        position: absolute;
+        content: '';
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: radial-gradient(70.55% 100% at 50% 0%, rgba(33, 33, 33, 0) 0%, rgba(33, 33, 33, 0.26) 64.15%, rgba(33, 33, 33, 0.65) 100%)
+      }
+
+      a {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        z-index: 1;
+      }
+    }
+
+    @include media(1199px) {
+      flex: 0 0 auto;
+    }
+  }
+
+  &__list-items {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    gap: 8px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    padding: clamp(1rem, 0.429rem + 1.19vw, 1.5rem);
+
+    h3 {
+      font-weight: 500;
+      font-size: clamp(1.125rem, 0.696rem + 0.89vw, 1.5rem);
+      line-height: 120%;
+      letter-spacing: -0.02em;
+      color: $white;
+    }
+
+    p {
+      font-weight: 500;
+      font-size: clamp(0.75rem, 0.607rem + 0.3vw, 0.875rem);
+      line-height: 125%;
+      color: $dark-100;
+    }
+  }
+
+  @include media(767px) {
+    padding-bottom: 0;
+  }
+}

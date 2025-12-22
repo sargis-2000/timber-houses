@@ -135,6 +135,20 @@ input {
     }
   }
 
+  &.bordered-white {
+    button {
+      border: 1px solid $white;
+    }
+
+    a {
+      border: 1px solid $white;
+    }
+
+    span {
+      border: 1px solid $white;
+    }
+  }
+
   &.is-mobile-btn {
     @include media(767px) {
       width: 100%;
