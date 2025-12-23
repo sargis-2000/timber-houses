@@ -2,6 +2,9 @@ export function designSlider() {
   // Получаем все кнопки табов и приводим NodeList к массиву
   const tabBtns = [...document.querySelectorAll('.design__btns-btn')]
 
+  // Если хотя бы один элемент не найден — выходим
+  if (!tabBtns) return
+
   // Инициализация Swiper
   const swiper = new Swiper('.design__slider', {
     // Направление слайдера по умолчанию — вертикальное

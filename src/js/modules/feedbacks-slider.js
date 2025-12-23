@@ -3,6 +3,9 @@ export function feedbacksSlider() {
   // Каждая кнопка соответствует конкретному слайду
   const btns = [...document.querySelectorAll('.feedbacks__btns-btn')]
 
+  // Если хотя бы один элемент не найден — выходим
+  if (!btns) return
+
   // Инициализация Swiper
   const swiper = new Swiper('.feedbacks__slider', {
     // Количество слайдов на экране рассчитывается автоматически

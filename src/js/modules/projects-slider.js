@@ -3,6 +3,8 @@ export function projectsSlider() {
   // Каждый заголовок соответствует конкретному слайду
   const sliderTitles = [...document.querySelectorAll('.projects-slider__title')]
 
+  if (!sliderTitles) return
+
   // Инициализация Swiper
   new Swiper('.projects-slider', {
     // Настройки пагинации (точки)

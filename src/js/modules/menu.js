@@ -24,10 +24,16 @@ export function menu() {
   // TOGGLE-ФУНКЦИИ
   // ───────────────
 
+  // Блокируем скролл страницы
+  function blockPageScroll() {
+    document.documentElement.classList.toggle('locked')
+  }
+
   // Переключает десктопное меню
   function toggleMenu() {
     menu.classList.toggle('active')
     toggleMenuBtn()
+    blockPageScroll()
   }
 
   // Переключает состояние кнопки бургера
@@ -41,7 +47,7 @@ export function menu() {
     menuMobile.classList.toggle('active')
 
     // Блокируем скролл страницы
-    document.documentElement.classList.toggle('locked')
+    blockPageScroll()
   }
 
   // Закрывает ВСЁ меню (используется при смене размера экрана)

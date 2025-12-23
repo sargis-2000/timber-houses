@@ -1,6 +1,10 @@
 @use "variables" as *;
 @use "./mixins/media" as *;
 
+html {
+  scrollbar-gutter: stable;
+}
+
 body {
   display: flex;
   flex-direction: column;
@@ -168,6 +172,10 @@ input {
   border-radius: 100px;
   padding: 19px 24px;
 
+  &.dark-100 {
+    background-color: $dark-2-100;
+  }
+
   &.dark-400 {
     background-color: $dark-2-400;
     color: $white;
@@ -195,6 +203,11 @@ input {
       border-color: $dark-2-700;
       color: $white;
     }
+  }
+
+  &.dark-100 {
+    border: 1px solid $dark-2-100;
+    color: $dark-2-500;
   }
 
   &.white {
