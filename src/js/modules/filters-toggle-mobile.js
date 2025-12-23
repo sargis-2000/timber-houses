@@ -15,6 +15,9 @@ export function filtersToggleMobile() {
   function toggleFiltersMobile() {
     // Добавляем / убираем класс активности
     filtersMobile.classList.toggle('filters__mobile--active')
+
+    // Блокируем скролл страницы
+    document.documentElement.classList.toggle('locked')
   }
 
   // Открываем фильтры по клику на кнопку "Показать"
