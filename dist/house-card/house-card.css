@@ -1027,6 +1027,97 @@ input {
   color: #202020;
 }
 
+.suggested-options__row {
+  display: grid;
+  grid-template-columns: repeat(2, auto);
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 48px;
+}
+.suggested-options__row h2 {
+  max-width: 630px;
+}
+.suggested-options__row a {
+  grid-column: 2;
+}
+.suggested-options__row p {
+  grid-column: 1;
+}
+.suggested-options__list {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+.suggested-options__list li {
+  position: relative;
+}
+.suggested-options__list li::before {
+  position: absolute;
+  content: "";
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(180deg, rgba(13, 13, 13, 0) 0%, rgba(13, 13, 13, 0.88) 127.02%);
+  backdrop-filter: blur(3px);
+  transition: 0.2s;
+  opacity: 0;
+}
+.suggested-options__list li.active::before {
+  opacity: unset;
+}
+.suggested-options__list-btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  width: 56px;
+  height: 56px;
+  border-radius: 100%;
+  right: 16px;
+  top: 16px;
+  padding: 0;
+  color: #999 !important;
+  transition: 0.2s;
+  z-index: 1;
+}
+.suggested-options__list-btn--active {
+  transform: rotate(45deg);
+  background-color: #202020 !important;
+  color: #fff !important;
+}
+.suggested-options__desc {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  position: absolute;
+  bottom: 0;
+  padding: 16px;
+  background: linear-gradient(180deg, rgba(13, 13, 13, 0) 0%, rgba(13, 13, 13, 0.88) 127.02%);
+  backdrop-filter: blur(3px);
+}
+.suggested-options__desc h3 {
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 120%;
+  letter-spacing: -0.02em;
+  color: #fff;
+  margin-bottom: 8px;
+}
+.suggested-options__desc p {
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 125%;
+  color: #fff;
+  transition: 0.2s;
+  overflow: hidden;
+  height: 0;
+}
+.suggested-options__desc--disabled {
+  background: transparent;
+  backdrop-filter: blur(0);
+}
+
 .footer {
   background-color: #0d0d0d;
   border-top: 2px solid #333;
