@@ -1,0 +1,50 @@
+@use "../variables" as *;
+
+.high-rules {
+  padding-block: 120px;
+
+  &__title {
+    margin-bottom: 48px;
+  }
+
+  &__content {
+    position: relative;
+  }
+
+  ol {
+    display: flex;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: linear-gradient(180deg, rgba(13, 13, 13, 0) 0%, rgba(13, 13, 13, 0.88) 100%);
+    backdrop-filter: blur(3px);
+
+    li {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 40px;
+      padding: 24px;
+      flex: 1;
+      font-weight: 500;
+      font-size: 14px;
+      line-height: 125%;
+      color: $white;
+      border-right: 1px solid $white;
+      transition: .2s;
+
+      span {
+        color: $dark-2-50;
+      }
+    }
+
+    li:last-child {
+      border: none;
+    }
+
+    li:hover {
+      background-color: $dark-2-500;
+    }
+  }
+}
