@@ -107,6 +107,12 @@ input {
     flex-shrink: 0;
   }
 
+  &.dark-50 {
+    button, a, span {
+      background-color: $dark-2-50;
+    }
+  }
+
   &.dark-500 {
     button, a, span {
       background-color: $dark-2-500;

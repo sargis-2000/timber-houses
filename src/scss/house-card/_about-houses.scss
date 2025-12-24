@@ -1,4 +1,8 @@
+@use "../variables" as *;
+
 .about-houses {
+  margin-bottom: 120px;
+
   &__title {
     max-width: 805px;
     margin-bottom: 24px;
@@ -7,5 +11,53 @@
   &__text {
     max-width: 667px;
     margin-bottom: 64px;
+  }
+
+  &__content {
+    display: flex;
+    align-items: flex-start;
+    gap: 120px;
+  }
+
+  &__desc {
+    position: relative;
+    max-width: 324px;
+    background-color: $dark-2-500;
+    padding: 24px;
+    flex: 1;
+    overflow: hidden;
+
+    h3 {
+      font-weight: 500;
+      font-size: 14px;
+      line-height: 125%;
+      color: $white;
+      margin-bottom: 190px;
+    }
+
+    p {
+      font-weight: 500;
+      font-size: 16px;
+      line-height: 125%;
+      letter-spacing: -0.02em;
+      color: $white;
+      margin-bottom: 16px;
+    }
+
+    &::before {
+      position: absolute;
+      content: '';
+      top: -23px;
+      right: -52px;
+      width: 228px;
+      height: 228px;
+      background: url("/images/common/ruler.svg") no-repeat;
+      background-size: cover;
+    }
+  }
+
+  &__btn-wrapper {
+    max-width: 216px;
+    color: $dark-2-500;
   }
 }

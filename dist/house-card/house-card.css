@@ -207,6 +207,9 @@ input {
   transition: 0.2s;
   flex-shrink: 0;
 }
+.btn-wrapper.dark-50 button, .btn-wrapper.dark-50 a, .btn-wrapper.dark-50 span {
+  background-color: #f2f2f2;
+}
 .btn-wrapper.dark-500 button, .btn-wrapper.dark-500 a, .btn-wrapper.dark-500 span {
   background-color: #202020;
 }
@@ -852,6 +855,9 @@ input {
   color: #202020;
 }
 
+.about-houses {
+  margin-bottom: 120px;
+}
 .about-houses__title {
   max-width: 805px;
   margin-bottom: 24px;
@@ -859,6 +865,48 @@ input {
 .about-houses__text {
   max-width: 667px;
   margin-bottom: 64px;
+}
+.about-houses__content {
+  display: flex;
+  align-items: flex-start;
+  gap: 120px;
+}
+.about-houses__desc {
+  position: relative;
+  max-width: 324px;
+  background-color: #202020;
+  padding: 24px;
+  flex: 1;
+  overflow: hidden;
+}
+.about-houses__desc h3 {
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 125%;
+  color: #fff;
+  margin-bottom: 190px;
+}
+.about-houses__desc p {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 125%;
+  letter-spacing: -0.02em;
+  color: #fff;
+  margin-bottom: 16px;
+}
+.about-houses__desc::before {
+  position: absolute;
+  content: "";
+  top: -23px;
+  right: -52px;
+  width: 228px;
+  height: 228px;
+  background: url("/images/common/ruler.svg") no-repeat;
+  background-size: cover;
+}
+.about-houses__btn-wrapper {
+  max-width: 216px;
+  color: #202020;
 }
 
 .footer {
