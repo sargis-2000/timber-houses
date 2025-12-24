@@ -1,0 +1,62 @@
+@use "../variables" as *;
+
+.wooden-houses {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding-block: 118px;
+  background-color: $yellow-500;
+  overflow: hidden;
+
+  h2 {
+    max-width: 858px;
+    font-weight: 500;
+    font-size: 48px;
+    line-height: 105%;
+    letter-spacing: -0.03em;
+    text-align: center;
+    color: $dark-2-500;
+    margin-bottom: 16px;
+  }
+
+  p {
+    max-width: 680px;
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 125%;
+    letter-spacing: 0.02em;
+    text-align: center;
+    color: $dark-2-800;
+    margin-bottom: 32px;
+  }
+
+  div {
+    display: flex;
+    gap: 8px;
+  }
+
+  &::before {
+    position: absolute;
+    content: '';
+    top: -34px;
+    left: -272px;
+    width: 503px;
+    height: 503px;
+    background: url("/images/common/star.svg") no-repeat;
+    background-size: cover;
+  }
+
+  &::after {
+    position: absolute;
+    content: '';
+    top: -34px;
+    bottom: -142px;
+    right: -240px;
+    width: 503px;
+    height: 503px;
+    background: url("/images/common/star.svg") no-repeat;
+    background-size: cover;
+  }
+}

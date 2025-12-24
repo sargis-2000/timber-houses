@@ -191,6 +191,11 @@ input {
     background-color: $dark-2-500;
     color: $white !important;
   }
+
+  &.white {
+    background-color: $white;
+    color: $dark-2-500;
+  }
 }
 
 .btn-border {

@@ -267,6 +267,10 @@ input {
   background-color: #202020;
   color: #fff !important;
 }
+.btn-bg.white {
+  background-color: #fff;
+  color: #202020;
+}
 
 .btn-border {
   font-weight: 500;
@@ -907,6 +911,62 @@ input {
 .about-houses__btn-wrapper {
   max-width: 216px;
   color: #202020;
+}
+
+.wooden-houses {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding-block: 118px;
+  background-color: #ffb300;
+  overflow: hidden;
+}
+.wooden-houses h2 {
+  max-width: 858px;
+  font-weight: 500;
+  font-size: 48px;
+  line-height: 105%;
+  letter-spacing: -0.03em;
+  text-align: center;
+  color: #202020;
+  margin-bottom: 16px;
+}
+.wooden-houses p {
+  max-width: 680px;
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 125%;
+  letter-spacing: 0.02em;
+  text-align: center;
+  color: #333;
+  margin-bottom: 32px;
+}
+.wooden-houses div {
+  display: flex;
+  gap: 8px;
+}
+.wooden-houses::before {
+  position: absolute;
+  content: "";
+  top: -34px;
+  left: -272px;
+  width: 503px;
+  height: 503px;
+  background: url("/images/common/star.svg") no-repeat;
+  background-size: cover;
+}
+.wooden-houses::after {
+  position: absolute;
+  content: "";
+  top: -34px;
+  bottom: -142px;
+  right: -240px;
+  width: 503px;
+  height: 503px;
+  background: url("/images/common/star.svg") no-repeat;
+  background-size: cover;
 }
 
 .footer {

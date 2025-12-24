@@ -267,6 +267,10 @@ input {
   background-color: #202020;
   color: #fff !important;
 }
+.btn-bg.white {
+  background-color: #fff;
+  color: #202020;
+}
 
 .btn-border {
   font-weight: 500;
