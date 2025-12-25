@@ -322,6 +322,10 @@ input {
   background-color: #f2f2f2;
   color: #202020;
 }
+.btn-link-circle.white {
+  background-color: #fff;
+  color: #b3b3b3;
+}
 
 .menu {
   position: fixed;
