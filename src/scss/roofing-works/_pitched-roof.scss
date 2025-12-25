@@ -1,0 +1,68 @@
+@use "../variables" as *;
+
+.pitched-roof {
+  padding-block: 120px;
+
+  &__title {
+    margin-bottom: 24px;
+  }
+
+  &__text {
+    max-width: 704px;
+    margin-bottom: 64px;
+  }
+
+  &__list {
+    li {
+      display: grid;
+      grid-template-columns: repeat(2, auto);
+      gap: 16px;
+      padding: 24px;
+      border-top: 1px solid $dark-2-100;
+      overflow: hidden;
+      height: 169px;
+      transition: .2s;
+      cursor: pointer;
+
+      &.active img {
+        opacity: 1;
+      }
+    }
+
+    img {
+      opacity: 0;
+      transition: .2s;
+    }
+  }
+
+  &__label {
+    display: flex;
+    gap: 24px;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 125%;
+    color: $dark-2-400;
+
+    span {
+      font-weight: 500;
+      font-size: 16px;
+      line-height: 125%;
+      letter-spacing: -0.02em;
+      color: $dark-2-500;
+    }
+  }
+
+  p {
+    max-width: 628px;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 125%;
+    letter-spacing: -0.02em;
+    color: $dark-2-500;
+  }
+
+  &__btn-wrapper {
+    align-self: end;
+    justify-self: start;
+  }
+}
