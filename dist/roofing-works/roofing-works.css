@@ -704,6 +704,24 @@ input {
   max-width: 220px;
 }
 
+.roofing-choice {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding-block: 100px;
+  padding-inline: 40px;
+  background-color: #ffb300;
+  text-align: center;
+}
+.roofing-choice h2 {
+  margin-bottom: 16px;
+}
+.roofing-choice p {
+  max-width: 566px;
+  margin-bottom: 32px;
+}
+
 .contacts {
   padding-block: clamp(4rem, 8.33vw, 7.5rem);
   background-color: #0d0d0d;

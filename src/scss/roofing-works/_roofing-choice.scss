@@ -1,0 +1,21 @@
+@use "../variables" as *;
+
+.roofing-choice {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding-block: 100px;
+  padding-inline: 40px;
+  background-color: $yellow-500;
+  text-align: center;
+
+  h2 {
+    margin-bottom: 16px;
+  }
+
+  p {
+    max-width: 566px;
+    margin-bottom: 32px;
+  }
+}
