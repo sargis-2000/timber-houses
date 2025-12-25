@@ -1,0 +1,57 @@
+@use "./variables" as *;
+
+.post {
+  padding-block: 40px;
+  background-color: $dark-2-900;
+
+  h2 {
+    max-width: 487px;
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 120%;
+    letter-spacing: -0.02em;
+    color: $white;
+    margin-bottom: 24px;
+  }
+
+  &__content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  &__link-row {
+    display: flex;
+
+    img, span {
+      flex: 1;
+    }
+
+    img {
+      border-radius: 100%;
+    }
+
+    span {
+      color: $dark-2-500 !important;
+      padding: 0;
+      width: 80px;
+      height: 80px;
+    }
+
+    &:hover span {
+      transform: rotate(45deg);
+    }
+  }
+
+  ul {
+    display: flex;
+    gap: 16px;
+
+    li {
+      font-weight: 500;
+      font-size: 14px;
+      line-height: 125%;
+      color: $dark-2-300;
+    }
+  }
+}

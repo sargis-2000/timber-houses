@@ -1096,6 +1096,53 @@ input {
   color: #fff;
 }
 
+.post {
+  padding-block: 40px;
+  background-color: #1a1a1a;
+}
+.post h2 {
+  max-width: 487px;
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 120%;
+  letter-spacing: -0.02em;
+  color: #fff;
+  margin-bottom: 24px;
+}
+.post__content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.post__link-row {
+  display: flex;
+}
+.post__link-row img, .post__link-row span {
+  flex: 1;
+}
+.post__link-row img {
+  border-radius: 100%;
+}
+.post__link-row span {
+  color: #202020 !important;
+  padding: 0;
+  width: 80px;
+  height: 80px;
+}
+.post__link-row:hover span {
+  transform: rotate(45deg);
+}
+.post ul {
+  display: flex;
+  gap: 16px;
+}
+.post ul li {
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 125%;
+  color: #b3b3b3;
+}
+
 .contacts {
   padding-block: clamp(4rem, 8.33vw, 7.5rem);
   background-color: #0d0d0d;
