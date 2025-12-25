@@ -983,6 +983,50 @@ input {
   justify-self: start;
 }
 
+.reliable-roofing {
+  position: relative;
+}
+.reliable-roofing picture img {
+  width: 100%;
+}
+.reliable-roofing__title {
+  color: #fff;
+  margin-bottom: 16px;
+}
+.reliable-roofing__text {
+  max-width: 797px;
+  color: #fff;
+  margin-bottom: 24px;
+}
+.reliable-roofing__content {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding-top: 74px;
+  padding-bottom: 60px;
+  background: linear-gradient(180deg, rgba(13, 13, 13, 0) 0%, #0D0D0D 74.11%);
+  backdrop-filter: blur(3px);
+}
+.reliable-roofing__row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.reliable-roofing__row ul {
+  display: flex;
+  gap: 32px;
+}
+.reliable-roofing__row ul li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 125%;
+  color: #fff;
+}
+
 .contacts {
   padding-block: clamp(4rem, 8.33vw, 7.5rem);
   background-color: #0d0d0d;
