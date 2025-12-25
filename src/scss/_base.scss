@@ -74,6 +74,14 @@ input {
   letter-spacing: -0.03em;
 }
 
+.section-title-big {
+  font-weight: 500;
+  font-size: 60px;
+  line-height: 90%;
+  letter-spacing: -0.03em;
+  color: $dark-2-500;
+}
+
 .section-text {
   font-size: clamp(1.125rem, 0.696rem + 0.89vw, 1.5rem);
   font-weight: 500;

@@ -1,0 +1,57 @@
+@use "./variables" as *;
+
+.services-hero {
+  padding-top: 24px;
+
+  &__row {
+    display: flex;
+    gap: 8px;
+  }
+
+  .breadcrumbs {
+    margin-top: 0;
+  }
+
+  &__content {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    flex: 1;
+  }
+
+  &__title {
+    margin-bottom: 32px;
+  }
+
+  &__text {
+    max-width: 564px;
+    margin-bottom: 32px;
+  }
+
+  &__btn-wrapper {
+    max-width: 232px;
+  }
+
+  &__options {
+    display: flex;
+    gap: 4px;
+
+    li {
+      padding: 8px 16px;
+      background-color: $dark-2-100;
+      border-radius: 5px;
+      font-weight: 500;
+      font-size: 12px;
+      line-height: 125%;
+    }
+
+    &.col {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+  }
+
+  picture {
+    flex: 1;
+  }
+}
