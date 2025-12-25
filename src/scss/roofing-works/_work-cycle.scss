@@ -1,0 +1,48 @@
+@use "../variables" as *;
+
+.work-cycle {
+  padding-block: 120px;
+
+  &__title {
+    max-width: 1018px;
+    margin-bottom: 24px;
+  }
+
+  &__text {
+    max-width: 858px;
+    margin-bottom: 64px;
+  }
+
+  &__list {
+    display: flex;
+    gap: 16px;
+
+    li {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 134px;
+      border-right: 1px solid $dark-2-200;
+      padding: 16px;
+      font-weight: 500;
+      font-size: 14px;
+      line-height: 125%;
+      color: $dark-2-500;
+      flex: 1;
+
+      div {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+
+        span {
+          color: $dark-2-400;
+        }
+      }
+    }
+
+    li:last-child {
+      border: none;
+    }
+  }
+}
