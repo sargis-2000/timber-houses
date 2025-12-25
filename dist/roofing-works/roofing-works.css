@@ -1027,6 +1027,75 @@ input {
   color: #fff;
 }
 
+.popular-services {
+  padding-block: 100px;
+  background-color: #0d0d0d;
+}
+.popular-services__title {
+  color: #fff;
+  margin-bottom: 48px;
+}
+.popular-services__list {
+  display: flex;
+}
+.popular-services__list li {
+  position: relative;
+  flex: 1;
+  border-right: 1px solid #333;
+}
+.popular-services__list li::before {
+  position: absolute;
+  content: "";
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(207.63% 144.97% at 50% -2.38%, rgba(33, 33, 33, 0) 0%, rgba(33, 33, 33, 0.26) 75.67%, rgba(33, 33, 33, 0.65) 100%);
+  transition: 0.2s;
+  opacity: 0;
+  z-index: 2;
+}
+.popular-services__list li:hover .btn-link-circle {
+  transform: rotate(45deg);
+}
+.popular-services__list li:hover img {
+  opacity: 1;
+}
+.popular-services__list li:hover::before {
+  opacity: 1;
+}
+.popular-services__list li:last-child {
+  border: none;
+}
+.popular-services__list .btn-link-circle {
+  transition: 0.2s;
+}
+.popular-services__list img {
+  opacity: 0;
+  width: 100%;
+  transition: 0.2s;
+}
+.popular-services__content {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 10px;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  padding: 24px;
+  z-index: 2;
+}
+.popular-services__content h3 {
+  font-weight: 500;
+  font-size: 40px;
+  line-height: 100%;
+  letter-spacing: -0.02em;
+  color: #fff;
+}
+
 .contacts {
   padding-block: clamp(4rem, 8.33vw, 7.5rem);
   background-color: #0d0d0d;

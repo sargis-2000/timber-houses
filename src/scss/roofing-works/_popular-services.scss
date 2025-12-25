@@ -1,0 +1,82 @@
+@use "../variables" as *;
+
+.popular-services {
+  padding-block: 100px;
+  background-color: $dark-2-950;
+
+  &__title {
+    color: $white;
+    margin-bottom: 48px;
+  }
+
+  &__list {
+    display: flex;
+
+    li {
+      position: relative;
+      flex: 1;
+      border-right: 1px solid $dark-2-800;
+
+      &::before {
+        position: absolute;
+        content: '';
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: radial-gradient(207.63% 144.97% at 50% -2.38%, rgba(33, 33, 33, 0) 0%, rgba(33, 33, 33, 0.26) 75.67%, rgba(33, 33, 33, 0.65) 100%);
+        transition: .2s;
+        opacity: 0;
+        z-index: 2;
+      }
+
+      &:hover .btn-link-circle {
+        transform: rotate(45deg);
+      }
+
+      &:hover img {
+        opacity: 1;
+      }
+
+      &:hover::before {
+        opacity: 1;
+      }
+
+      &:last-child {
+        border: none;
+      }
+    }
+
+    .btn-link-circle {
+      transition: .2s;
+    }
+
+    img {
+      opacity: 0;
+      width: 100%;
+      transition: .2s;
+    }
+  }
+
+  &__content {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 10px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    padding: 24px;
+    z-index: 2;
+
+    h3 {
+      font-weight: 500;
+      font-size: 40px;
+      line-height: 100%;
+      letter-spacing: -0.02em;
+      color: $white;
+    }
+  }
+}
