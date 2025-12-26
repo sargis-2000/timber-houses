@@ -396,6 +396,10 @@ input {
   line-height: 125%;
   color: #666;
 }
+.menu.is-not-home-menu {
+  top: 80px;
+  height: calc(100% - 80px);
+}
 
 .header__row {
   display: flex;
@@ -763,6 +767,49 @@ input {
   background-size: cover;
   top: 110px;
   right: -242px;
+}
+
+.one-contractor {
+  padding-block: 120px;
+}
+.one-contractor__title {
+  max-width: 892px;
+  margin-bottom: 24px;
+}
+.one-contractor__text {
+  margin-bottom: 46px;
+}
+.one-contractor__list {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 46px;
+}
+.one-contractor__list li {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 148px;
+  border-right: 1px solid #e6e6e6;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 125%;
+  color: #202020;
+}
+.one-contractor__list li div {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.one-contractor__list li span {
+  color: #999;
+}
+.one-contractor__bottom-text {
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 120%;
+  letter-spacing: -0.02em;
+  color: #000;
 }
 
 .statistics {

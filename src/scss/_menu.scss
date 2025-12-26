@@ -78,4 +78,9 @@
     line-height: 125%;
     color: $dark-2-600;
   }
+
+  &.is-not-home-menu {
+    top: 80px;
+    height: calc(100% - 80px);
+  }
 }
