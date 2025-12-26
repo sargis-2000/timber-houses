@@ -812,6 +812,63 @@ input {
   color: #000;
 }
 
+.benefits {
+  padding-block: 120px;
+}
+.benefits__title {
+  margin-bottom: 24px;
+}
+.benefits__text {
+  margin-bottom: 64px;
+}
+.benefits__list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+.benefits__list li {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 73px;
+  border-right: 1px solid #e6e6e6;
+  border-bottom: 1px solid #e6e6e6;
+  padding: 40px;
+}
+.benefits__list li div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 125%;
+  letter-spacing: -0.02em;
+  color: #202020;
+}
+.benefits__list li h3 {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 125%;
+  letter-spacing: -0.02em;
+  color: #202020;
+}
+.benefits__list li p {
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 125%;
+  color: #666;
+}
+.benefits__list li:first-child {
+  padding-left: 0;
+}
+.benefits__list li:nth-child(3n) {
+  border-right: 0;
+}
+.benefits__list li:last-child {
+  border-bottom: 0;
+  padding-left: 0;
+}
+
 .statistics {
   position: relative;
 }

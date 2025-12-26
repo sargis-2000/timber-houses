@@ -1,0 +1,68 @@
+@use "./variables" as *;
+
+.benefits {
+  padding-block: 120px;
+
+  &__title {
+    margin-bottom: 24px;
+  }
+
+  &__text {
+    margin-bottom: 64px;
+  }
+
+  &__list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+
+    li {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 73px;
+      border-right: 1px solid $dark-2-100;
+      border-bottom: 1px solid $dark-2-100;
+      padding: 40px;
+
+      div {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 16px;
+        font-weight: 500;
+        font-size: 16px;
+        line-height: 125%;
+        letter-spacing: -0.02em;
+        color: $dark-2-500;
+      }
+
+      h3 {
+        font-weight: 500;
+        font-size: 16px;
+        line-height: 125%;
+        letter-spacing: -0.02em;
+        color: $dark-2-500;
+      }
+
+      p {
+        font-weight: 500;
+        font-size: 14px;
+        line-height: 125%;
+        color: $dark-2-600;
+      }
+
+      &:first-child {
+        padding-left: 0;
+      }
+
+      &:nth-child(3n) {
+        border-right: 0;
+      }
+
+      &:last-child {
+        border-bottom: 0;
+        padding-left: 0;
+      }
+    }
+  }
+}
