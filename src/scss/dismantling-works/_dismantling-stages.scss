@@ -1,0 +1,39 @@
+@use "../variables" as *;
+
+.dismantling-stages {
+  padding-block: 120px;
+
+  &__title {
+    max-width: 728px;
+    margin-bottom: 40px;
+  }
+
+  &__list {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+
+    li {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 148px;
+      font-weight: 500;
+      font-size: 14px;
+      line-height: 125%;
+      color: $dark-2-500;
+      border-right: 1px solid $dark-2-100;
+      padding: 16px;
+
+      div {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+      }
+
+      &:last-child {
+        border: none;
+      }
+    }
+  }
+}

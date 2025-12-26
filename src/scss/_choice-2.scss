@@ -1,0 +1,60 @@
+@use "./variables" as *;
+
+.choice-2 {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  padding-block: 128px;
+  background-color: $yellow-500;
+  overflow: hidden;
+
+  h2 {
+    font-weight: 500;
+    font-size: 48px;
+    line-height: 105%;
+    letter-spacing: -0.03em;
+    text-align: center;
+    color: $dark-2-500;
+    margin-bottom: 16px;
+  }
+
+  p {
+    max-width: 680px;
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 125%;
+    letter-spacing: 0.02em;
+    text-align: center;
+    color: $dark-2-800;
+    margin-bottom: 32px;
+  }
+
+  div {
+    display: flex;
+    gap: 8px;
+  }
+
+  &::before {
+    position: absolute;
+    content: '';
+    width: 503px;
+    height: 503px;
+    background: url("/images/common/star.svg") no-repeat;
+    background-size: cover;
+    top: -34px;
+    left: -272px;
+  }
+
+  &::after {
+    position: absolute;
+    content: '';
+    width: 503px;
+    height: 503px;
+    background: url("/images/common/star.svg") no-repeat;
+    background-size: cover;
+    top: 110px;
+    right: -242px;
+  }
+}

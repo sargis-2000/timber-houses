@@ -1,0 +1,101 @@
+@use "../variables" as *;
+
+.work-types {
+  padding-block: 120px;
+
+  &__title {
+    margin-bottom: 40px;
+  }
+
+  &__list {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+
+    li {
+      position: relative;
+      overflow: hidden;
+
+      a {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        z-index: 1;
+      }
+
+      img {
+        transition: .2s;
+      }
+    }
+
+    li:hover p {
+      transform: scale(1);
+      height: auto;
+    }
+
+    li:hover .btn-link-circle {
+      background-color: $dark-2-500;
+      color: $white;
+    }
+
+    li:hover img {
+      transform: scale(1.1);
+    }
+  }
+
+  &__content {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 10px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    .btn-link-circle {
+      margin-top: 16px;
+      margin-right: 16px;
+      align-self: end;
+    }
+  }
+
+  &__content-bottom {
+    display: flex;
+    flex-direction: column;
+    padding: 16px;
+    background: linear-gradient(181.01deg, rgba(13, 13, 13, 0) 0.87%, rgba(13, 13, 13, 0.8) 60.42%, rgba(13, 13, 13, 0.9) 99.13%);
+    backdrop-filter: blur(5px);
+
+    h3 {
+      font-weight: 500;
+      font-size: 24px;
+      line-height: 120%;
+      letter-spacing: -0.02em;
+      color: $white;
+      margin-bottom: 8px;
+    }
+
+    p {
+      font-weight: 500;
+      font-size: 14px;
+      line-height: 125%;
+      color: $dark-2-100;
+      margin-bottom: 8px;
+      transform: scaleY(0);
+      height: 0;
+      transition: .2s;
+      overflow: hidden;
+    }
+
+    span {
+      font-weight: 500;
+      font-size: 14px;
+      line-height: 125%;
+      color: $dark-2-100;
+    }
+  }
+}
