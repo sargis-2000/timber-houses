@@ -1,12 +1,12 @@
-export function designSlider() {
+export function tabSlider() {
   // Получаем все кнопки табов и приводим NodeList к массиву
-  const tabBtns = [...document.querySelectorAll('.design__btns-btn')]
+  const tabBtns = [...document.querySelectorAll('.tab-slider__btns-btn')]
 
   // Если хотя бы один элемент не найден — выходим
-  if (!tabBtns) return
+  if (!tabBtns.length) return
 
   // Инициализация Swiper
-  const swiper = new Swiper('.design__slider', {
+  const swiper = new Swiper('.tab-slider__slider', {
     // Направление слайдера по умолчанию — вертикальное
     direction: 'vertical',
 
@@ -23,12 +23,12 @@ export function designSlider() {
       slideChange({ realIndex }) {
         // Ищем кнопку, которая сейчас активна
         const activeBtn = tabBtns.find(btn =>
-          btn.classList.contains('design__btns-btn--active')
+          btn.classList.contains('tab-slider__btns-btn--active')
         )
 
         // Если активная кнопка найдена — убираем активный класс
         if (activeBtn) {
-          activeBtn.classList.remove('design__btns-btn--active')
+          activeBtn.classList.remove('tab-slider__btns-btn--active')
         }
 
         // Активируем кнопку,
@@ -55,7 +55,7 @@ export function designSlider() {
 
   // Функция переключения активного состояния кнопки таба
   function toggleTabBtn(index) {
-    tabBtns[index].classList.toggle('design__btns-btn--active')
+    tabBtns[index].classList.toggle('tab-slider__btns-btn--active')
   }
 
   // Навешиваем обработчик клика на каждую кнопку таба

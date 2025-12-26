@@ -1422,17 +1422,17 @@
       <div class="projects-slider__pagination projects-slider__pagination--mobile"></div>
     </div>
 
-    <section class="design">
+    <section class="tab-slider">
       <div class="container">
-        <h2 class="section-title design__title">
+        <h2 class="section-title tab-slider__title">
           Проектируем и строим малые архитектурные формы, придающие участку индивидуальность и комфорт:
         </h2>
 
-        <div class="design__content">
-          <div class="design__items">
-            <ul class="design__btns">
+        <div class="tab-slider__content">
+          <div class="tab-slider__items">
+            <ul class="tab-slider__btns">
               <li>
-                <button class="design__btns-btn" type="button">
+                <button class="tab-slider__btns-btn" type="button">
                   Костровища
 
                   <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -1442,7 +1442,7 @@
               </li>
 
               <li>
-                <button class="design__btns-btn" type="button">
+                <button class="tab-slider__btns-btn" type="button">
                   Зоны у бассейна
 
                   <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -1452,7 +1452,17 @@
               </li>
 
               <li>
-                <button class="design__btns-btn" type="button">
+                <button class="tab-slider__btns-btn" type="button">
+                  Мостики
+
+                  <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M16.707 8.22162L23.485 14.9996H5V16.9996H23.485L16.707 23.7776L18.121 25.1916L27.313 15.9996L18.121 6.80762L16.707 8.22162Z" fill="currentColor" />
+                  </svg>
+                </button>
+              </li>
+
+              <li>
+                <button class="tab-slider__btns-btn" type="button">
                   Террасы
 
                   <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -1462,7 +1472,7 @@
               </li>
 
               <li>
-                <button class="design__btns-btn" type="button">
+                <button class="tab-slider__btns-btn" type="button">
                   Веранды
 
                   <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -1472,7 +1482,7 @@
               </li>
 
               <li>
-                <button class="design__btns-btn" type="button">
+                <button class="tab-slider__btns-btn" type="button">
                   Помосты
 
                   <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -1483,11 +1493,11 @@
             </ul>
 
             <div>
-              <p class="design__text">
+              <p class="tab-slider__text">
                 Место для отдыха и встреч с друзьями. Мы проектируем и строим уютные деревянные террасы, шезлонговые площадки, навесы и перголы, создавая единое пространство с домом из бруса.
               </p>
 
-              <div class="btn-wrapper dark-500 design__btn-wrapper">
+              <div class="btn-wrapper dark-500 tab-slider__btn-wrapper">
                 <a href="#">
                   Рассчитать проект
                 </a>
@@ -1501,7 +1511,7 @@
             </div>
           </div>
 
-          <div class="swiper design__slider">
+          <div class="swiper tab-slider__slider">
             <div class="swiper-wrapper">
               <div class="swiper-slide">
                 <picture>
@@ -1518,6 +1528,7 @@
                     alt="design-img"
                     width="875"
                     height="528"
+                    loading="lazy"
                   >
                 </picture>
               </div>
@@ -1537,6 +1548,7 @@
                     alt="design-img"
                     width="875"
                     height="528"
+                    loading="lazy"
                   >
                 </picture>
               </div>
@@ -1556,6 +1568,7 @@
                     alt="design-img"
                     width="875"
                     height="528"
+                    loading="lazy"
                   >
                 </picture>
               </div>
@@ -1575,6 +1588,7 @@
                     alt="design-img"
                     width="875"
                     height="528"
+                    loading="lazy"
                   >
                 </picture>
               </div>
@@ -1594,18 +1608,39 @@
                     alt="design-img"
                     width="875"
                     height="528"
+                    loading="lazy"
+                  >
+                </picture>
+              </div>
+
+              <div class="swiper-slide">
+                <picture>
+                  <source
+                    media="(max-width: 767px)"
+                    srcset="/images/design/img-mobile.jpg"
+                  >
+                  <source
+                    media="(max-width: 1199px)"
+                    srcset="/images/design/img-tablet.jpg"
+                  >
+                  <img
+                    src="/images/design/img.jpg"
+                    alt="design-img"
+                    width="875"
+                    height="528"
+                    loading="lazy"
                   >
                 </picture>
               </div>
             </div>
           </div>
 
-          <div class="design__bottom">
-            <p class="design__text design__text--mobile">
+          <div class="tab-slider__bottom">
+            <p class="tab-slider__text tab-slider__text--mobile">
               Место для отдыха и встреч с друзьями. Мы проектируем и строим уютные деревянные террасы, шезлонговые площадки, навесы и перголы, создавая единое пространство с домом из бруса.
             </p>
 
-            <div class="btn-wrapper dark-500 design__btn-wrapper is-mobile-btn design__btn-wrapper--mobile">
+            <div class="btn-wrapper dark-500 tab-slider__btn-wrapper is-mobile-btn tab-slider__btn-wrapper--mobile">
               <a href="#">
                 Рассчитать проект
               </a>

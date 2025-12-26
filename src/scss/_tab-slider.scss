@@ -1,13 +1,17 @@
-@use "../variables" as *;
-@use "../mixins/media" as *;
+@use "./variables" as *;
+@use "./mixins/media" as *;
 
-.design {
+.tab-slider {
   padding-block: clamp(4rem, 8.33vw, 7.5rem);
 
   .container {
     @include media(767px) {
       padding-inline: 0;
     }
+  }
+
+  &__link {
+    display: inline-block;
   }
 
   &__title {
@@ -176,5 +180,15 @@
 
   @include media(767px) {
     padding-bottom: 0;
+  }
+}
+
+.earthworks-slider {
+  .tab-slider__items {
+    max-width: unset;
+  }
+
+  .tab-slider__text {
+    max-width: 339px;
   }
 }

@@ -1865,48 +1865,51 @@ input {
   z-index: 1;
 }
 
-.design {
+.tab-slider {
   padding-block: clamp(4rem, 8.33vw, 7.5rem);
 }
 @media (max-width: 767px) {
-  .design .container {
+  .tab-slider .container {
     padding-inline: 0;
   }
 }
-.design__title {
+.tab-slider__link {
+  display: inline-block;
+}
+.tab-slider__title {
   max-width: 956px;
   margin-bottom: clamp(1.5rem, -1.357rem + 5.95vw, 4rem);
 }
 @media (max-width: 767px) {
-  .design__title {
+  .tab-slider__title {
     padding-inline: 15px;
   }
 }
-.design__content {
+.tab-slider__content {
   display: flex;
   gap: 16px;
 }
 @media (max-width: 1199px) {
-  .design__content {
+  .tab-slider__content {
     flex-direction: column;
   }
 }
-.design__slider {
+.tab-slider__slider {
   margin: 0;
   flex: 1;
   max-height: 528px;
 }
-.design__slider img {
+.tab-slider__slider img {
   width: 100%;
   height: 100%;
   object-fit: cover;
 }
 @media (max-width: 767px) {
-  .design__slider {
+  .tab-slider__slider {
     margin-inline: 15px;
   }
 }
-.design__items {
+.tab-slider__items {
   max-width: 429px;
   display: flex;
   flex-direction: column;
@@ -1915,34 +1918,34 @@ input {
   flex: 1;
 }
 @media (max-width: 1199px) {
-  .design__items {
+  .tab-slider__items {
     max-width: unset;
     gap: 0;
   }
 }
-.design__btns {
+.tab-slider__btns {
   display: flex;
   flex-direction: column;
   gap: 12px;
 }
 @media (max-width: 767px) {
-  .design__btns li {
+  .tab-slider__btns li {
     flex-shrink: 0;
   }
 }
 @media (max-width: 1199px) {
-  .design__btns {
+  .tab-slider__btns {
     flex-direction: row;
     gap: 24px;
   }
 }
 @media (max-width: 767px) {
-  .design__btns {
+  .tab-slider__btns {
     overflow-y: auto;
     padding-inline: 15px;
   }
 }
-.design__btns-btn {
+.tab-slider__btns-btn {
   display: flex;
   align-items: center;
   gap: 12px;
@@ -1952,69 +1955,69 @@ input {
   letter-spacing: -0.02em;
   color: #999;
 }
-.design__btns-btn:hover {
+.tab-slider__btns-btn:hover {
   color: #202020;
   opacity: 1;
 }
-.design__btns-btn:hover svg {
+.tab-slider__btns-btn:hover svg {
   opacity: 1;
 }
-.design__btns-btn svg {
+.tab-slider__btns-btn svg {
   transition: 0.2s;
   opacity: 0;
 }
 @media (max-width: 1199px) {
-  .design__btns-btn svg {
+  .tab-slider__btns-btn svg {
     display: none;
   }
 }
-.design__btns-btn--active {
+.tab-slider__btns-btn--active {
   color: #202020;
 }
-.design__btns-btn--active svg {
+.tab-slider__btns-btn--active svg {
   opacity: 1;
 }
-.design__text {
+.tab-slider__text {
   max-width: 289px;
   font-size: clamp(0.75rem, 0.607rem + 0.3vw, 0.875rem);
   margin-bottom: 24px;
 }
 @media (max-width: 1199px) {
-  .design__text {
+  .tab-slider__text {
     display: none;
   }
 }
 @media (max-width: 1199px) {
-  .design__text--mobile {
+  .tab-slider__text--mobile {
     max-width: 350px;
     display: block;
     margin-bottom: 0;
   }
 }
 @media (max-width: 767px) {
-  .design__text--mobile {
+  .tab-slider__text--mobile {
     max-width: unset;
     padding-inline: 15px;
   }
 }
-.design__btn-wrapper {
+.tab-slider__btn-wrapper {
   max-width: 232px;
 }
 @media (max-width: 1199px) {
-  .design__btn-wrapper {
+  .tab-slider__btn-wrapper {
     display: none;
   }
 }
 @media (max-width: 1199px) {
-  .design__btn-wrapper--mobile {
+  .tab-slider__btn-wrapper--mobile {
     display: flex;
   }
 }
-.design__bottom {
+.tab-slider__bottom {
   display: none;
 }
 @media (max-width: 1199px) {
-  .design__bottom {
+  .tab-slider__bottom {
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -2022,20 +2025,27 @@ input {
   }
 }
 @media (max-width: 767px) {
-  .design__bottom {
+  .tab-slider__bottom {
     flex-direction: column;
     align-items: flex-start;
   }
 }
 @media (max-width: 1199px) {
-  .design {
+  .tab-slider {
     padding-bottom: 16px;
   }
 }
 @media (max-width: 767px) {
-  .design {
+  .tab-slider {
     padding-bottom: 0;
   }
+}
+
+.earthworks-slider .tab-slider__items {
+  max-width: unset;
+}
+.earthworks-slider .tab-slider__text {
+  max-width: 339px;
 }
 
 .work-stages {
