@@ -1,0 +1,60 @@
+@use "../variables" as *;
+
+.contacts-hero {
+  padding-bottom: 120px;
+
+  &__content {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  &__title {
+    margin-bottom: 24px;
+  }
+
+  &__text {
+    margin-bottom: 24px;
+  }
+
+  &__btn-wrapper {
+    max-width: 220px;
+  }
+
+  &__left {
+    flex: 1;
+  }
+
+  &__list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px 16px;
+    flex: 1;
+
+    li:nth-child(n + 3) {
+      grid-column: span 2;
+    }
+
+    h2 {
+      font-weight: 500;
+      font-size: 14px;
+      line-height: 125%;
+      color: $dark-2-600;
+      margin-bottom: 12px;
+    }
+
+    a, p {
+      display: block;
+      font-weight: 500;
+      font-size: 16px;
+      line-height: 125%;
+      letter-spacing: -0.02em;
+      color: $dark-2-500;
+      margin-bottom: 5px;
+
+      &:last-child {
+        margin-bottom: 0;
+      }
+    }
+  }
+}
