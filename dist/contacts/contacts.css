@@ -699,6 +699,10 @@ input {
   margin-bottom: 0;
 }
 
+.contacts-list-wrapper {
+  padding-bottom: 120px;
+}
+
 .contacts-list {
   display: flex;
   flex-direction: column;
