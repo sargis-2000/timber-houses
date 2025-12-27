@@ -699,6 +699,36 @@ input {
   margin-bottom: 0;
 }
 
+.contacts-list {
+  display: flex;
+  flex-direction: column;
+  gap: 120px;
+}
+.contacts-list li {
+  display: flex;
+  justify-content: space-between;
+}
+.contacts-list li div {
+  display: flex;
+  gap: 16px;
+}
+.contacts-list h2 {
+  font-weight: 500;
+  font-size: 40px;
+  line-height: 100%;
+  letter-spacing: -0.02em;
+  color: #202020;
+  flex: 1;
+}
+.contacts-list p {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 125%;
+  letter-spacing: -0.02em;
+  color: #4d4d4d;
+  flex: 1;
+}
+
 .post {
   padding-block: 40px;
   background-color: #1a1a1a;
