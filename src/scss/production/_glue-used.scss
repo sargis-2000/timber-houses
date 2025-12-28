@@ -46,6 +46,14 @@
     }
   }
 
+  picture {
+    flex: 1;
+
+    img {
+      width: 100%;
+    }
+  }
+
   &__btn-wrapper {
     max-width: 213px;
     margin-top: auto;
