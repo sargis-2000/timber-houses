@@ -1,4 +1,10 @@
 .production-hero {
+  padding-top: 24px;
+
+  .breadcrumbs {
+    margin-top: 0;
+  }
+
   &__title {
     margin-bottom: 32px;
   }

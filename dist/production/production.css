@@ -650,6 +650,12 @@ input {
   color: #202020;
 }
 
+.production-hero {
+  padding-top: 24px;
+}
+.production-hero .breadcrumbs {
+  margin-top: 0;
+}
 .production-hero__title {
   margin-bottom: 32px;
 }
