@@ -1,5 +1,5 @@
-@use "../variables" as *;
-@use "../mixins/media" as *;
+@use "./variables" as *;
+@use "./mixins/media" as *;
 
 .projects-slider-wrapper {
   display: flex;
@@ -9,6 +9,10 @@
 
 .projects-slider {
   width: 100%;
+
+  img {
+    width: 100%;
+  }
 
   .bottom-container {
     display: flex;

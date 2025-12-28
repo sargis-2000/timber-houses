@@ -1,5 +1,9 @@
 import { menu } from "./modules/menu.js"
 import { profilesProducesSlider } from "./modules/profiles-produces-slider.js"
+import { timberProjects } from "./modules/timber-projects.js"
+import { projectsSlider } from "./modules/projects-slider.js"
 
 menu()
 profilesProducesSlider()
+timberProjects()
+projectsSlider('.production-gallery__slider')

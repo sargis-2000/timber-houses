@@ -1739,6 +1739,9 @@ input {
 .projects-slider {
   width: 100%;
 }
+.projects-slider img {
+  width: 100%;
+}
 .projects-slider .bottom-container {
   display: flex;
   justify-content: space-between;

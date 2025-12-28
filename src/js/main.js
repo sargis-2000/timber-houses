@@ -8,6 +8,6 @@ import { feedbacksSlider } from "./modules/feedbacks-slider.js"
 projectCalcModal()
 menu()
 profilesProducesSlider()
-projectsSlider()
+projectsSlider('.projects-slider')
 tabSlider()
 feedbacksSlider()
