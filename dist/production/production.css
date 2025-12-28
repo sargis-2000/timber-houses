@@ -932,6 +932,59 @@ input {
   color: #4d4d4d;
 }
 
+.trusted-timber {
+  background-color: #0d0d0d;
+  padding-block: 100px;
+}
+.trusted-timber .section-title {
+  color: #fff;
+  margin-bottom: 46px;
+}
+.trusted-timber__list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+.trusted-timber__list li {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 64px;
+  color: #fff;
+  padding: 40px;
+  border-right: 1px solid #333;
+  border-bottom: 1px solid #333;
+}
+.trusted-timber__list li:first-child {
+  padding-left: 0;
+}
+.trusted-timber__list li:nth-child(3n) {
+  border-right: 0;
+}
+.trusted-timber__list li:nth-child(4n) {
+  padding-left: 0;
+}
+.trusted-timber__list li:nth-last-child(-n+3) {
+  border-bottom: 0;
+}
+.trusted-timber__list li div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+.trusted-timber__list li h3 {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 125%;
+  letter-spacing: -0.02em;
+}
+.trusted-timber__list li p {
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 125%;
+  color: #ccc;
+}
+
 .product-types {
   padding-bottom: 120px;
 }

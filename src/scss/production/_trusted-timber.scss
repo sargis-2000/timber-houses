@@ -1,0 +1,64 @@
+@use "../variables" as *;
+
+.trusted-timber {
+  background-color: $dark-2-950;
+  padding-block: 100px;
+
+  .section-title {
+    color: $white;
+    margin-bottom: 46px;
+  }
+
+  &__list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+
+    li {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 64px;
+      color: $white;
+      padding: 40px;
+      border-right: 1px solid $dark-2-800;
+      border-bottom: 1px solid $dark-2-800;
+
+      &:first-child {
+        padding-left: 0;
+      }
+
+      &:nth-child(3n) {
+        border-right: 0;
+      }
+
+      &:nth-child(4n) {
+        padding-left: 0;
+      }
+
+      &:nth-last-child(-n+3) {
+        border-bottom: 0;
+      }
+
+      div {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 16px;
+      }
+
+      h3 {
+        font-weight: 500;
+        font-size: 16px;
+        line-height: 125%;
+        letter-spacing: -0.02em;
+      }
+
+      p {
+        font-weight: 500;
+        font-size: 14px;
+        line-height: 125%;
+        color: $dark-2-200;
+      }
+    }
+  }
+}
