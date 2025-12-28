@@ -1,0 +1,51 @@
+@use "../variables" as *;
+
+.production-statistics {
+  padding-block: 120px;
+
+  &__row {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    margin-bottom: 64px;
+  }
+
+  .section-title {
+    max-width: 650px;
+    flex: 1;
+  }
+
+  .section-text {
+    flex: 1;
+  }
+
+  &__list {
+    display: flex;
+    gap: 48px;
+
+    div {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+      flex: 1;
+    }
+
+    dt {
+      font-weight: 500;
+      font-size: 40px;
+      line-height: 100%;
+      letter-spacing: -0.02em;
+      color: $dark-2-500;
+    }
+
+    dd {
+      max-width: 186px;
+      font-weight: 500;
+      font-size: 16px;
+      line-height: 125%;
+      letter-spacing: -0.02em;
+      color: $dark-2-700;
+    }
+  }
+}

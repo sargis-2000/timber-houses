@@ -1,5 +1,5 @@
-@use "../variables" as *;
-@use "../mixins/media" as *;
+@use "./variables" as *;
+@use "./mixins/media" as *;
 
 .profiles-produced {
   padding-block: clamp(4rem, 8.33vw, 7.5rem);

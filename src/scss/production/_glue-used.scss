@@ -1,0 +1,58 @@
+@use "../variables" as *;
+
+.glue-used {
+  padding-bottom: 120px;
+
+  &__row {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    margin-bottom: 48px;
+  }
+
+  &__title {
+    font-weight: 500;
+    font-size: 40px;
+    line-height: 100%;
+    letter-spacing: -0.02em;
+    color: $dark-2-500;
+    flex: 1;
+  }
+
+  &__text {
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 125%;
+    letter-spacing: -0.02em;
+    color: $dark-2-700;
+    flex: 1;
+  }
+
+  &__left {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    flex: 1;
+
+    ul {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-weight: 500;
+      font-size: 16px;
+      line-height: 125%;
+      letter-spacing: -0.02em;
+      color: $dark-2-700;
+    }
+  }
+
+  &__btn-wrapper {
+    max-width: 213px;
+    margin-top: auto;
+  }
+
+  &__content {
+    display: flex;
+
+  }
+}

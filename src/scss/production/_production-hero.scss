@@ -1,0 +1,22 @@
+.production-hero {
+  &__title {
+    margin-bottom: 32px;
+  }
+
+  &__content {
+    display: flex;
+    gap: 16px;
+  }
+
+  &__text {
+    margin-bottom: 32px;
+  }
+
+  &__left {
+    flex: 1;
+  }
+
+  &__btn-wrapper {
+    max-width: 213px;
+  }
+}
