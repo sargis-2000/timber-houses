@@ -4,6 +4,8 @@ import { profilesProducesSlider } from "./modules/profiles-produces-slider.js"
 import { projectsSlider } from "./modules/projects-slider.js"
 import { tabSlider } from "./modules/tab-slider.js"
 import { feedbacksSlider } from "./modules/feedbacks-slider.js"
+import { videoModal } from "./modules/video-modal.js"
+import { customSelect } from "./modules/custom-select.js"
 
 projectCalcModal()
 menu()
@@ -11,3 +13,5 @@ profilesProducesSlider()
 projectsSlider('.projects-slider')
 tabSlider()
 feedbacksSlider()
+videoModal()
+customSelect()

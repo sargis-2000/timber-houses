@@ -1,5 +1,6 @@
 @use "../variables" as *;
 @use "../mixins/media" as *;
+@use "../mixins/hover" as *;
 
 .feedbacks {
   padding-block: clamp(4rem, 8.33vw, 7.5rem);
@@ -95,12 +96,14 @@
       }
     }
 
-    &:hover:not(.feedbacks__btns-btn--active) {
-      color: $dark-2-500;
-    }
+    @include hover() {
+      &:hover:not(.feedbacks__btns-btn--active) {
+        color: $dark-2-500;
+      }
 
-    &:hover:not(.feedbacks__btns-btn--active) svg {
-      opacity: unset;
+      &:hover:not(.feedbacks__btns-btn--active) svg {
+        opacity: unset;
+      }
     }
   }
 
@@ -120,6 +123,7 @@
     @include media(767px) {
       width: 100%;
       max-width: unset;
+      overflow: hidden;
     }
   }
 

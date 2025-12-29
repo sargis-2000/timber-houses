@@ -1,5 +1,6 @@
 @use "../variables" as *;
 @use "../mixins/media" as *;
+@use "../mixins/hover" as *;
 
 .own-production {
   padding-top: clamp(3rem, 1.415rem + 6.76vw, 7.5rem);
@@ -123,11 +124,13 @@
   &__item-btn {
     max-width: 159px;
 
-    &:hover {
-      opacity: .8;
+    @include hover() {
+      &:hover {
+        opacity: .8;
 
-      span {
-        transform: rotate(45deg);
+        span {
+          transform: rotate(45deg);
+        }
       }
     }
   }
@@ -249,7 +252,9 @@
     margin-bottom: 0;
   }
 
-  &__bottom-play-btn {
+  .play-btn {
+    width: 86px;
+    height: 86px;
     position: absolute;
     top: 50%;
     left: 50%;

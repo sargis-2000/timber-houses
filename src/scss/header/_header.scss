@@ -2,6 +2,12 @@
 @use "../variables" as *;
 
 .header {
+  position: sticky;
+  top: 0;
+  background-color: $white;
+  z-index: 11;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+
   &__row {
     display: flex;
     align-items: center;

@@ -1,10 +1,13 @@
+import { scrollTabIntoView } from "../utils/scrollTabIntoView.js"
+
 export function feedbacksSlider() {
   // Получаем все кнопки управления отзывами
   // Каждая кнопка соответствует конкретному слайду
-  const btns = [...document.querySelectorAll('.feedbacks__btns-btn')]
+  const tabBtns = [...document.querySelectorAll('.feedbacks__btns-btn')]
+  const tabContainer = document.querySelector('.feedbacks__btns')
 
   // Если хотя бы один элемент не найден — выходим
-  if (!btns) return
+  if (!tabBtns.length || !tabContainer) return
 
   // Инициализация Swiper
   const swiper = new Swiper('.feedbacks__slider', {
@@ -17,23 +20,19 @@ export function feedbacksSlider() {
     // Центрируем активный слайд
     centeredSlides: true,
 
-    // Начальный активный слайд (второй по счёту)
-    initialSlide: 1,
-
     // События Swiper
     on: {
       // Срабатывает при инициализации слайдера
       init({ realIndex }) {
         // Делаем кнопку активной,
         // соответствующую стартовому слайду
-        btns[realIndex]
-          .classList.add('feedbacks__btns-btn--active')
+        toggleTabBtn(realIndex)
       },
 
       // Срабатывает при смене слайда
       slideChange({ realIndex }) {
         // Ищем кнопку, которая сейчас активна
-        const activeBtn = btns.find(btn =>
+        const activeBtn = tabBtns.find(btn =>
           btn.classList.contains('feedbacks__btns-btn--active')
         )
 
@@ -44,9 +43,8 @@ export function feedbacksSlider() {
 
         // Активируем кнопку,
         // соответствующую новому текущему слайду
-        btns[realIndex]
-          .classList.toggle('feedbacks__btns-btn--active')
-      }
+        toggleTabBtn(realIndex)
+      },
     },
 
     // Адаптивные настройки
@@ -73,12 +71,18 @@ export function feedbacksSlider() {
     }
   })
 
+  function toggleTabBtn(index) {
+    tabBtns[index].classList.toggle('feedbacks__btns-btn--active')
+    scrollTabIntoView(tabBtns[index], tabContainer)
+  }
+
   // Навешиваем клик на кнопки
-  btns.forEach((btn, index) => {
+  tabBtns.forEach((btn, index) => {
     btn.addEventListener('click', () => {
       // При клике по кнопке переключаемся
       // на соответствующий слайд
       swiper.slideTo(index)
+      scrollTabIntoView(tabBtns[index], tabContainer)
     })
   })
 }

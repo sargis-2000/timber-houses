@@ -138,10 +138,12 @@ a {
   text-decoration: none;
   transition: opacity 0.2s, background-color 0.2s, color 0.2s;
 }
-a:hover {
-  color: inherit;
-  text-decoration: none !important;
-  opacity: 0.7;
+@media (hover: hover) {
+  a:hover {
+    color: inherit;
+    text-decoration: none !important;
+    opacity: 0.7;
+  }
 }
 
 button {
@@ -150,8 +152,10 @@ button {
   transition: background-color 0.2s, opacity 0.2s, color 0.2s;
   border: none;
 }
-button:hover {
-  opacity: 0.85;
+@media (hover: hover) {
+  button:hover {
+    opacity: 0.85;
+  }
 }
 
 img {
@@ -215,14 +219,22 @@ input {
   transition: 0.2s;
   flex-shrink: 0;
 }
+@media (hover: hover) {
+  .btn-wrapper button:hover,
+  .btn-wrapper a:hover {
+    opacity: 1;
+  }
+}
 .btn-wrapper.dark-50 button, .btn-wrapper.dark-50 a, .btn-wrapper.dark-50 span {
   background-color: #f2f2f2;
 }
 .btn-wrapper.dark-500 button, .btn-wrapper.dark-500 a, .btn-wrapper.dark-500 span {
   background-color: #202020;
 }
-.btn-wrapper.dark-500:hover button, .btn-wrapper.dark-500:hover a, .btn-wrapper.dark-500:hover span {
-  background-color: #4d4d4d;
+@media (hover: hover) {
+  .btn-wrapper.dark-500:hover button, .btn-wrapper.dark-500:hover a, .btn-wrapper.dark-500:hover span {
+    background-color: #4d4d4d;
+  }
 }
 .btn-wrapper.dark-600 button, .btn-wrapper.dark-600 a, .btn-wrapper.dark-600 span {
   background-color: #666;
@@ -230,10 +242,12 @@ input {
 .btn-wrapper.dark-700 button, .btn-wrapper.dark-700 a, .btn-wrapper.dark-700 span {
   background-color: #4d4d4d;
 }
-.btn-wrapper:hover span {
-  transform: rotate(45deg);
+@media (hover: hover) {
+  .btn-wrapper:hover span {
+    transform: rotate(45deg);
+  }
 }
-@media (max-width: 767px) {
+@media (hover: hover) and (max-width: 767px) {
   .btn-wrapper:hover span {
     transform: rotate(0);
   }
@@ -401,6 +415,13 @@ input {
   height: calc(100% - 80px);
 }
 
+.header {
+  position: sticky;
+  top: 0;
+  background-color: #fff;
+  z-index: 11;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
 .header__row {
   display: flex;
   align-items: center;
@@ -959,12 +980,14 @@ input {
   letter-spacing: -0.02em;
   color: #999;
 }
-.tab-slider__btns-btn:hover {
-  color: #202020;
-  opacity: 1;
-}
-.tab-slider__btns-btn:hover svg {
-  opacity: 1;
+@media (hover: hover) {
+  .tab-slider__btns-btn:hover {
+    color: #202020;
+    opacity: 1;
+  }
+  .tab-slider__btns-btn:hover svg {
+    opacity: 1;
+  }
 }
 .tab-slider__btns-btn svg {
   transition: 0.2s;

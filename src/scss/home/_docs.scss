@@ -1,5 +1,6 @@
 @use "../variables" as *;
 @use "../mixins/media" as *;
+@use "../mixins/hover" as *;
 
 .docs {
   padding-block: clamp(4rem, 8.33vw, 7.5rem);
@@ -39,8 +40,10 @@
       height: 100%;
     }
 
-    &:hover {
-      background-color: $dark-2-50;
+    @include hover() {
+      &:hover {
+        background-color: $dark-2-50;
+      }
     }
   }
 

@@ -1,5 +1,6 @@
 @use "./variables" as *;
 @use "./mixins/media" as *;
+@use "./mixins/hover" as *;
 
 .tab-slider {
   padding-block: clamp(4rem, 8.33vw, 7.5rem);
@@ -94,13 +95,15 @@
     letter-spacing: -0.02em;
     color: $dark-2-400;
 
-    &:hover {
-      color: $dark-2-500;
-      opacity: 1;
-    }
+    @include hover() {
+      &:hover {
+        color: $dark-2-500;
+        opacity: 1;
+      }
 
-    &:hover svg {
-      opacity: 1;
+      &:hover svg {
+        opacity: 1;
+      }
     }
 
     svg {

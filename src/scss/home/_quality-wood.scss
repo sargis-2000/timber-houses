@@ -1,5 +1,6 @@
 @use "../variables" as *;
 @use "../mixins/media" as *;
+@use "../mixins/hover" as *;
 
 .quality-wood {
   &__title {
@@ -58,8 +59,10 @@
       border: none;
     }
 
-    &:hover {
-      background-color: $dark-2-500;
+    @include hover() {
+      &:hover {
+        background-color: $dark-2-500;
+      }
     }
 
     @include media(1199px) {

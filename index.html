@@ -415,7 +415,7 @@
       <div class="home-hero__modal">
         <div class="container">
           <div class="home-hero__modal-inner">
-            <h2 class="home-hero__modal-title">
+            <h2 class="section-title home-hero__modal-title">
               Расскажите о доме своей мечты, и мысоставим для вас эксклюзивное коммерческое предложение
             </h2>
 
@@ -559,7 +559,7 @@
                 >
               </picture>
 
-              <button class="own-production__bottom-play-btn" type="button"></button>
+              <button class="own-production__bottom-play-btn play-btn" type="button"></button>
             </div>
 
             <p class="own-production__bottom-text">
@@ -583,6 +583,24 @@
               <path d="M11 10H20.586L7.51501 23.071L8.92901 24.485L22 11.414V21H24V8H11V10Z" fill="currentColor" />
             </svg>
           </span>
+        </div>
+      </div>
+
+      <div class="video-modal">
+        <div class="video-modal__inner">
+          <button class="video-modal__close-btn" type="button">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M20.707 4.70703L19.293 3.29303L12 10.586L4.70697 3.29303L3.29297 4.70703L10.586 12L3.29297 19.293L4.70697 20.707L12 13.414L19.293 20.707L20.707 19.293L13.414 12L20.707 4.70703Z" fill="#202020" />
+            </svg>
+          </button>
+
+          <iframe
+            width="560"
+            height="315"
+            src="https://www.youtube.com/embed/qJBQIqiCHYc?enablejsapi=1&si=jrkJJgbh0YbNRWme"
+            title="YouTube video player"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
         </div>
       </div>
     </section>
@@ -1782,8 +1800,8 @@
             <form>
               <ul>
                 <li class="select-item">
-                  <label for="project-type"></label>
-                  <select id="project-type" required>
+                  <label for="project-type-mobile"></label>
+                  <select id="project-type-mobile">
                     <option value="">
                       Тип проекта
                     </option>
@@ -1792,6 +1810,14 @@
                       проект 1
                     </option>
                   </select>
+
+                  <label for="project-type"></label>
+                  <input type="text" id="project-type" placeholder="Тип проекта" required readonly>
+
+                  <div class="select-dropdown">
+                    <span data-value="проект 1">проект 1</span>
+                    <span data-value="проект 2">проект 2</span>
+                  </div>
                 </li>
 
                 <li>
@@ -1800,8 +1826,8 @@
                 </li>
 
                 <li class="select-item">
-                  <label for="material-type"></label>
-                  <select id="material-type" required>
+                  <label for="material-type-mobile"></label>
+                  <select id="material-type-mobile">
                     <option value="">
                       Тип материала
                     </option>
@@ -1810,6 +1836,14 @@
                       материал 1
                     </option>
                   </select>
+
+                  <label for="material-type"></label>
+                  <input type="text" id="material-type" placeholder="Тип материала" required readonly>
+
+                  <div class="select-dropdown">
+                    <span data-value="материал 1">материал 1</span>
+                    <span data-value="материал 2">материал 2</span>
+                  </div>
                 </li>
               </ul>
 
