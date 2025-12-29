@@ -456,6 +456,9 @@ input {
   top: 0;
   background-color: #fff;
   z-index: 11;
+  transition: 0.2s;
+}
+.header--active {
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
 }
 .header__row {

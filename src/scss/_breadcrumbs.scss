@@ -1,7 +1,7 @@
 @use "./variables" as *;
 
 .breadcrumbs {
-  margin-top: clamp(0rem, -1.431rem + 6.11vw, 1.5rem);
+  margin-top: clamp(0.5rem, -0.643rem + 2.38vw, 1.5rem);
   margin-bottom: clamp(1rem, -0.908rem + 8.14vw, 3rem);
 
   ul {

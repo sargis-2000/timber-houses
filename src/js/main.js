@@ -6,6 +6,7 @@ import { tabSlider } from "./modules/tab-slider.js"
 import { feedbacksSlider } from "./modules/feedbacks-slider.js"
 import { videoModal } from "./modules/video-modal.js"
 import { customSelect } from "./modules/custom-select.js"
+import { setHeaderActive } from "./modules/set-header-active.js"
 
 projectCalcModal()
 menu()
@@ -15,3 +16,4 @@ tabSlider()
 feedbacksSlider()
 videoModal()
 customSelect()
+setHeaderActive()

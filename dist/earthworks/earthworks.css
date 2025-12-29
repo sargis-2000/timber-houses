@@ -420,6 +420,9 @@ input {
   top: 0;
   background-color: #fff;
   z-index: 11;
+  transition: 0.2s;
+}
+.header--active {
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
 }
 .header__row {
@@ -618,7 +621,7 @@ input {
 }
 
 .breadcrumbs {
-  margin-top: clamp(0rem, -1.431rem + 6.11vw, 1.5rem);
+  margin-top: clamp(0.5rem, -0.643rem + 2.38vw, 1.5rem);
   margin-bottom: clamp(1rem, -0.908rem + 8.14vw, 3rem);
 }
 .breadcrumbs ul {
