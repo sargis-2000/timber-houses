@@ -13,6 +13,10 @@
   >
   <link
     rel="stylesheet"
+    href="./dist/fancybox.css"
+  >
+  <link
+    rel="stylesheet"
     href="./dist/house-card/house-card.css"
   >
 </head>
@@ -709,7 +713,7 @@
               дома
             </h2>
             
-            <div class="hero-steps__floor">
+            <a href="/images/house-card-hero/step-img.png" class="hero-steps__floor" data-fancybox="houses">
               <span>
                 1 этаж
               </span>
@@ -731,9 +735,9 @@
                   loading="lazy"
                 >
               </picture>
-            </div>
+            </a>
 
-            <div class="hero-steps__floor">
+            <a href="/images/house-card-hero/step-img.png" class="hero-steps__floor" data-fancybox="houses">
               <span>
                 2 этаж
               </span>
@@ -755,7 +759,7 @@
                   loading="lazy"
                 >
               </picture>
-            </div>
+            </a>
           </li>
 
           <li>
@@ -1961,6 +1965,7 @@
   </footer>
 
   <script src="./src/js/swiper/swiper-bundle.min.js"></script>
+  <script src="./src/js/fancybox/fancybox.umd.js"></script>
   <script src="./src/js/house-card.js" type="module"></script>
 </body>
 </html>
