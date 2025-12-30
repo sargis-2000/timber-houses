@@ -1,0 +1,12 @@
+@mixin after-hero-item-icon($src) {
+  &::before {
+    position: absolute;
+    content: '';
+    top: -43px;
+    right: -53px;
+    width: 228px;
+    height: 228px;
+    background: url($src) no-repeat;
+    background-size: contain;
+  }
+}

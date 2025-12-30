@@ -1,7 +1,12 @@
 @use "./variables" as *;
+@use "./mixins/after-hero-item-icon" as *;
 
 .after-hero {
   padding-block: 120px;
+
+  img {
+    width: 100%;
+  }
 
   &__title {
     margin-bottom: 24px;
@@ -28,14 +33,17 @@
   }
 
   &__item {
+    position: relative;
     max-width: 318px;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
     background-color: $dark-2-500;
     padding: 24px;
+    overflow: hidden;
 
     span {
+      position: relative;
       font-weight: 500;
       font-size: 14px;
       line-height: 125%;
@@ -43,6 +51,7 @@
     }
 
     h3 {
+      position: relative;
       font-weight: 500;
       font-size: 24px;
       line-height: 120%;
@@ -50,9 +59,24 @@
       color: $white;
       margin-bottom: 16px;
     }
+
+    &.masonry-item {
+      @include after-hero-item-icon("/images/included-service/icon.svg");
+    }
   }
 
   &__btn-wrapper {
+    position: relative;
     max-width: 220px;
+  }
+
+  &--reverse {
+    .after-hero__item {
+      order: -1;
+    }
+
+    picture {
+      order: 1;
+    }
   }
 }

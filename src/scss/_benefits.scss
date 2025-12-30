@@ -59,10 +59,20 @@
         border-right: 0;
       }
 
+      &:nth-child(4n) {
+        padding-left: 0;
+      }
+
       &:last-child {
         border-bottom: 0;
         padding-left: 0;
       }
+    }
+  }
+
+  &.masonry-benefits {
+    li:last-child {
+      padding-left: 40px;
     }
   }
 }

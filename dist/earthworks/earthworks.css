@@ -693,6 +693,9 @@ input {
 .after-hero {
   padding-block: 120px;
 }
+.after-hero img {
+  width: 100%;
+}
 .after-hero__title {
   margin-bottom: 24px;
 }
@@ -714,20 +717,24 @@ input {
   color: #202020;
 }
 .after-hero__item {
+  position: relative;
   max-width: 318px;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
   background-color: #202020;
   padding: 24px;
+  overflow: hidden;
 }
 .after-hero__item span {
+  position: relative;
   font-weight: 500;
   font-size: 14px;
   line-height: 125%;
   color: #ccc;
 }
 .after-hero__item h3 {
+  position: relative;
   font-weight: 500;
   font-size: 24px;
   line-height: 120%;
@@ -735,8 +742,25 @@ input {
   color: #fff;
   margin-bottom: 16px;
 }
+.after-hero__item.masonry-item::before {
+  position: absolute;
+  content: "";
+  top: -43px;
+  right: -53px;
+  width: 228px;
+  height: 228px;
+  background: url("/images/included-service/icon.svg") no-repeat;
+  background-size: contain;
+}
 .after-hero__btn-wrapper {
+  position: relative;
   max-width: 220px;
+}
+.after-hero--reverse .after-hero__item {
+  order: -1;
+}
+.after-hero--reverse picture {
+  order: 1;
 }
 
 .choice-2 {
@@ -888,9 +912,15 @@ input {
 .benefits__list li:nth-child(3n) {
   border-right: 0;
 }
+.benefits__list li:nth-child(4n) {
+  padding-left: 0;
+}
 .benefits__list li:last-child {
   border-bottom: 0;
   padding-left: 0;
+}
+.benefits.masonry-benefits li:last-child {
+  padding-left: 40px;
 }
 
 .tab-slider {
