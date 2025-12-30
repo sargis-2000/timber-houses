@@ -2,8 +2,10 @@ import { menu } from "./modules/menu.js"
 import { houseCardSlider } from "./modules/house-card-slider.js"
 import { suggestedHousesToggle } from "./modules/suggested-houses-toggle.js"
 import { setHeaderActive } from "./modules/set-header-active.js"
+import { houseCardDetailsShow } from "./modules/house-card-details-show.js"
 
 menu()
 houseCardSlider()
 suggestedHousesToggle()
 setHeaderActive()
+houseCardDetailsShow()
