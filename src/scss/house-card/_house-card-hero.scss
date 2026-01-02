@@ -122,6 +122,11 @@
   &__btns {
     display: flex;
     gap: 8px;
+    text-align: center;
+
+    @include media(369px) {
+      flex-direction: column;
+    }
   }
 
   &__right-title {
