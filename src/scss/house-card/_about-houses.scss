@@ -1,22 +1,49 @@
 @use "../variables" as *;
+@use "../mixins/media" as *;
 
 .about-houses {
-  margin-bottom: 120px;
+  margin-bottom: clamp(4rem, 8.33vw, 7.5rem);
 
   &__title {
     max-width: 805px;
-    margin-bottom: 24px;
+    margin-bottom: clamp(1rem, 0.429rem + 1.19vw, 1.5rem);
   }
 
   &__text {
     max-width: 667px;
-    margin-bottom: 64px;
+    margin-bottom: clamp(1.5rem, -1.357rem + 5.95vw, 4rem);
   }
 
   &__content {
     display: flex;
     align-items: flex-start;
-    gap: 120px;
+    gap: clamp(1rem, -6.429rem + 15.48vw, 7.5rem);
+
+    picture {
+      flex: 1;
+
+      @include media(1199px) {
+        flex: initial;
+        width: 50%;
+      }
+
+      @include media(767px) {
+        width: initial;
+      }
+    }
+
+    img {
+      height: 100%;
+    }
+
+    @include media(1199px) {
+      align-items: initial;
+      flex-direction: row-reverse;
+    }
+
+    @include media(767px) {
+      flex-direction: column-reverse;
+    }
   }
 
   &__desc {
@@ -54,10 +81,24 @@
       background: url("/images/common/ruler.svg") no-repeat;
       background-size: cover;
     }
+
+    @include media(1199px) {
+      max-width: unset;
+      flex: initial;
+      width: 50%;
+    }
+
+    @include media(767px) {
+      width: initial;
+    }
   }
 
   &__btn-wrapper {
     max-width: 216px;
     color: $dark-2-500;
+  }
+
+  @include media(1199px) {
+    padding-top: 64px;
   }
 }

@@ -1,4 +1,5 @@
 @use "./variables" as *;
+@use "./mixins/media" as *;
 
 .choice-2 {
   display: flex;
@@ -6,34 +7,41 @@
   justify-content: center;
   align-items: center;
   position: relative;
-  padding-block: 128px;
+  padding-block: clamp(6.563rem, 5.634rem + 1.93vw, 7.375rem);
+  padding-inline: 40px;
   background-color: $yellow-500;
   overflow: hidden;
 
   h2 {
+    position: relative;
     font-weight: 500;
-    font-size: 48px;
+    font-size: clamp(1.5rem, -0.214rem + 3.57vw, 3rem);
     line-height: 105%;
     letter-spacing: -0.03em;
     text-align: center;
     color: $dark-2-500;
     margin-bottom: 16px;
+    z-index: 1;
   }
 
   p {
+    position: relative;
     max-width: 680px;
     font-weight: 500;
-    font-size: 24px;
+    font-size: clamp(1.125rem, 0.696rem + 0.89vw, 1.5rem);
     line-height: 125%;
     letter-spacing: 0.02em;
     text-align: center;
     color: $dark-2-800;
     margin-bottom: 32px;
+    z-index: 1;
   }
 
   div {
+    position: relative;
     display: flex;
     gap: 8px;
+    z-index: 1;
   }
 
   &::before {
@@ -56,5 +64,9 @@
     background-size: cover;
     top: 110px;
     right: -242px;
+
+    @include media(767px) {
+      display: none;
+    }
   }
 }

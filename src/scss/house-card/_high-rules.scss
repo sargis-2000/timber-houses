@@ -1,10 +1,28 @@
 @use "../variables" as *;
+@use "../mixins/media" as *;
 
 .high-rules {
-  padding-block: 120px;
+  padding-block: clamp(4rem, 8.33vw, 7.5rem);
+
+  .container {
+    @include media(767px) {
+      padding-inline: 0;
+    }
+  }
+
+  img {
+    @include media(767px) {
+      min-height: 652px;
+      object-fit: cover;
+    }
+  }
 
   &__title {
-    margin-bottom: 48px;
+    margin-bottom: clamp(1.5rem, -0.214rem + 3.57vw, 3rem);
+
+    @include media(767px) {
+      padding-inline: 15px;
+    }
   }
 
   &__content {
@@ -28,7 +46,7 @@
       padding: 24px;
       flex: 1;
       font-weight: 500;
-      font-size: 14px;
+      font-size: clamp(0.75rem, 0.607rem + 0.3vw, 0.875rem);
       line-height: 125%;
       color: $white;
       border-right: 1px solid $white;
@@ -36,6 +54,12 @@
 
       span {
         color: $dark-2-50;
+      }
+
+      @include media(1199px) {
+        flex: initial;
+        flex-shrink: 0;
+        width: 220px;
       }
     }
 
@@ -46,5 +70,13 @@
     li:hover {
       background-color: $dark-2-500;
     }
+
+    @include media(1199px) {
+      overflow-x: auto;
+    }
+  }
+
+  @include media(767px) {
+    padding-bottom: 0;
   }
 }

@@ -1,15 +1,22 @@
 @use "../variables" as *;
+@use "../mixins/media" as *;
 
 .breadcrumbs {
   margin-bottom: clamp(1rem, 0.429rem + 1.19vw, 1.5rem) !important;
 }
 
 .hero {
-  margin-bottom: 120px;
+  margin-bottom: clamp(0rem, -8.571rem + 17.86vw, 7.5rem);
+
+  .container {
+    @include media(1199px) {
+      padding-inline: 0;
+    }
+  }
 }
 
 .hero-slider {
-  margin-bottom: clamp(1rem, 0.824rem + 0.75vw, 1.5rem);
+  margin-bottom: clamp(1rem, 0.648rem + 1.5vw, 2rem);
 
   &__btn {
     position: absolute;
@@ -58,13 +65,23 @@
     .swiper-pagination-bullet-active {
       background-color: $dark-2-50;
     }
+
+    @include media(1199px) {
+      left: 50%;
+      transform: translateX(-50%);
+      right: unset;
+    }
   }
 }
 
 .hero-desc {
   display: flex;
   gap: 16px;
-  margin-bottom: 32px;
+  margin-bottom: clamp(1.5rem, 0.929rem + 1.19vw, 2rem);
+
+  @include media(1199px) {
+    flex-direction: column;
+  }
 
   &__left {
     flex: 1;
@@ -75,12 +92,12 @@
   }
 
   &__title {
-    margin-bottom: 24px;
+    margin-bottom: clamp(0.5rem, 0.148rem + 1.5vw, 1.5rem);
   }
 
   &__text {
     font-weight: 500;
-    font-size: 16px;
+    font-size: clamp(0.875rem, 0.732rem + 0.3vw, 1rem);
     line-height: 125%;
     letter-spacing: -0.02em;
     color: $dark-2-500;
@@ -109,7 +126,7 @@
 
   &__right-title {
     font-weight: 500;
-    font-size: 24px;
+    font-size: clamp(1.125rem, 0.696rem + 0.89vw, 1.5rem);
     line-height: 120%;
     letter-spacing: -0.02em;
     color: $dark-2-500;
@@ -119,23 +136,28 @@
   &__right-text {
     max-width: 545px;
     font-weight: 500;
-    font-size: 14px;
+    font-size: clamp(0.75rem, 0.607rem + 0.3vw, 0.875rem);
     line-height: 125%;
     color: $dark-600;
     margin-bottom: 8px;
   }
+
+  @include media(1199px) {
+    padding-inline: 15px;
+  }
 }
 
 .hero-options {
-  display: flex;
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
   gap: 16px;
-  margin-bottom: 84px;
+  margin-bottom: clamp(3rem, 0.429rem + 5.36vw, 5.25rem);
 
   li {
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    gap: 90px;
+    gap: clamp(0.625rem, -5.089rem + 11.9vw, 5.625rem);
     border-right: 1px solid $dark-2-100;
     padding: 16px;
     font-weight: 500;
@@ -143,7 +165,6 @@
     line-height: 125%;
     letter-spacing: -0.02em;
     color: $dark-2-500;
-    flex: 1;
 
     span {
       font-weight: 500;
@@ -151,22 +172,87 @@
       line-height: 125%;
       color: $dark-2-600;
     }
+
+    @include media(1199px) {
+      border-bottom: 1px solid $dark-2-100;
+    }
+  }
+
+  li:nth-child(4n) {
+    @include media(1199px) {
+      border-right: 0;
+    }
+  }
+
+  li:nth-child(2n) {
+    @include media(767px) {
+      border-right: 0;
+    }
+  }
+
+  li:nth-last-child(-n+4) {
+    @include media(1199px) {
+      border-bottom: 0;
+    }
+
+    @include media(767px) {
+      border-bottom: 1px solid $dark-2-100;
+    }
+  }
+
+  li:nth-last-child(-n+2) {
+    @include media(767px) {
+      border-bottom: 0;
+    }
   }
 
   li:last-child {
     border: 0;
+  }
+
+  @include media(1199px) {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0;
+    padding-inline: 15px;
+  }
+
+  @include media(767px) {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0;
   }
 }
 
 .hero-steps {
   display: flex;
   flex-direction: column;
-  gap: 84px;
+  gap: clamp(3rem, 0.429rem + 5.36vw, 5.25rem);
 
   li {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 16px;
+
+    @include media(1199px) {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  li:nth-child(1) {
+    @include media(767px) {
+      padding-inline: 15px;
+    }
+
+    @include media(585px) {
+      overflow-x: auto;
+      grid-template-columns: 1fr repeat(1, 270px);
+    }
+
+    .hero-steps__title {
+      @include media(585px) {
+        position: sticky;
+        left: 0;
+      }
+    }
   }
 
   li:nth-child(2) {
@@ -176,6 +262,41 @@
       justify-content: space-between;
       padding: 24px;
     }
+
+    .hero-steps__title {
+      @include media(767px) {
+        padding-inline: 15px;
+      }
+    }
+
+    @include media(767px) {
+      grid-template-columns: repeat(1, 1fr);
+      gap: 0;
+    }
+  }
+
+  li:nth-child(3) {
+    .hero-steps__title {
+      @include media(1199px) {
+        padding-inline: 15px;
+      }
+    }
+
+    @include media(1199px) {
+      .hero-steps__equipment:not(.hero-steps__equipment2) {
+        border-left: 0;
+      }
+    }
+
+    @include media(767px) {
+      padding-inline: 15px;
+      grid-template-columns: repeat(1, 1fr);
+      gap: 0;
+    }
+
+    @include media(585px) {
+      grid-template-columns: repeat(1, 1fr);
+    }
   }
 
   &__package2 {
@@ -183,13 +304,20 @@
     justify-content: unset !important;
   }
 
+  &__package:not(.hero-steps__package2) {
+    @include media(1199px) {
+      border-left: 0;
+    }
+
+    gap: 24px;
+  }
+
   &__title {
     font-weight: 500;
-    font-size: 40px;
+    font-size: clamp(1.5rem, 0.357rem + 2.38vw, 2.5rem);
     line-height: 100%;
     letter-spacing: -0.02em;
     color: $dark-2-500;
-    flex: 1;
   }
 
   &__floor {
@@ -197,7 +325,7 @@
     border: 1px solid $dark-2-100;
     padding: 25px;
     font-weight: 500;
-    font-size: 24px;
+    font-size: clamp(1.125rem, 0.696rem + 0.89vw, 1.5rem);
     line-height: 120%;
     letter-spacing: -0.02em;
     color: $dark-2-500;
@@ -208,11 +336,28 @@
       left: 19px;
       right: 19px;
     }
+
+    @include media(1199px) {
+      grid-row: 2;
+    }
+
+    @include media(585px) {
+      width: 270px;
+    }
   }
 
   &__package {
     border-left: 1px solid $dark-2-100;
-    flex: 1;
+
+    @include media(1199px) {
+      grid-row: 2;
+    }
+
+    @include media(767px) {
+      grid-row: unset;
+      border-bottom: 1px solid $dark-2-100;
+      border-left: 0;
+    }
   }
 
   &__package-items {
@@ -222,7 +367,7 @@
 
     p {
       font-weight: 500;
-      font-size: 16px;
+      font-size: clamp(0.875rem, 0.732rem + 0.3vw, 1rem);
       line-height: 125%;
       letter-spacing: -0.02em;
       color: $dark-2-500;
@@ -230,7 +375,7 @@
 
     span {
       font-weight: 500;
-      font-size: 14px;
+      font-size: clamp(0.75rem, 0.607rem + 0.3vw, 0.875rem);
       line-height: 125%;
       color: $dark-2-600;
     }
@@ -244,7 +389,7 @@
 
     h3 {
       font-weight: 500;
-      font-size: 24px;
+      font-size: clamp(1.125rem, 0.696rem + 0.89vw, 1.5rem);
       line-height: 120%;
       letter-spacing: -0.02em;
     }
@@ -268,7 +413,26 @@
     gap: 48px;
     padding: 24px;
     border-left: 1px solid $dark-2-100;
-    flex: 1;
+
+    @include media(1199px) {
+      grid-row: 2;
+    }
+
+    @include media(767px) {
+      grid-row: unset;
+      gap: 12px;
+      padding: 0;
+    }
+  }
+
+  &__equipment2 {
+    @include media(767px) {
+      border-left: 0;
+    }
+
+    .hero-steps__equipment-item:last-child {
+      border-bottom: 0;
+    }
   }
 
   &__equipment-item {
@@ -277,7 +441,7 @@
       align-items: center;
       gap: 16px;
       font-weight: 500;
-      font-size: 24px;
+      font-size: clamp(1.125rem, 0.696rem + 0.89vw, 1.5rem);
       line-height: 120%;
       letter-spacing: -0.02em;
       color: $dark-2-500;
@@ -286,10 +450,15 @@
 
     p {
       font-weight: 500;
-      font-size: 16px;
+      font-size: clamp(0.875rem, 0.732rem + 0.3vw, 1rem);
       line-height: 125%;
       letter-spacing: -0.02em;
       color: $dark-2-500;
+    }
+
+    @include media(767px) {
+      border-bottom: 1px solid $dark-2-100;
+      padding: 24px 0;
     }
   }
 }

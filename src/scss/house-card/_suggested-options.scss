@@ -1,12 +1,19 @@
 @use "../variables" as *;
+@use "../mixins/media" as *;
 
 .suggested-options {
+  .container {
+    @include media(767px) {
+      padding-inline: 0;
+    }
+  }
+
   &__row {
     display: grid;
     grid-template-columns: repeat(2, auto);
     justify-content: space-between;
     gap: 24px;
-    margin-bottom: 48px;
+    margin-bottom: clamp(2rem, 0.857rem + 2.38vw, 3rem);
 
     h2 {
       max-width: 630px;
@@ -14,10 +21,27 @@
 
     a {
       grid-column: 2;
+
+      @include media(1199px) {
+        grid-column: unset;
+      }
+
+      @include media(767px) {
+        display: none;
+      }
     }
 
     p {
       grid-column: 1;
+    }
+
+    @include media(1199px) {
+      grid-template-columns: repeat(1, 1fr);
+      justify-items: start;
+    }
+
+    @include media(767px) {
+      padding-inline: 15px;
     }
   }
 
@@ -28,6 +52,10 @@
 
     li {
       position: relative;
+
+      img {
+        width: 100%;
+      }
 
       &::before {
         position: absolute;
@@ -45,6 +73,15 @@
       &.active::before {
         opacity: unset;
       }
+    }
+
+    @include media(1199px) {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    @include media(767px) {
+      grid-template-columns: repeat(1, 1fr);
+      padding-inline: 15px;
     }
   }
 
@@ -82,7 +119,7 @@
 
     h3 {
       font-weight: 500;
-      font-size: 24px;
+      font-size: clamp(1.125rem, 0.767rem + 1.53vw, 1.5rem);
       line-height: 120%;
       letter-spacing: -0.02em;
       color: $white;
@@ -91,7 +128,7 @@
 
     p {
       font-weight: 500;
-      font-size: 14px;
+      font-size: clamp(0.75rem, 0.631rem + 0.51vw, 0.875rem);
       line-height: 125%;
       color: $white;
       transition: .2s;
@@ -103,5 +140,22 @@
   &__desc--disabled {
     background: transparent;
     backdrop-filter: blur(0);
+  }
+
+  &__btn-wrapper {
+    display: none;
+    margin-top: 16px;
+
+    @include media(767px) {
+      display: flex;
+    }
+  }
+
+  @include media(1199px) {
+    padding-block: 64px;
+  }
+
+  @include media(767px) {
+    padding-bottom: 0;
   }
 }

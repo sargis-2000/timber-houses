@@ -182,7 +182,7 @@ input {
 
 .section-title-big {
   font-weight: 500;
-  font-size: 60px;
+  font-size: clamp(2.25rem, 0.536rem + 3.57vw, 3.75rem);
   line-height: 90%;
   letter-spacing: -0.03em;
   color: #202020;
