@@ -751,6 +751,12 @@ input {
   gap: 8px;
   text-align: center;
 }
+@media (max-width: 767px) {
+  .hero-desc__btns a {
+    flex: 1;
+    padding: 19px;
+  }
+}
 @media (max-width: 369px) {
   .hero-desc__btns {
     flex-direction: column;
