@@ -1527,13 +1527,13 @@ input {
 }
 
 .timber-projects {
-  padding-block: 120px;
+  padding-block: clamp(4rem, 8.33vw, 7.5rem);
   background-color: #0d0d0d;
   overflow: hidden;
 }
 .timber-projects__title {
   color: #fff;
-  margin-bottom: 48px;
+  margin-bottom: clamp(1.5rem, -0.214rem + 3.57vw, 3rem);
 }
 .timber-projects__slider {
   overflow: visible;
@@ -1550,11 +1550,13 @@ input {
   width: 100%;
   display: flex;
   gap: 16px;
-  padding: 90px 16px 16px 16px;
+  padding: clamp(1.688rem, -2.813rem + 9.38vw, 5.625rem) clamp(0.5rem, -0.071rem + 1.19vw, 1rem) clamp(0.5rem, -0.071rem + 1.19vw, 1rem);
+  background: linear-gradient(180deg, rgba(13, 13, 13, 0) 0%, rgba(13, 13, 13, 0.88) 127.02%);
+  backdrop-filter: blur(1px);
 }
 .timber-projects__slide-header ul li {
   font-weight: 500;
-  font-size: 14px;
+  font-size: clamp(0.75rem, 0.607rem + 0.3vw, 0.875rem);
   line-height: 125%;
   color: #e6e6e6;
 }
@@ -1577,7 +1579,7 @@ input {
 }
 .timber-projects .swiper-slide h3 {
   font-weight: 500;
-  font-size: 16px;
+  font-size: clamp(0.875rem, 0.732rem + 0.3vw, 1rem);
   line-height: 125%;
   letter-spacing: -0.02em;
   color: #fff;
@@ -1585,8 +1587,15 @@ input {
 .timber-projects .swiper-slide img {
   transition: 0.2s;
 }
-.timber-projects .swiper-slide:hover img {
-  transform: scale(1.1);
+@media (hover: hover) {
+  .timber-projects .swiper-slide:hover img {
+    transform: scale(1.1);
+  }
+}
+@media (max-width: 1199px) {
+  .timber-projects .swiper-slide {
+    width: 310px;
+  }
 }
 
 .post {

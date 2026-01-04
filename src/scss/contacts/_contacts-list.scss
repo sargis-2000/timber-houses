@@ -1,13 +1,14 @@
 @use "../variables" as *;
+@use "../mixins/media" as *;
 
 .contacts-list-wrapper {
-  padding-bottom: 120px;
+  padding-bottom: clamp(4rem, 8.33vw, 7.5rem);
 }
 
 .contacts-list {
   display: flex;
   flex-direction: column;
-  gap: 120px;
+  gap: clamp(4rem, 8.33vw, 7.5rem);
 
   li {
     display: flex;
@@ -17,11 +18,16 @@
       display: flex;
       gap: 16px;
     }
+
+    @include media(1199px) {
+      gap: 24px;
+      flex-direction: column;
+    }
   }
 
   h2 {
     font-weight: 500;
-    font-size: 40px;
+    font-size: clamp(1.5rem, 0.357rem + 2.38vw, 2.5rem);
     line-height: 100%;
     letter-spacing: -0.02em;
     color: $dark-2-500;
@@ -30,7 +36,7 @@
 
   p {
     font-weight: 500;
-    font-size: 16px;
+    font-size: clamp(0.875rem, 0.732rem + 0.3vw, 1rem);
     line-height: 125%;
     letter-spacing: -0.02em;
     color: $dark-2-700;

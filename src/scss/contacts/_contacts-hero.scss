@@ -1,20 +1,44 @@
 @use "../variables" as *;
+@use "../mixins/media" as *;
+
+.breadcrumbs {
+  margin-bottom: clamp(1.5rem, -0.214rem + 3.57vw, 3rem);
+}
 
 .contacts-hero {
-  padding-bottom: 120px;
+  padding-bottom: clamp(4rem, 8.33vw, 7.5rem);
+
+  .container {
+    @include media(767px) {
+      padding-inline: 0;
+    }
+  }
 
   &__content {
     display: flex;
     align-items: flex-start;
     gap: 16px;
+
+    @include media(1199px) {
+      flex-direction: column;
+      gap: 48px;
+    }
   }
 
   &__title {
-    margin-bottom: 24px;
+    margin-bottom: clamp(1rem, 0.429rem + 1.19vw, 1.5rem);
+
+    @include media(767px) {
+      padding-inline: 15px;
+    }
   }
 
   &__text {
-    margin-bottom: 24px;
+    margin-bottom: clamp(1rem, 0.429rem + 1.19vw, 1.5rem);
+
+    @include media(767px) {
+      padding-inline: 15px;
+    }
   }
 
   &__btn-wrapper {
@@ -55,6 +79,10 @@
       &:last-child {
         margin-bottom: 0;
       }
+    }
+
+    @include media(767px) {
+      padding-inline: 15px;
     }
   }
 }
