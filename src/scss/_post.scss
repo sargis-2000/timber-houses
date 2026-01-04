@@ -1,5 +1,6 @@
 @use "./variables" as *;
 @use "./mixins/media" as *;
+@use "./mixins/hover" as *;
 
 .post {
   padding-block: clamp(2rem, 1.429rem + 1.19vw, 2.5rem);
@@ -45,8 +46,10 @@
       height: 80px;
     }
 
-    &:hover span {
-      transform: rotate(45deg);
+    @include hover() {
+      &:hover span {
+        transform: rotate(45deg);
+      }
     }
   }
 

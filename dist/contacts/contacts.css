@@ -905,8 +905,10 @@ input {
   width: 80px;
   height: 80px;
 }
-.post__link-row:hover span {
-  transform: rotate(45deg);
+@media (hover: hover) {
+  .post__link-row:hover span {
+    transform: rotate(45deg);
+  }
 }
 .post ul {
   display: flex;
