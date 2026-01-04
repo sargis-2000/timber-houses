@@ -821,22 +821,29 @@ input {
 }
 
 .post {
-  padding-block: 40px;
+  padding-block: clamp(2rem, 1.429rem + 1.19vw, 2.5rem);
   background-color: #1a1a1a;
 }
 .post h2 {
   max-width: 487px;
   font-weight: 500;
-  font-size: 24px;
+  font-size: clamp(1.125rem, 0.696rem + 0.89vw, 1.5rem);
   line-height: 120%;
   letter-spacing: -0.02em;
   color: #fff;
-  margin-bottom: 24px;
+  margin-bottom: clamp(1rem, 0.429rem + 1.19vw, 1.5rem);
 }
 .post__content {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  gap: 40px;
+}
+@media (max-width: 767px) {
+  .post__content {
+    flex-direction: column;
+    align-items: start;
+  }
 }
 .post__link-row {
   display: flex;
@@ -862,7 +869,7 @@ input {
 }
 .post ul li {
   font-weight: 500;
-  font-size: 14px;
+  font-size: clamp(0.75rem, 0.607rem + 0.3vw, 0.875rem);
   line-height: 125%;
   color: #b3b3b3;
 }

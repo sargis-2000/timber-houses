@@ -1,11 +1,23 @@
 @use "../variables" as *;
+@use "../mixins/media" as *;
+@use "../mixins/hover" as *;
 
 .roofing-materials {
-  padding-bottom: 120px;
+  padding-bottom: clamp(4rem, 8.33vw, 7.5rem);
+
+  .container {
+    @include media(1199px) {
+      padding-inline: 0;
+    }
+  }
 
   &__title {
     max-width: 1018px;
-    margin-bottom: 40px;
+    margin-bottom: clamp(2rem, 1.429rem + 1.19vw, 2.5rem);
+
+    @include media(1199px) {
+      padding-inline: 15px;
+    }
   }
 
   &__list {
@@ -28,24 +40,34 @@
 
       img {
         transition: .2s;
+
+        @include media(1199px) {
+          min-height: 408px;
+        }
       }
 
-      &:hover .btn-link-circle {
-        background-color: $dark-2-500;
-        color: $white;
+      @include hover() {
+        &:hover .btn-link-circle {
+          background-color: $dark-2-500;
+          color: $white;
+        }
+
+        &:hover img {
+          transform: scale(1.1);
+        }
       }
 
-      &:hover .roofing-materials__items-bottom {
-        grid-template-rows: 1fr 1fr;
+      @include media(1199px) {
+        flex-shrink: 0;
+        width: 310px;
       }
+    }
 
-      &:hover p {
-        margin-bottom: 16px;
-      }
-
-      &:hover img {
-        transform: scale(1.1);
-      }
+    @include media(1199px) {
+      display: flex;
+      overflow-x: auto;
+      padding-inline: 15px;
+      gap: 8px;
     }
   }
 
@@ -69,12 +91,11 @@
   }
 
   &__items-bottom {
-    display: grid;
-    grid-template-columns: repeat(1, 1fr);
-    grid-template-rows: 1fr 0fr;
+    display: flex;
+    flex-direction: column;
     padding: 42px 16px 16px 16px;
     background: linear-gradient(180deg, rgba(13, 13, 13, 0) 0.87%, rgba(13, 13, 13, 0.8) 60.42%, rgba(13, 13, 13, 0.9) 99.13%);
-    backdrop-filter: blur(5px);
+    backdrop-filter: blur(1px);
     transition: .2s;
 
     h3 {
@@ -94,6 +115,11 @@
       margin-bottom: 8px;
       transition: .2s;
       overflow: hidden;
+      height: 0;
+
+      @include media(1199px) {
+        height: unset;
+      }
     }
 
     span {
@@ -102,5 +128,13 @@
       line-height: 125%;
       color: $dark-2-100;
     }
+  }
+
+  @include media(1199px) {
+    padding-top: 64px;
+  }
+
+  @include media(767px) {
+    padding-top: 24px;
   }
 }

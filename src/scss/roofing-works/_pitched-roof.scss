@@ -1,7 +1,8 @@
 @use "../variables" as *;
+@use "../mixins/media" as *;
 
 .pitched-roof {
-  padding-block: 120px;
+  padding-block: clamp(4rem, 8.33vw, 7.5rem);
 
   &__title {
     margin-bottom: 24px;
@@ -10,6 +11,21 @@
   &__text {
     max-width: 704px;
     margin-bottom: 64px;
+  }
+
+  &__arrow {
+    display: none;
+    justify-self: end;
+    transform: translateY(-10px);
+    transition: .2s;
+
+    @include media(1200px) {
+      display: initial;
+    }
+  }
+
+  &__arrow--active {
+    rotate: 90deg;
   }
 
   &__list {
@@ -27,9 +43,23 @@
       &.active img {
         opacity: 1;
       }
+
+      picture {
+        @include media(1200px) {
+          grid-column: span 2;
+          margin-bottom: 16px;
+        }
+      }
+
+      @include media(1200px) {
+        height: 142px;
+        gap: 0;
+        padding: 16px 8px;
+      }
     }
 
     img {
+      width: 100%;
       opacity: 0;
       transition: .2s;
     }
@@ -45,20 +75,47 @@
 
     span {
       font-weight: 500;
-      font-size: 16px;
+      font-size: clamp(0.875rem, 0.732rem + 0.3vw, 1rem);
       line-height: 125%;
       letter-spacing: -0.02em;
       color: $dark-2-500;
+    }
+
+    @include media(1200px) {
+      margin-bottom: clamp(1.5rem, 1.023rem + 2.04vw, 2rem);
+      order: 0;
     }
   }
 
   p {
     max-width: 628px;
     font-weight: 500;
-    font-size: 16px;
+    font-size: clamp(0.875rem, 0.732rem + 0.3vw, 1rem);
     line-height: 125%;
     letter-spacing: -0.02em;
     color: $dark-2-500;
+
+    @include media(1200px) {
+      display: -webkit-box;
+      text-overflow: ellipsis;
+      overflow: hidden;
+      -webkit-box-orient: vertical;
+      -webkit-line-clamp: 3;
+      min-height: 62px;
+      max-width: unset;
+      grid-column: span 2;
+      margin-bottom: 24px;
+
+      &.active {
+        display: initial;
+        overflow: visible;
+        min-height: unset;
+      }
+    }
+
+    @include media(1030px) {
+      min-height: 52px;
+    }
   }
 
   &__btn-wrapper {

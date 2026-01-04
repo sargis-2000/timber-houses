@@ -1,12 +1,23 @@
 @use "./variables" as *;
+@use "./mixins/media" as *;
 
 .popular-services {
-  padding-block: 100px;
+  padding-block: clamp(4rem, 1.429rem + 5.36vw, 6.25rem);
   background-color: $dark-2-950;
+
+  .container {
+    @include media(767px) {
+      padding-inline: 0;
+    }
+  }
 
   &__title {
     color: $white;
     margin-bottom: 48px;
+
+    @include media(767px) {
+      padding-inline: 15px;
+    }
   }
 
   &__list {
@@ -54,16 +65,37 @@
       &:last-child {
         border: none;
       }
+
+      @include media(767px) {
+        flex: unset;
+        flex-shrink: 0;
+        width: 312px;
+      }
     }
 
     .btn-link-circle {
       transition: .2s;
+
+      @include media(767px) {
+        transform: rotate(45deg);
+      }
     }
 
     img {
       opacity: 0;
       width: 100%;
+      height: 100%;
       transition: .2s;
+
+      @include media(767px) {
+        opacity: 1;
+      }
+    }
+
+    @include media(767px) {
+      gap: 8px;
+      overflow-x: auto;
+      padding-inline: 15px;
     }
   }
 
@@ -77,12 +109,12 @@
     left: 0;
     width: 100%;
     height: 100%;
-    padding: 24px;
+    padding: clamp(1rem, 0.429rem + 1.19vw, 1.5rem);
     z-index: 2;
 
     h3 {
       font-weight: 500;
-      font-size: 40px;
+      font-size: clamp(1.5rem, 0.357rem + 2.38vw, 2.5rem);
       line-height: 100%;
       letter-spacing: -0.02em;
       color: $white;

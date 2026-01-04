@@ -1,20 +1,22 @@
 @use "../variables" as *;
+@use "../mixins/media" as *;
 
 .work-cycle {
-  padding-block: 120px;
+  padding-block: clamp(4rem, 8.33vw, 7.5rem);
 
   &__title {
     max-width: 1018px;
-    margin-bottom: 24px;
+    margin-bottom: clamp(1rem, 0.429rem + 1.19vw, 1.5rem);
   }
 
   &__text {
     max-width: 858px;
-    margin-bottom: 64px;
+    margin-bottom: clamp(1.5rem, -1.357rem + 5.95vw, 4rem);
   }
 
   &__list {
-    display: flex;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
     gap: 16px;
 
     li {
@@ -22,10 +24,10 @@
       flex-direction: column;
       justify-content: space-between;
       gap: 134px;
-      border-right: 1px solid $dark-2-200;
+      border-right: 1px solid $dark-2-100;
       padding: 16px;
       font-weight: 500;
-      font-size: 14px;
+      font-size: clamp(0.75rem, 0.607rem + 0.3vw, 0.875rem);
       line-height: 125%;
       color: $dark-2-500;
       flex: 1;
@@ -39,10 +41,53 @@
           color: $dark-2-400;
         }
       }
+
+      @include media(1199px) {
+        border-bottom: 1px solid $dark-2-100;
+      }
+
+      &:nth-child(4n) {
+        @include media(1199px) {
+          border-right: 0;
+        }
+      }
+
+      &:nth-last-child(-n+2) {
+        @include media(1199px) {
+          border-bottom: 0;
+        }
+      }
+
+      &:nth-child(2n) {
+        @include media(767px) {
+          border-right: 0;
+        }
+      }
     }
 
     li:last-child {
       border: none;
+
+      @include media(1199px) {
+        border-right: 1px solid $dark-2-100;
+      }
+
+      @include media(767px) {
+        border-right: 0;
+      }
     }
+
+    @include media(1199px) {
+      grid-template-columns: repeat(4, 1fr);
+      gap: 0;
+    }
+
+    @include media(767px) {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  @include media(1199px) {
+    padding-bottom: 0;
   }
 }

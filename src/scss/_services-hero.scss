@@ -1,31 +1,61 @@
 @use "./variables" as *;
+@use "./mixins/media" as *;
 
 .services-hero {
-  padding-top: 24px;
+  padding-top: clamp(0rem, -1.714rem + 3.57vw, 1.5rem);
+
+  .container {
+    @include media(767px) {
+      padding-inline: 0;
+    }
+  }
+
+  img {
+    width: 100%;
+  }
 
   &__row {
     display: flex;
     gap: 8px;
+
+    @include media(767px) {
+      flex-direction: column;
+      gap: 0;
+    }
   }
 
   .breadcrumbs {
     margin-top: 0;
+
+    @include media(767px) {
+      padding-inline: 15px;
+      margin-bottom: 24px;
+    }
   }
 
   &__content {
     display: flex;
     flex-direction: column;
     justify-content: space-between;
+    gap: 36px;
     flex: 1;
   }
 
   &__title {
-    margin-bottom: 32px;
+    margin-bottom: clamp(1rem, -0.143rem + 2.38vw, 2rem);
+
+    @include media(767px) {
+      padding-inline: 15px;
+    }
   }
 
   &__text {
     max-width: 564px;
-    margin-bottom: 32px;
+    margin-bottom: clamp(1rem, -0.143rem + 2.38vw, 2rem);
+
+    @include media(767px) {
+      padding-inline: 15px;
+    }
   }
 
   &__btn-wrapper {
@@ -33,6 +63,10 @@
 
     a {
       text-align: center;
+
+      @include media(767px) {
+        text-align: left;
+      }
     }
   }
 
@@ -52,6 +86,20 @@
     &.col {
       flex-direction: column;
       align-items: flex-start;
+    }
+
+    @include media(767px) {
+      display: none;
+    }
+  }
+
+  &__options-mobile {
+    display: none;
+
+    @include media(767px) {
+      display: flex;
+      margin-bottom: 24px;
+      padding-inline: 15px;
     }
   }
 

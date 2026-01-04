@@ -13,6 +13,21 @@
   >
 </head>
 <body>
+  <div class="notification">
+  <p class="notification__text">
+    Делайте заказ бани из подборки до <span>21 апреля</span>, и получайте скидку в 20% на сруб
+  </p>
+
+  <button class="notification__btn" type="button">
+    <img
+      src="images/notification/cross.svg"
+      alt="cross"
+      width="24"
+      height="24"
+    >
+  </button>
+</div>
+
   <header class="header">
     <div class="container">
       <div class="header__row">
@@ -119,7 +134,7 @@
       </div>
     </div>
 
-    <div class="menu is-not-home-menu">
+    <div class="menu">
       <div class="container">
         <div class="menu__inner">
           <nav>
@@ -484,7 +499,21 @@
                 Качественная крыша - залог долговечности здания. Правильная конструкция кровли и ее монтаж обеспечивает вентиляцию подкровельного пространства и надежную защиту от теплопотерь и образования конденсата
               </p>
 
-              <div class="btn-wrapper dark-500 services-hero__btn-wrapper">
+              <ul class="services-hero__options services-hero__options-mobile col">
+                <li>
+                  Официальный договор
+                </li>
+
+                <li>
+                  Выезд на замер в течении 3 дней
+                </li>
+
+                <li>
+                  3D проект
+                </li>
+              </ul>
+
+              <div class="btn-wrapper dark-500 is-mobile-btn services-hero__btn-wrapper">
                 <a href="#">
                   Рассчитать проект
                 </a>
@@ -515,7 +544,7 @@
           <picture>
             <source
               media="(max-width: 767px)"
-              srcset="/images/roofing-works-hero/img-tablet.jpg"
+              srcset="/images/roofing-works-hero/img-mobile.jpg"
             >
             <source
               media="(max-width: 1199px)"
@@ -547,7 +576,7 @@
           <picture>
             <source
               media="(max-width: 767px)"
-              srcset="/images/roofing-device/img-tablet.jpg"
+              srcset="/images/roofing-device/img-mobile.jpg"
             >
             <source
               media="(max-width: 1199px)"
@@ -566,7 +595,7 @@
             Плоские крыши, как правило, применяются в многоэтажных жилых и общественных зданиях, в промышленных зданиях, а также на вспомогательных постройках. Данный вид кровли предусматривает защиту от атмосферных воздействий и не участвует в формировании внешнего облика здания, полностью скрываясь за парапетом, предусмотренным для формирования герметичного узла примыкания.
           </p>
 
-          <div class="after-hero__item">
+          <div class="after-hero__item roofing-item">
             <span>
               Кровля
             </span>
@@ -593,25 +622,23 @@
       </div>
     </section>
 
-    <section class="roofing-choice">
-      <h2 class="section-title">
+    <section class="choice-2">
+      <h2>
         Поможем определиться с выбором
       </h2>
 
-      <p class="section-text">
-        Учтем потребности к вашему будущему дому. Мы открыты к общению
+      <p>
+        Свяжитесь с нами напрямую через мессенджер
       </p>
 
-      <div class="btn-wrapper dark-500">
-        <a href="#">
-          Обсудить проект
+      <div>
+        <a class="btn-bg white" href="#">
+          Telegram
         </a>
 
-        <span>
-          <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <path d="M11.0006 10H20.5866L7.51562 23.071L8.92962 24.485L22.0006 11.414V21H24.0006V8H11.0006V10Z" fill="currentColor" />
-          </svg>
-        </span>
+        <a class="btn-bg white" href="#">
+          WhatsApp
+        </a>
       </div>
     </section>
 
@@ -1012,6 +1039,14 @@
     
     <section class="statistics">
       <picture>
+        <source
+          media="(max-width: 767px)"
+          srcset="/images/statistics/img-mobile.png"
+        >
+        <source
+          media="(max-width: 1199px)"
+          srcset="/images/statistics/img-tablet.jpg"
+        >
         <img
           src="/images/statistics/img.jpg"
           alt="img"
@@ -1088,7 +1123,7 @@
 
     <section class="pitched-roof">
       <div class="container">
-        <h2 class="section-title pitched-roof__text">
+        <h2 class="section-title pitched-roof__title">
           Устройство скатной кровли
         </h2>
 
@@ -1106,11 +1141,23 @@
               </span>
             </div>
 
+            <svg class="pitched-roof__arrow" width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M11.0006 10H20.5866L7.51562 23.071L8.92962 24.485L22.0006 11.414V21H24.0006V8H11.0006V10Z" fill="#202020" />
+            </svg>
+
             <p>
               Самая простая по конструкции, представляет собой плоскость, наклонённую в одну сторону. Такой тип крыши используется для хозпостроек, гаражей, бань, а также современных домов в минималистичном стиле. Главное преимущество — простота монтажа и минимальные затраты на материалы, однако односкатная крыша требует тщательной организации водоотвода и правильного расчёта угла наклона.
             </p>
             
             <picture>
+              <source
+                media="(max-width: 767px)"
+                srcset="/images/pitched-roof/img-mobile.jpg"
+              >
+              <source
+                media="(max-width: 1200px)"
+                srcset="/images/pitched-roof/img-tablet.jpg"
+              >
               <img
                 src="/images/pitched-roof/img.jpg"
                 alt="img"
@@ -1142,11 +1189,23 @@
               </span>
             </div>
 
+            <svg class="pitched-roof__arrow" width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M11.0006 10H20.5866L7.51562 23.071L8.92962 24.485L22.0006 11.414V21H24.0006V8H11.0006V10Z" fill="#202020" />
+            </svg>
+
             <p>
               Классическая форма крыши с двумя наклонными плоскостями, сходящимися в коньке. Это наиболее распространённый вариант для загородных домов, обеспечивающий хороший сток осадков и возможность устройства чердака или мансарды.
             </p>
 
             <picture>
+              <source
+                media="(max-width: 767px)"
+                srcset="/images/pitched-roof/img-mobile.jpg"
+              >
+              <source
+                media="(max-width: 1200px)"
+                srcset="/images/pitched-roof/img-tablet.jpg"
+              >
               <img
                 src="/images/pitched-roof/img.jpg"
                 alt="img"
@@ -1178,11 +1237,23 @@
               </span>
             </div>
 
+            <svg class="pitched-roof__arrow" width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M11.0006 10H20.5866L7.51562 23.071L8.92962 24.485L22.0006 11.414V21H24.0006V8H11.0006V10Z" fill="#202020" />
+            </svg>
+
             <p>
               Вальмовая кровля имеет четыре ската: два боковых треугольных (вальмы) и два трапециевидных. Конструкция надёжна, устойчива к ветровым нагрузкам и обеспечивает равномерное распределение осадков.
             </p>
 
             <picture>
+              <source
+                media="(max-width: 767px)"
+                srcset="/images/pitched-roof/img-mobile.jpg"
+              >
+              <source
+                media="(max-width: 1200px)"
+                srcset="/images/pitched-roof/img-tablet.jpg"
+              >
               <img
                 src="/images/pitched-roof/img.jpg"
                 alt="img"
@@ -1214,11 +1285,23 @@
               </span>
             </div>
 
+            <svg class="pitched-roof__arrow" width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M11.0006 10H20.5866L7.51562 23.071L8.92962 24.485L22.0006 11.414V21H24.0006V8H11.0006V10Z" fill="#202020" />
+            </svg>
+
             <p>
               Полувальмовая кровля — это комбинация двухскатной и вальмовой конструкции, где торцы крыши частично перекрыты укороченными вальмами. Такая форма улучшает аэродинамику и защищает фронтоны от осадков, придавая дому индивидуальный архитектурный стиль. Часто используется в северных и ветреных регионах.
             </p>
 
             <picture>
+              <source
+                media="(max-width: 767px)"
+                srcset="/images/pitched-roof/img-mobile.jpg"
+              >
+              <source
+                media="(max-width: 1200px)"
+                srcset="/images/pitched-roof/img-tablet.jpg"
+              >
               <img
                 src="/images/pitched-roof/img.jpg"
                 alt="img"
@@ -1250,11 +1333,23 @@
               </span>
             </div>
 
+            <svg class="pitched-roof__arrow" width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M11.0006 10H20.5866L7.51562 23.071L8.92962 24.485L22.0006 11.414V21H24.0006V8H11.0006V10Z" fill="#202020" />
+            </svg>
+
             <p>
               Полувальмовая кровля — это комбинация двухскатной и вальмовой конструкции, где торцы крыши частично перекрыты укороченными вальмами. Такая форма улучшает аэродинамику и защищает фронтоны от осадков, придавая дому индивидуальный архитектурный стиль. Часто используется в северных и ветреных регионах.
             </p>
 
             <picture>
+              <source
+                media="(max-width: 767px)"
+                srcset="/images/pitched-roof/img-mobile.jpg"
+              >
+              <source
+                media="(max-width: 1200px)"
+                srcset="/images/pitched-roof/img-tablet.jpg"
+              >
               <img
                 src="/images/pitched-roof/img.jpg"
                 alt="img"
@@ -1286,11 +1381,23 @@
               </span>
             </div>
 
+            <svg class="pitched-roof__arrow" width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M11.0006 10H20.5866L7.51562 23.071L8.92962 24.485L22.0006 11.414V21H24.0006V8H11.0006V10Z" fill="#202020" />
+            </svg>
+
             <p>
               Сводчатая кровля имеет плавную, дугообразную форму без резких углов и изломов. Она обеспечивает хороший отвод осадков и высокую прочность за счёт равномерного распределения нагрузок. Применяется как в современных частных домах, так и в промышленных зданиях, где важен необычный внешний вид и просторные внутренние помещения.
             </p>
 
             <picture>
+              <source
+                media="(max-width: 767px)"
+                srcset="/images/pitched-roof/img-mobile.jpg"
+              >
+              <source
+                media="(max-width: 1200px)"
+                srcset="/images/pitched-roof/img-tablet.jpg"
+              >
               <img
                 src="/images/pitched-roof/img.jpg"
                 alt="img"
@@ -1322,11 +1429,23 @@
               </span>
             </div>
 
+            <svg class="pitched-roof__arrow" width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M11.0006 10H20.5866L7.51562 23.071L8.92962 24.485L22.0006 11.414V21H24.0006V8H11.0006V10Z" fill="#202020" />
+            </svg>
+
             <p>
               Шатровая кровля состоит из четырёх одинаковых треугольных скатов, сходящихся в одной верхней точке. Чаще всего используется для квадратных домов, беседок или башенных элементов. Отличается симметрией, хорошей ветроустойчивостью и простотой отвода осадков, но требует точного расчёта углов при монтаже.
             </p>
 
             <picture>
+              <source
+                media="(max-width: 767px)"
+                srcset="/images/pitched-roof/img-mobile.jpg"
+              >
+              <source
+                media="(max-width: 1200px)"
+                srcset="/images/pitched-roof/img-tablet.jpg"
+              >
               <img
                 src="/images/pitched-roof/img.jpg"
                 alt="img"
@@ -1354,6 +1473,14 @@
 
     <section class="reliable-banner">
       <picture>
+        <source
+          media="(max-width: 767px)"
+          srcset="/images/reliable-roofing/img-mobile.jpg"
+        >
+        <source
+          media="(max-width: 1199px)"
+          srcset="/images/reliable-roofing/imb-tablet.jpg"
+        >
         <img
           src="/images/reliable-roofing/img.jpg"
           alt="img"
@@ -1431,6 +1558,14 @@
           <li>
             <a href="#"></a>
             <picture>
+              <source
+                media="(min-width: 767px)"
+                srcset="/images/popular-services/img-tablet.jpg"
+              >
+              <source
+                media="(min-width: 1199px)"
+                srcset="/images/popular-services/img-tablet.jpg"
+              >
               <img
                 src="/images/popular-services/img.jpg"
                 alt="img"

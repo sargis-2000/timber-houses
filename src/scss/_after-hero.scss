@@ -1,19 +1,20 @@
 @use "./variables" as *;
 @use "./mixins/after-hero-item-icon" as *;
+@use "./mixins/media" as *;
 
 .after-hero {
-  padding-block: 120px;
+  padding-block: clamp(4rem, 8.33vw, 7.5rem);
 
   img {
     width: 100%;
   }
 
   &__title {
-    margin-bottom: 24px;
+    margin-bottom: clamp(1rem, 0.523rem + 2.04vw, 1.5rem);
   }
 
   &__text {
-    margin-bottom: 64px;
+    margin-bottom: clamp(1.5rem, -1.357rem + 5.95vw, 4rem);
   }
 
   &__content {
@@ -29,6 +30,25 @@
       line-height: 125%;
       letter-spacing: -0.02em;
       color: $dark-2-500;
+
+      @include media(1199px) {
+        max-width: unset;
+        grid-row: 2;
+        grid-column: span 2;
+      }
+
+      @include media(767px) {
+        grid-row: unset;
+        grid-column: unset;
+      }
+    }
+
+    @include media(1199px) {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    @include media(767px) {
+      grid-template-columns: repeat(1, 1fr);
     }
   }
 
@@ -38,6 +58,7 @@
     display: flex;
     flex-direction: column;
     justify-content: space-between;
+    gap: 146px;
     background-color: $dark-2-500;
     padding: 24px;
     overflow: hidden;
@@ -62,6 +83,14 @@
 
     &.masonry-item {
       @include after-hero-item-icon("/images/included-service/icon.svg");
+    }
+
+    &.roofing-item {
+      @include after-hero-item-icon("/images/common/ruler.svg");
+    }
+
+    @include media(1199px) {
+      max-width: unset;
     }
   }
 
