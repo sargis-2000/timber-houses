@@ -410,7 +410,7 @@ input {
   line-height: 125%;
   color: #666;
 }
-.menu.is-not-home-menu {
+.menu.has-fixed {
   top: 80px;
   height: calc(100% - 80px);
 }

@@ -410,9 +410,42 @@ input {
   line-height: 125%;
   color: #666;
 }
-.menu.is-not-home-menu {
+.menu.has-fixed {
   top: 80px;
   height: calc(100% - 80px);
+}
+
+.notification {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  background-color: #0d0d0d;
+  padding: 12px;
+}
+@media (max-width: 650px) {
+  .notification {
+    display: none;
+  }
+}
+.notification__text {
+  flex: 1;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 125%;
+  margin: 0;
+  color: #999;
+  text-align: center;
+}
+.notification__text span {
+  color: #fff;
+}
+.notification__btn {
+  background-color: transparent;
+  border: none;
+  padding: 0;
+}
+.notification__btn:hover {
+  opacity: 0.7;
 }
 
 .header {
