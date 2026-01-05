@@ -1,12 +1,23 @@
 @use "../variables" as *;
+@use "../mixins/media" as *;
 
 .trusted-timber {
   background-color: $dark-2-950;
-  padding-block: 100px;
+  padding-block: clamp(4rem, 1.429rem + 5.36vw, 6.25rem);
+
+  .container {
+    @include media(1199px) {
+      padding-inline: 0;
+    }
+  }
 
   .section-title {
     color: $white;
     margin-bottom: 46px;
+
+    @include media(1199px) {
+      padding-inline: 15px;
+    }
   }
 
   &__list {
@@ -17,26 +28,56 @@
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      gap: 64px;
+      gap: clamp(1.5rem, -1.357rem + 5.95vw, 4rem);
       color: $white;
-      padding: 40px;
+      padding: clamp(1.5rem, 0.357rem + 2.38vw, 2.5rem);
       border-right: 1px solid $dark-2-800;
       border-bottom: 1px solid $dark-2-800;
 
       &:first-child {
         padding-left: 0;
+
+        @include media(1199px) {
+          padding-left: clamp(1.5rem, 0.357rem + 2.38vw, 2.5rem);
+        }
+      }
+
+      &:nth-child(2n) {
+        @include media(1199px) {
+          border-right: 0;
+        }
       }
 
       &:nth-child(3n) {
         border-right: 0;
+
+        @include media(1199px) {
+          border-right: 1px solid $dark-2-800;
+        }
       }
 
       &:nth-child(4n) {
         padding-left: 0;
+
+        @include media(1199px) {
+          padding-left: clamp(1.5rem, 0.357rem + 2.38vw, 2.5rem);
+          border-bottom: 1px solid $dark-2-800 !important;
+        }
       }
 
       &:nth-last-child(-n+3) {
         border-bottom: 0;
+      }
+
+      &:last-child {
+        @include media(1199px) {
+          border-right: 0;
+        }
+
+        @include media(767px) {
+          padding-bottom: 0;
+          border-bottom: 0 !important;
+        }
       }
 
       div {
@@ -48,17 +89,31 @@
 
       h3 {
         font-weight: 500;
-        font-size: 16px;
+        font-size: clamp(0.875rem, 0.732rem + 0.3vw, 1rem);
         line-height: 125%;
         letter-spacing: -0.02em;
       }
 
       p {
         font-weight: 500;
-        font-size: 14px;
+        font-size: clamp(0.75rem, 0.607rem + 0.3vw, 0.875rem);
         line-height: 125%;
         color: $dark-2-200;
       }
+
+      @include media(767px) {
+        border-right: 0 !important;
+        border-bottom: 1px solid $dark-2-800 !important;
+        padding-inline: 15px !important;
+      }
+    }
+
+    @include media(1199px) {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    @include media(767px) {
+      grid-template-columns: repeat(1, 1fr);
     }
   }
 }

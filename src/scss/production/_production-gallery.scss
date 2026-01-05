@@ -1,5 +1,5 @@
 .production-gallery {
   .section-title {
-    margin-bottom: 48px;
+    margin-bottom: clamp(1.5rem, -0.214rem + 3.57vw, 3rem);
   }
 }

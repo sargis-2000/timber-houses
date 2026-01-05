@@ -1,13 +1,18 @@
 @use "../variables" as *;
+@use "../mixins/media" as *;
 
 .production-statistics {
-  padding-block: 120px;
+  padding-block: clamp(4rem, 8.33vw, 7.5rem);
 
   &__row {
     display: flex;
     align-items: flex-start;
     gap: 16px;
-    margin-bottom: 64px;
+    margin-bottom: clamp(2rem, -0.286rem + 4.76vw, 4rem);
+
+    @include media(1199px) {
+      flex-direction: column;
+    }
   }
 
   .section-title {
@@ -20,7 +25,8 @@
   }
 
   &__list {
-    display: flex;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
     gap: 48px;
 
     div {
@@ -33,7 +39,7 @@
 
     dt {
       font-weight: 500;
-      font-size: 40px;
+      font-size: clamp(1.5rem, 0.357rem + 2.38vw, 2.5rem);
       line-height: 100%;
       letter-spacing: -0.02em;
       color: $dark-2-500;
@@ -42,10 +48,19 @@
     dd {
       max-width: 186px;
       font-weight: 500;
-      font-size: 16px;
+      font-size: clamp(0.875rem, 0.732rem + 0.3vw, 1rem);
       line-height: 125%;
       letter-spacing: -0.02em;
       color: $dark-2-700;
     }
+
+    @include media(1199px) {
+      grid-template-columns: repeat(2, 1fr);
+      gap: 22px;
+    }
+  }
+
+  @include media(767px) {
+    padding-bottom: 0;
   }
 }

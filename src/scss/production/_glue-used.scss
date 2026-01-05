@@ -1,18 +1,23 @@
 @use "../variables" as *;
+@use "../mixins/media" as *;
 
 .glue-used {
-  padding-bottom: 120px;
+  padding-bottom: clamp(3rem, -2.143rem + 10.71vw, 7.5rem);
 
   &__row {
     display: flex;
     align-items: flex-start;
     gap: 16px;
-    margin-bottom: 48px;
+    margin-bottom: clamp(2rem, 0.857rem + 2.38vw, 3rem);
+
+    @include media(1199px) {
+      flex-direction: column;
+    }
   }
 
   &__title {
     font-weight: 500;
-    font-size: 40px;
+    font-size: clamp(1.5rem, -0.214rem + 3.57vw, 3rem);
     line-height: 100%;
     letter-spacing: -0.02em;
     color: $dark-2-500;
@@ -20,18 +25,13 @@
   }
 
   &__text {
-    font-weight: 500;
-    font-size: 16px;
-    line-height: 125%;
-    letter-spacing: -0.02em;
-    color: $dark-2-700;
     flex: 1;
   }
 
   &__left {
     display: flex;
     flex-direction: column;
-    gap: 24px;
+    gap: clamp(1rem, 0.429rem + 1.19vw, 1.5rem);
     flex: 1;
 
     ul {
@@ -39,10 +39,14 @@
       flex-direction: column;
       gap: 8px;
       font-weight: 500;
-      font-size: 16px;
+      font-size: clamp(0.875rem, 0.732rem + 0.3vw, 1rem);
       line-height: 125%;
       letter-spacing: -0.02em;
       color: $dark-2-700;
+
+      @include media(767px) {
+        margin-bottom: 24px;
+      }
     }
   }
 
@@ -57,10 +61,35 @@
   &__btn-wrapper {
     max-width: 213px;
     margin-top: auto;
+
+    @include media(1199px) {
+      margin-top: unset;
+    }
+
+    @include media(767px) {
+      display: none;
+    }
+  }
+
+  &__btn-wrapper-mobile {
+    display: none;
+    margin-top: 24px;
+
+    @include media(767px) {
+      display: flex;
+    }
   }
 
   &__content {
     display: flex;
 
+    @include media(767px) {
+      flex-direction: column;
+    }
+  }
+
+  @include media(767px) {
+    margin-top: 24px;
+    padding-bottom: 0;
   }
 }

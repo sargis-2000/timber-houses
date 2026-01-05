@@ -1,20 +1,40 @@
 @use "../variables" as *;
+@use "../mixins/media" as *;
 
 .allocated-products {
-  padding-bottom: 120px;
+  padding-bottom: clamp(4rem, 8.33vw, 7.5rem);
 
   .section-title {
-    margin-bottom: 24px;
+    margin-bottom: clamp(1rem, 0.523rem + 2.04vw, 1.5rem);
   }
 
   .section-text {
-    margin-bottom: 64px;
+    margin-bottom: clamp(1.5rem, -1.357rem + 5.95vw, 4rem);
+  }
+
+  img {
+    width: 100%;
+    height: 100%;
+  }
+
+  picture {
+    flex: 1;
   }
 
   &__row {
     display: flex;
     justify-content: space-between;
     align-items: flex-start;
+    gap: 16px;
+
+    @include media(1199px) {
+      flex-direction: row-reverse;
+      align-items: initial;
+    }
+
+    @include media(767px) {
+      flex-direction: column-reverse;
+    }
   }
 
   &__items {
@@ -55,6 +75,10 @@
       height: 288px;
       background: url("/images/common/ruler.svg") no-repeat;
       background-size: contain;
+    }
+
+    @include media(1199px) {
+      max-width: unset;
     }
   }
 

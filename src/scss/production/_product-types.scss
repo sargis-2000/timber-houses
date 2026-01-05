@@ -1,16 +1,28 @@
 @use "../variables" as *;
+@use "../mixins/media" as *;
+@use "../mixins/hover" as *;
 
 .product-types {
-  padding-bottom: 120px;
+  padding-bottom: clamp(4rem, 8.33vw, 7.5rem);
+
+  .container {
+    @include media(1199px) {
+      padding-inline: 0;
+    }
+  }
 
   &__title {
-    margin-bottom: 48px;
+    margin-bottom: clamp(2rem, 0.857rem + 2.38vw, 3rem);
+
+    @include media(1199px) {
+      padding-inline: 15px;
+    }
   }
 
   &__list {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 16px;
+    gap: clamp(0.5rem, -0.071rem + 1.19vw, 1rem);
 
     li {
       position: relative;
@@ -29,14 +41,32 @@
         z-index: 1;
       }
 
-      &:hover span {
-        background-color: $dark-2-500;
-        color: $white;
+      img {
+        height: 100%;
       }
 
-      &:hover img {
-        transform: scale(1.1);
+      @include hover() {
+        &:hover span {
+          background-color: $dark-2-500;
+          color: $white;
+        }
+
+        &:hover img {
+          transform: scale(1.1);
+        }
       }
+
+      @include media(1199px) {
+        flex-shrink: 0;
+        width: 310px;
+        min-height: 408px;
+      }
+    }
+
+    @include media(1199px) {
+      display: flex;
+      overflow-x: auto;
+      padding-inline: 15px;
     }
   }
 
@@ -55,6 +85,11 @@
       align-self: end;
       margin-top: 16px;
       margin-right: 16px;
+
+      @include media(1199px) {
+        background-color: $dark-2-500 !important;
+        color: $white !important;
+      }
     }
   }
 
@@ -66,14 +101,18 @@
     padding: 24px 16px 16px;
     gap: 16px;
     background: linear-gradient(181.01deg, rgba(13, 13, 13, 0) 0.87%, rgba(13, 13, 13, 0.8) 60.42%, rgba(13, 13, 13, 0.9) 99.13%);
-    backdrop-filter: blur(5px);
+    backdrop-filter: blur(1px);
 
     h3 {
       font-weight: 500;
-      font-size: 24px;
+      font-size: clamp(1.125rem, 0.696rem + 0.89vw, 1.5rem);
       line-height: 120%;
       letter-spacing: -0.02em;
       color: $white;
     }
+  }
+
+  @include media(767px) {
+    padding-top: 64px;
   }
 }

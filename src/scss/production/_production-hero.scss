@@ -1,21 +1,55 @@
+@use "../mixins/media" as *;
+
 .production-hero {
   padding-top: 24px;
 
+  .container {
+    @include media(767px) {
+      padding-inline: 0;
+    }
+  }
+
   .breadcrumbs {
     margin-top: 0;
+    margin-bottom: clamp(1.5rem, -0.214rem + 3.57vw, 3rem);
+
+    @include media(767px) {
+      padding-inline: 15px;
+    }
+  }
+
+  picture {
+    flex: 1;
+  }
+
+  img {
+    width: 100%;
   }
 
   &__title {
-    margin-bottom: 32px;
+    margin-bottom: clamp(1rem, -0.143rem + 2.38vw, 2rem);
+
+    @include media(767px) {
+      padding-inline: 15px;
+    }
   }
 
   &__content {
     display: flex;
     gap: 16px;
+
+    @include media(767px) {
+      flex-direction: column;
+      gap: 0;
+    }
   }
 
   &__text {
-    margin-bottom: 32px;
+    margin-bottom: clamp(1rem, -0.143rem + 2.38vw, 2rem);
+
+    @include media(767px) {
+      padding-inline: 15px;
+    }
   }
 
   &__left {
@@ -24,5 +58,9 @@
 
   &__btn-wrapper {
     max-width: 213px;
+  }
+
+  @include media(767px) {
+    padding-top: 0;
   }
 }

@@ -17,6 +17,21 @@
   >
 </head>
 <body>
+  <div class="notification">
+    <p class="notification__text">
+      Делайте заказ бани из подборки до <span>21 апреля</span>, и получайте скидку в 20% на сруб
+    </p>
+
+    <button class="notification__btn" type="button">
+      <img
+        src="images/notification/cross.svg"
+        alt="cross"
+        width="24"
+        height="24"
+      >
+    </button>
+  </div>
+
   <header class="header">
     <div class="container">
       <div class="header__row">
@@ -481,7 +496,7 @@
               Высокотехнологичное производство клеёного бруса и домокомплектов: выбирайте готовые серии или индивидуальные решения под ваши задачи.
             </p>
 
-            <div class="btn-wrapper dark-500 production-hero__btn-wrapper">
+            <div class="btn-wrapper dark-500 is-mobile-btn production-hero__btn-wrapper">
               <a href="#">
                 Заказать услугу
               </a>
@@ -495,6 +510,14 @@
           </div>
           
           <picture>
+            <source
+              media="(max-width: 767px)"
+              srcset="/images/production-hero/img-mobile.jpg"
+            >
+            <source
+              media="(max-width: 1199px)"
+              srcset="/images/production-hero/img-tablet.jpg"
+            >
             <img
               src="/images/production-hero/img.jpg"
               alt="img"
@@ -658,7 +681,7 @@
             Какой клей используем
           </h2>
 
-          <p class="glue-used__text">
+          <p class="section-text glue-used__text">
             Loctite HB 1202 PURBOND PURWELD — профессиональный полиуретановый клей
             для прочной, долговечной и экологичной склейки древесины. Даёт стабильный прозрачный шов, выдерживает высокие нагрузки и подходит
             для конструкционных элементов.
@@ -707,6 +730,14 @@
           </div>
           
           <picture>
+            <source
+              media="(max-width: 1199px)"
+              srcset="/images/glue-used/img-mobile.jpg"
+            >
+            <source
+              media="(max-width: 1199px)"
+              srcset="/images/glue-used/img-tablet.jpg"
+            >
             <img
               src="/images/glue-used/img.jpg"
               alt="img"
@@ -716,6 +747,18 @@
             >
           </picture>
         </div>
+      </div>
+
+      <div class="btn-wrapper dark-500 is-mobile-btn glue-used__btn-wrapper-mobile">
+        <a href="#">
+          Заказать услугу
+        </a>
+
+        <span>
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M11.0006 10H20.5866L7.51562 23.071L8.92962 24.485L22.0006 11.414V21H24.0006V8H11.0006V10Z" fill="currentColor" />
+          </svg>
+        </span>
       </div>
     </section>
 
@@ -1021,6 +1064,14 @@
           </div>
 
           <picture>
+            <source
+              media="(max-width: 767px)"
+              srcset="/images/allocated-products/img-tablet.jpg"
+            >
+            <source
+              media="(max-width: 1199px)"
+              srcset="/images/allocated-products/img-tablet.jpg"
+            >
             <img
               src="/images/allocated-products/img.jpg"
               alt="img"
@@ -1237,6 +1288,14 @@
 
     <section class="reliable-banner">
       <picture>
+        <source
+          media="(max-width: 767px)"
+          srcset="/images/ready-to-choice/img-mobile.jpg"
+        >
+        <source
+          media="(max-width: 1199px)"
+          srcset="/images/ready-to-choice/img-tablet.jpg"
+        >
         <img
           src="/images/ready-to-choice/img.jpg"
           alt="img"
