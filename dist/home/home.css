@@ -2012,7 +2012,7 @@ input {
   flex-direction: column;
   gap: 12px;
 }
-@media (max-width: 767px) {
+@media (max-width: 1199px) {
   .tab-slider__btns li {
     flex-shrink: 0;
   }
@@ -2023,9 +2023,13 @@ input {
     gap: 24px;
   }
 }
-@media (max-width: 767px) {
+@media (max-width: 1199px) {
   .tab-slider__btns {
     overflow-y: auto;
+  }
+}
+@media (max-width: 767px) {
+  .tab-slider__btns {
     padding-inline: 15px;
   }
 }
@@ -2055,6 +2059,11 @@ input {
 @media (max-width: 1199px) {
   .tab-slider__btns-btn svg {
     display: none;
+  }
+}
+@media (max-width: 1199px) {
+  .tab-slider__btns-btn {
+    line-height: initial;
   }
 }
 .tab-slider__btns-btn--active {

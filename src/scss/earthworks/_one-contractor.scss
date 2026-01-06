@@ -1,7 +1,8 @@
 @use "../variables" as *;
+@use "../mixins/media" as *;
 
 .one-contractor {
-  padding-block: 120px;
+  padding-block: clamp(4rem, 8.33vw, 7.5rem);
 
   &__title {
     max-width: 892px;
@@ -9,24 +10,25 @@
   }
 
   &__text {
-    margin-bottom: 46px;
+    margin-bottom: clamp(1.5rem, -0.071rem + 3.27vw, 2.875rem);
   }
 
   &__list {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap: 16px;
-    margin-bottom: 46px;
+    margin-bottom: clamp(1.5rem, -0.071rem + 3.27vw, 2.875rem);
 
     li {
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      gap: 148px;
+      gap: clamp(1.5rem, -7.357rem + 18.45vw, 9.25rem);
       border-right: 1px solid $dark-2-100;
       font-weight: 500;
-      font-size: 14px;
+      font-size: clamp(0.75rem, 0.607rem + 0.3vw, 0.875rem);
       line-height: 125%;
+      padding: 16px;
       color: $dark-2-500;
 
       div {
@@ -38,6 +40,35 @@
       span {
         color: $dark-2-400;
       }
+
+      &:last-child {
+        border-right: 0;
+      }
+
+      &:nth-child(2n) {
+        @include media(767px) {
+          border-right: 0;
+        }
+      }
+
+      &:nth-last-child(-n+2) {
+        @include media(767px) {
+          border-bottom: 0;
+        }
+      }
+
+      @include media(767px) {
+        border-bottom: 1px solid $dark-2-100;
+      }
+    }
+
+    @include media(1199px) {
+      margin-bottom: 0;
+    }
+
+    @include media(767px) {
+      grid-template-columns: repeat(2, 1fr);
+      gap: 0;
     }
   }
 
@@ -47,5 +78,13 @@
     line-height: 120%;
     letter-spacing: -0.02em;
     color: #000;
+
+    @include media(1199px) {
+      display: none;
+    }
+  }
+
+  @include media(1199px) {
+    padding-bottom: 0;
   }
 }

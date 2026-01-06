@@ -1327,13 +1327,38 @@ input {
 }
 
 .benefits {
-  padding-block: 120px;
+  padding-block: clamp(4rem, 8.33vw, 7.5rem);
+}
+@media (max-width: 1199px) {
+  .benefits .container {
+    padding-inline: 0;
+  }
 }
 .benefits__title {
   margin-bottom: 24px;
 }
+@media (max-width: 1199px) {
+  .benefits__title {
+    padding-inline: 24px;
+  }
+}
+@media (max-width: 767px) {
+  .benefits__title {
+    padding-inline: 15px;
+  }
+}
 .benefits__text {
-  margin-bottom: 64px;
+  margin-bottom: clamp(2rem, -0.286rem + 4.76vw, 4rem);
+}
+@media (max-width: 1199px) {
+  .benefits__text {
+    padding-inline: 24px;
+  }
+}
+@media (max-width: 767px) {
+  .benefits__text {
+    padding-inline: 15px;
+  }
 }
 .benefits__list {
   display: grid;
@@ -1354,29 +1379,35 @@ input {
   align-items: center;
   gap: 16px;
   font-weight: 500;
-  font-size: 16px;
-  line-height: 125%;
-  letter-spacing: -0.02em;
-  color: #202020;
-}
-.benefits__list li h3 {
-  font-weight: 500;
-  font-size: 16px;
+  font-size: clamp(0.875rem, 0.732rem + 0.3vw, 1rem);
   line-height: 125%;
   letter-spacing: -0.02em;
   color: #202020;
 }
 .benefits__list li p {
   font-weight: 500;
-  font-size: 14px;
+  font-size: clamp(0.75rem, 0.607rem + 0.3vw, 0.875rem);
   line-height: 125%;
   color: #666;
 }
 .benefits__list li:first-child {
   padding-left: 0;
 }
+.benefits__list li:nth-child(2n) {
+  border-right: 0;
+}
+@media (max-width: 1199px) {
+  .benefits__list li:nth-child(2n) {
+    border-right: 0;
+  }
+}
 .benefits__list li:nth-child(3n) {
   border-right: 0;
+}
+@media (max-width: 1199px) {
+  .benefits__list li:nth-child(3n) {
+    border-right: 1px solid #e6e6e6;
+  }
 }
 .benefits__list li:nth-child(4n) {
   padding-left: 0;
@@ -1385,8 +1416,45 @@ input {
   border-bottom: 0;
   padding-left: 0;
 }
+@media (max-width: 767px) {
+  .benefits__list li:last-child {
+    border-bottom: 0 !important;
+  }
+}
+@media (max-width: 1199px) {
+  .benefits__list li:nth-last-child(-n+2) {
+    border-bottom: 0;
+  }
+}
+@media (max-width: 1199px) {
+  .benefits__list li {
+    padding: 24px !important;
+  }
+}
+@media (max-width: 767px) {
+  .benefits__list li {
+    padding: 16px !important;
+    border-right: 0 !important;
+    border-bottom: 1px solid #e6e6e6 !important;
+  }
+}
+@media (max-width: 1199px) {
+  .benefits__list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 767px) {
+  .benefits__list {
+    grid-template-columns: repeat(1, 1fr);
+  }
+}
 .benefits.masonry-benefits li:last-child {
   padding-left: 40px;
+}
+@media (max-width: 1199px) {
+  .benefits {
+    padding-bottom: 0;
+  }
 }
 
 .reliable-banner {

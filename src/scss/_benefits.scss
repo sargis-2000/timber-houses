@@ -1,14 +1,37 @@
 @use "./variables" as *;
+@use "./mixins/media" as *;
 
 .benefits {
-  padding-block: 120px;
+  padding-block: clamp(4rem, 8.33vw, 7.5rem);
+
+  .container {
+    @include media(1199px) {
+      padding-inline: 0;
+    }
+  }
 
   &__title {
     margin-bottom: 24px;
+
+    @include media(1199px) {
+      padding-inline: 24px;
+    }
+
+    @include media(767px) {
+      padding-inline: 15px;
+    }
   }
 
   &__text {
-    margin-bottom: 64px;
+    margin-bottom: clamp(2rem, -0.286rem + 4.76vw, 4rem);
+
+    @include media(1199px) {
+      padding-inline: 24px;
+    }
+
+    @include media(767px) {
+      padding-inline: 15px;
+    }
   }
 
   &__list {
@@ -30,15 +53,7 @@
         align-items: center;
         gap: 16px;
         font-weight: 500;
-        font-size: 16px;
-        line-height: 125%;
-        letter-spacing: -0.02em;
-        color: $dark-2-500;
-      }
-
-      h3 {
-        font-weight: 500;
-        font-size: 16px;
+        font-size: clamp(0.875rem, 0.732rem + 0.3vw, 1rem);
         line-height: 125%;
         letter-spacing: -0.02em;
         color: $dark-2-500;
@@ -46,7 +61,7 @@
 
       p {
         font-weight: 500;
-        font-size: 14px;
+        font-size: clamp(0.75rem, 0.607rem + 0.3vw, 0.875rem);
         line-height: 125%;
         color: $dark-2-600;
       }
@@ -55,8 +70,20 @@
         padding-left: 0;
       }
 
+      &:nth-child(2n) {
+        border-right: 0;
+
+        @include media(1199px) {
+          border-right: 0;
+        }
+      }
+
       &:nth-child(3n) {
         border-right: 0;
+
+        @include media(1199px) {
+          border-right: 1px solid $dark-2-100;
+        }
       }
 
       &:nth-child(4n) {
@@ -66,7 +93,35 @@
       &:last-child {
         border-bottom: 0;
         padding-left: 0;
+
+        @include media(767px) {
+          border-bottom: 0 !important;
+        }
       }
+
+      &:nth-last-child(-n+2) {
+        @include media(1199px) {
+          border-bottom: 0;
+        }
+      }
+
+      @include media(1199px) {
+        padding: 24px !important;
+      }
+
+      @include media(767px) {
+        padding: 16px !important;
+        border-right: 0 !important;
+        border-bottom: 1px solid $dark-2-100 !important;
+      }
+    }
+
+    @include media(1199px) {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    @include media(767px) {
+      grid-template-columns: repeat(1, 1fr);
     }
   }
 
@@ -74,5 +129,9 @@
     li:last-child {
       padding-left: 40px;
     }
+  }
+
+  @include media(1199px) {
+    padding-bottom: 0;
   }
 }
