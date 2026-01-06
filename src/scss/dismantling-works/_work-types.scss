@@ -1,16 +1,28 @@
 @use "../variables" as *;
+@use "../mixins/media" as *;
+@use "../mixins/hover" as *;
 
 .work-types {
-  padding-block: 120px;
+  padding-block: clamp(4rem, 8.33vw, 7.5rem);
+
+  .container {
+    @include media(1199px) {
+      padding-inline: 0;
+    }
+  }
 
   &__title {
-    margin-bottom: 40px;
+    margin-bottom: clamp(2rem, 1.429rem + 1.19vw, 2.5rem);
+
+    @include media(1199px) {
+      padding-inline: 15px;
+    }
   }
 
   &__list {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
-    gap: 16px;
+    gap: clamp(0.5rem, -0.071rem + 1.19vw, 1rem);
 
     li {
       position: relative;
@@ -28,20 +40,27 @@
       img {
         transition: .2s;
       }
+
+      @include media(1199px) {
+        flex-shrink: 0;
+      }
     }
 
-    li:hover p {
-      transform: scale(1);
-      height: auto;
+    @include hover() {
+      li:hover .btn-link-circle {
+        background-color: $dark-2-500;
+        color: $white;
+      }
+
+      li:hover img {
+        transform: scale(1.1);
+      }
     }
 
-    li:hover .btn-link-circle {
-      background-color: $dark-2-500;
-      color: $white;
-    }
-
-    li:hover img {
-      transform: scale(1.1);
+    @include media(1199px) {
+      display: flex;
+      overflow-x: auto;
+      padding-inline: 15px;
     }
   }
 
@@ -60,6 +79,11 @@
       margin-top: 16px;
       margin-right: 16px;
       align-self: end;
+
+      @include media(1199px) {
+        background-color: $dark-2-500;
+        color: $white;
+      }
     }
   }
 
@@ -68,11 +92,11 @@
     flex-direction: column;
     padding: 16px;
     background: linear-gradient(181.01deg, rgba(13, 13, 13, 0) 0.87%, rgba(13, 13, 13, 0.8) 60.42%, rgba(13, 13, 13, 0.9) 99.13%);
-    backdrop-filter: blur(5px);
+    backdrop-filter: blur(1px);
 
     h3 {
       font-weight: 500;
-      font-size: 24px;
+      font-size: clamp(1.125rem, 0.696rem + 0.89vw, 1.5rem);
       line-height: 120%;
       letter-spacing: -0.02em;
       color: $white;
@@ -81,21 +105,28 @@
 
     p {
       font-weight: 500;
-      font-size: 14px;
+      font-size: clamp(0.75rem, 0.607rem + 0.3vw, 0.875rem);
       line-height: 125%;
       color: $dark-2-100;
       margin-bottom: 8px;
-      transform: scaleY(0);
       height: 0;
       transition: .2s;
       overflow: hidden;
+
+      @include media(1199px) {
+        height: auto;
+      }
     }
 
     span {
       font-weight: 500;
-      font-size: 14px;
+      font-size: clamp(0.75rem, 0.607rem + 0.3vw, 0.875rem);
       line-height: 125%;
       color: $dark-2-100;
     }
+  }
+
+  @include media(1199px) {
+    padding-bottom: 24px;
   }
 }

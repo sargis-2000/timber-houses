@@ -1,11 +1,12 @@
 @use "../variables" as *;
+@use "../mixins/media" as *;
 
 .dismantling-stages {
-  padding-block: 120px;
+  padding-block: clamp(4rem, 8.33vw, 7.5rem);
 
   &__title {
     max-width: 728px;
-    margin-bottom: 40px;
+    margin-bottom: clamp(1.5rem, 0.357rem + 2.38vw, 2.5rem);
   }
 
   &__list {
@@ -19,7 +20,7 @@
       justify-content: space-between;
       gap: 148px;
       font-weight: 500;
-      font-size: 14px;
+      font-size: clamp(0.75rem, 0.607rem + 0.3vw, 0.875rem);
       line-height: 125%;
       color: $dark-2-500;
       border-right: 1px solid $dark-2-100;
@@ -34,6 +35,29 @@
       &:last-child {
         border: none;
       }
+
+      &:nth-child(2n) {
+        @include media(767px) {
+          border-right: 0;
+        }
+      }
+
+      &:nth-last-child(-n+2) {
+        border-bottom: 0;
+      }
+
+      @include media(767px) {
+        border-bottom: 1px solid $dark-2-100;
+      }
     }
+
+    @include media(767px) {
+      grid-template-columns: repeat(2, 1fr);
+      gap: 0;
+    }
+  }
+
+  @include media(1199px) {
+    padding-bottom: 24px;
   }
 }
