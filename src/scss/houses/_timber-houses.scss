@@ -1,5 +1,6 @@
 @use "../variables" as *;
 @use "../mixins/media" as *;
+@use "../mixins/hover" as *;
 
 .timber-houses {
   margin-bottom: clamp(4rem, 8.33vw, 7.5rem);
@@ -36,18 +37,20 @@
       }
     }
 
-    li:hover .timber-houses__header-items {
-      opacity: unset;
-      visibility: unset;
+    @include hover() {
+      li:hover .timber-houses__header-items {
+        opacity: unset;
+        visibility: unset;
+      }
+
+      li:hover img {
+        transform: scale(1.1);
+      }
     }
 
     img {
       width: 100%;
       transition: .2s;
-    }
-
-    li:hover img {
-      transform: scale(1.1);
     }
 
     @include media(767px) {
@@ -85,6 +88,13 @@
       background-color: $dark-2-100;
       border-radius: 100px;
       padding: 6px 12px;
+    }
+
+    @include media(1199px) {
+      opacity: 1;
+      visibility: visible;
+      flex-direction: column;
+      align-items: end;
     }
   }
 
@@ -130,7 +140,7 @@
   &__list {
     display: flex;
     flex-wrap: wrap;
-    gap: clamp(1rem, 0.429rem + 1.19vw, 1.5rem);
+    gap: 16px;
 
     li {
       display: flex;
@@ -162,18 +172,21 @@
 
   &__btn {
     padding: 10px 16px;
+    transition: .2s;
 
-    &.active {
+    &:has(input:checked) {
       background-color: $dark-2-500;
       border-color: $dark-2-500;
       color: $white;
     }
 
-    &:hover {
-      background-color: $dark-2-500;
-      border-color: $dark-2-500;
-      color: $white;
-      opacity: 1;
+    @include hover() {
+      &:hover {
+        background-color: $dark-2-500;
+        border-color: $dark-2-500;
+        color: $white;
+        opacity: 1;
+      }
     }
   }
 
@@ -237,12 +250,22 @@
     opacity: 0;
     transform: translateX(100%);
 
-    .filters__list {
+    form {
       @include media(767px) {
         display: flex;
+        flex-direction: column;
         overflow-y: auto;
         margin-inline: 16px;
         padding-bottom: 16px;
+        flex-grow: 1;
+      }
+    }
+
+    .filters__list {
+      @include media(767px) {
+        display: flex;
+        flex-wrap: unset;
+        flex-direction: column;
       }
     }
   }

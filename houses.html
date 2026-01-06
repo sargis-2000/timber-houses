@@ -500,221 +500,548 @@
             Фильтры
           </button>
 
-          <ul class="filters__list">
-            <li>
-              <span>
-                Этажность
-              </span>
+          <form>
+            <ul class="filters__list">
+              <li>
+                <span>
+                  Этажность
+                </span>
 
-              <div>
-                <button class="btn-border dark-100 filters__btn" type="button">
-                  1 этаж
-                </button>
+                <div>
+                  <label class="btn-border dark-100 filters__btn" for="1-floor">
+                    Котельная
 
-                <button class="btn-border dark-100 filters__btn active" type="button">
-                  2 этажа
-                </button>
+                    <input
+                      type="radio"
+                      name="floor"
+                      id="1-floor"
+                      value="1 этаж"
+                      hidden
+                    >
+                  </label>
 
-                <button class="btn-border dark-100 filters__btn" type="button">
-                  3 этажа
-                </button>
-              </div>
-            </li>
+                  <label class="btn-border dark-100 filters__btn" for="2-floor">
+                    2 этажа
 
-            <li>
-              <span>
-                Площадь
-              </span>
+                    <input
+                      type="radio"
+                      name="floor"
+                      id="2-floor"
+                      value="2 этажа"
+                      checked
+                      hidden
+                    >
+                  </label>
 
-              <div>
-                <button class="btn-border dark-100 filters__btn" type="button">
-                  до 150м2
-                </button>
+                  <label class="btn-border dark-100 filters__btn" for="3-floor">
+                    3 этажа
 
-                <button class="btn-border dark-100 filters__btn active" type="button">
-                  150 - 300м2
-                </button>
+                    <input
+                      type="radio"
+                      name="floor"
+                      id="3-floor"
+                      value="3 этажа"
+                      hidden
+                    >
+                  </label>
+                </div>
+              </li>
 
-                <button class="btn-border dark-100 filters__btn" type="button">
-                  300 - 450м2
-                </button>
+              <li>
+                <span>
+                  Площадь
+                </span>
 
-                <button class="btn-border dark-100 filters__btn" type="button">
-                  450 - 750м2
-                </button>
-              </div>
-            </li>
+                <div>
+                  <label class="btn-border dark-100 filters__btn" for="area-150">
+                    до 150м2
 
-            <li>
-              <span>
-                Стиль
-              </span>
+                    <input
+                      type="radio"
+                      name="area"
+                      id="area-150"
+                      value="до 150м2"
+                      checked
+                      hidden
+                    >
+                  </label>
 
-              <div>
-                <button class="btn-border dark-100 filters__btn" type="button">
-                  Современный
-                </button>
+                  <label class="btn-border dark-100 filters__btn" for="area-150-300">
+                    150 - 300м2
 
-                <button class="btn-border dark-100 filters__btn active" type="button">
-                  Классический
-                </button>
+                    <input
+                      type="radio"
+                      name="area"
+                      id="area-150-300"
+                      value="до 150-300м2"
+                      hidden
+                    >
+                  </label>
 
-                <button class="btn-border dark-100 filters__btn" type="button">
-                  Русский
-                </button>
+                  <label class="btn-border dark-100 filters__btn" for="area-300-450">
+                    300 - 450м2
 
-                <button class="btn-border dark-100 filters__btn" type="button">
-                  Американский
-                </button>
+                    <input
+                      type="radio"
+                      name="area"
+                      id="area-300-450"
+                      value="300 - 450м2"
+                      hidden
+                    >
+                  </label>
 
-                <button class="filters__show-btn" type="button">
-                  <svg width="19" height="3" viewBox="0 0 19 3" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M16 1.25001C16 1.49721 16.0733 1.73891 16.2107 1.94451C16.348 2.15001 16.5432 2.31021 16.7716 2.40481C17.0001 2.49951 17.2514 2.52421 17.4939 2.47601C17.7363 2.42781 17.9591 2.30871 18.1339 2.13391C18.3087 1.95911 18.4277 1.73631 18.476 1.49391C18.5242 1.25141 18.4995 1.00011 18.4049 0.771607C18.3102 0.543207 18.15 0.348008 17.9445 0.210707C17.7389 0.0733075 17.4972 7.45363e-06 17.25 7.45363e-06C16.9185 7.45363e-06 16.6005 0.131708 16.3661 0.366108C16.1317 0.600508 16 0.918508 16 1.25001ZM10.5 1.25001C10.5 1.00281 10.4267 0.761107 10.2893 0.555507C10.152 0.350007 9.9568 0.189807 9.7284 0.095207C9.4999 0.000507034 9.2486 -0.0241924 9.0061 0.0240076C8.7637 0.0723076 8.5409 0.191308 8.3661 0.366108C8.1913 0.540908 8.0723 0.763707 8.024 1.00611C7.9758 1.24861 8.0005 1.49991 8.0952 1.72841C8.1898 1.95681 8.35 2.15201 8.5555 2.28931C8.7611 2.42671 9.0028 2.50001 9.25 2.50001C9.5815 2.50001 9.8995 2.36831 10.1339 2.13391C10.3683 1.89951 10.5 1.58151 10.5 1.25001ZM2.5 1.25001C2.5 1.00281 2.42669 0.761107 2.28934 0.555507C2.15199 0.350007 1.95676 0.189807 1.72836 0.095207C1.49995 0.000507034 1.24861 -0.0241924 1.00614 0.0240076C0.763659 0.0723076 0.540929 0.191308 0.366119 0.366108C0.191299 0.540908 0.0722489 0.763707 0.0240189 1.00611C-0.0242111 1.24861 0.000538982 1.49991 0.095149 1.72841C0.189759 1.95681 0.349979 2.15201 0.555539 2.28931C0.761099 2.42671 1.00277 2.50001 1.25 2.50001C1.58152 2.50001 1.89946 2.36831 2.13388 2.13391C2.3683 1.89951 2.5 1.58151 2.5 1.25001Z" fill="currentColor" />
-                  </svg>
-                </button>
-              </div>
-            </li>
+                  <label class="btn-border dark-100 filters__btn" for="area-450-750">
+                    450 - 750м2
 
-            <li class="disabled">
-              <span>
-                По габаритам
-              </span>
+                    <input
+                      type="radio"
+                      name="area"
+                      id="area-450-750"
+                      value="450 - 750м2"
+                      hidden
+                    >
+                  </label>
+                </div>
+              </li>
 
-              <div>
-                <button class="btn-border dark-100 filters__btn" type="button">
-                  10 на 10
-                </button>
+              <li>
+                <span>
+                  Стиль
+                </span>
 
-                <button class="btn-border dark-100 filters__btn" type="button">
-                  12 на 12
-                </button>
+                <div>
+                  <label class="btn-border dark-100 filters__btn" for="modern">
+                    Современный
 
-                <button class="btn-border dark-100 filters__btn" type="button">
-                  14 на 14
-                </button>
-              </div>
-            </li>
+                    <input
+                      type="radio"
+                      name="style"
+                      id="modern"
+                      value="Современный"
+                      checked
+                      hidden
+                    >
+                  </label>
 
-            <li class="disabled">
-              <span>
-                По количеству спален
-              </span>
+                  <label class="btn-border dark-100 filters__btn" for="classic">
+                    Классический
 
-              <div>
-                <button class="btn-border dark-100 filters__btn" type="button">
-                  2 спални
-                </button>
+                    <input
+                      type="radio"
+                      name="style"
+                      id="classic"
+                      value="Классический"
+                      hidden
+                    >
+                  </label>
 
-                <button class="btn-border dark-100 filters__btn active" type="button">
-                  3 спальни
-                </button>
+                  <label class="btn-border dark-100 filters__btn" for="Russian">
+                    Русский
 
-                <button class="btn-border dark-100 filters__btn" type="button">
-                  4 спальни
-                </button>
+                    <input
+                      type="radio"
+                      name="style"
+                      id="Russian"
+                      value="Русский"
+                      hidden
+                    >
+                  </label>
 
-                <button class="btn-border dark-100 filters__btn" type="button">
-                  5 спален
-                </button>
+                  <label class="btn-border dark-100 filters__btn" for="American">
+                    Американский
 
-                <button class="btn-border dark-100 filters__btn" type="button">
-                  6 спален
-                </button>
-              </div>
-            </li>
+                    <input
+                      type="radio"
+                      name="style"
+                      id="American"
+                      value="Американский"
+                      hidden
+                    >
+                  </label>
 
-            <li class="disabled">
-              <span>
-                Дополнительно
-              </span>
+                  <button class="filters__show-btn" type="button">
+                    <svg width="19" height="3" viewBox="0 0 19 3" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M16 1.25001C16 1.49721 16.0733 1.73891 16.2107 1.94451C16.348 2.15001 16.5432 2.31021 16.7716 2.40481C17.0001 2.49951 17.2514 2.52421 17.4939 2.47601C17.7363 2.42781 17.9591 2.30871 18.1339 2.13391C18.3087 1.95911 18.4277 1.73631 18.476 1.49391C18.5242 1.25141 18.4995 1.00011 18.4049 0.771607C18.3102 0.543207 18.15 0.348008 17.9445 0.210707C17.7389 0.0733075 17.4972 7.45363e-06 17.25 7.45363e-06C16.9185 7.45363e-06 16.6005 0.131708 16.3661 0.366108C16.1317 0.600508 16 0.918508 16 1.25001ZM10.5 1.25001C10.5 1.00281 10.4267 0.761107 10.2893 0.555507C10.152 0.350007 9.9568 0.189807 9.7284 0.095207C9.4999 0.000507034 9.2486 -0.0241924 9.0061 0.0240076C8.7637 0.0723076 8.5409 0.191308 8.3661 0.366108C8.1913 0.540908 8.0723 0.763707 8.024 1.00611C7.9758 1.24861 8.0005 1.49991 8.0952 1.72841C8.1898 1.95681 8.35 2.15201 8.5555 2.28931C8.7611 2.42671 9.0028 2.50001 9.25 2.50001C9.5815 2.50001 9.8995 2.36831 10.1339 2.13391C10.3683 1.89951 10.5 1.58151 10.5 1.25001ZM2.5 1.25001C2.5 1.00281 2.42669 0.761107 2.28934 0.555507C2.15199 0.350007 1.95676 0.189807 1.72836 0.095207C1.49995 0.000507034 1.24861 -0.0241924 1.00614 0.0240076C0.763659 0.0723076 0.540929 0.191308 0.366119 0.366108C0.191299 0.540908 0.0722489 0.763707 0.0240189 1.00611C-0.0242111 1.24861 0.000538982 1.49991 0.095149 1.72841C0.189759 1.95681 0.349979 2.15201 0.555539 2.28931C0.761099 2.42671 1.00277 2.50001 1.25 2.50001C1.58152 2.50001 1.89946 2.36831 2.13388 2.13391C2.3683 1.89951 2.5 1.58151 2.5 1.25001Z" fill="currentColor" />
+                    </svg>
+                  </button>
+                </div>
+              </li>
 
-              <div>
-                <button class="btn-border dark-100 filters__btn" type="button">
-                  Котельная
-                </button>
+              <li class="disabled">
+                <span>
+                  По габаритам
+                </span>
 
-                <button class="btn-border dark-100 filters__btn active" type="button">
-                  Дуплекс
-                </button>
+                <div>
+                  <label class="btn-border dark-100 filters__btn" for="10-by-10">
+                    10 на 10
 
-                <button class="btn-border dark-100 filters__btn" type="button">
-                  Балкон
-                </button>
+                    <input
+                      type="checkbox"
+                      name="by-size"
+                      id="10-by-10"
+                      value="10 на 10"
+                      hidden
+                    >
+                  </label>
 
-                <button class="btn-border dark-100 filters__btn" type="button">
-                  Барнхаус
-                </button>
+                  <label class="btn-border dark-100 filters__btn" for="12-by-12">
+                    12 на 12
 
-                <button class="btn-border dark-100 filters__btn" type="button">
-                  С фахверком
-                </button>
+                    <input
+                      type="checkbox"
+                      name="by-size"
+                      id="12-by-12"
+                      value="12 на 12"
+                      hidden
+                    >
+                  </label>
 
-                <button class="btn-border dark-100 filters__btn" type="button">
-                  Барнхаус
-                </button>
+                  <label class="btn-border dark-100 filters__btn" for="14-by-14">
+                    14 на 14
 
-                <button class="btn-border dark-100 filters__btn" type="button">
-                  Подвал
-                </button>
+                    <input
+                      type="checkbox"
+                      name="by-size"
+                      id="14-by-14"
+                      value="14 на 14"
+                      hidden
+                    >
+                  </label>
+                </div>
+              </li>
 
-                <button class="btn-border dark-100 filters__btn" type="button">
-                  Панорамные окна
-                </button>
+              <li class="disabled">
+                <span>
+                  По количеству спален
+                </span>
 
-                <button class="btn-border dark-100 filters__btn" type="button">
-                  Мансарда
-                </button>
+                <div>
+                  <label class="btn-border dark-100 filters__btn" for="2-bedrooms">
+                    2 спальни
 
-                <button class="btn-border dark-100 filters__btn" type="button">
-                  Двухскатная крыша
-                </button>
+                    <input
+                      type="radio"
+                      name="bedrooms-number"
+                      id="2-bedrooms"
+                      value="2 спални"
+                      hidden
+                    >
+                  </label>
 
-                <button class="btn-border dark-100 filters__btn" type="button">
-                  Барнхаус
-                </button>
+                  <label class="btn-border dark-100 filters__btn" for="3-bedrooms">
+                    3 спальни
 
-                <button class="btn-border dark-100 filters__btn" type="button">
-                  С эркером
-                </button>
+                    <input
+                      type="radio"
+                      name="bedrooms-number"
+                      id="3-bedrooms"
+                      value="3 спальни"
+                      checked
+                      hidden
+                    >
+                  </label>
 
-                <button class="btn-border dark-100 filters__btn" type="button">
-                  Камин
-                </button>
+                  <label class="btn-border dark-100 filters__btn" for="4-bedrooms">
+                    4 спальни
 
-                <button class="btn-border dark-100 filters__btn" type="button">
-                  Гараж
-                </button>
+                    <input
+                      type="radio"
+                      name="bedrooms-number"
+                      id="4-bedrooms"
+                      value="4 спальни"
+                      hidden
+                    >
+                  </label>
 
-                <button class="btn-border dark-100 filters__btn" type="button">
-                  Односкатная крыша
-                </button>
+                  <label class="btn-border dark-100 filters__btn" for="5-bedrooms">
+                    5 спальни
 
-                <button class="btn-border dark-100 filters__btn" type="button">
-                  Терраса
-                </button>
+                    <input
+                      type="radio"
+                      name="bedrooms-number"
+                      id="5-bedrooms"
+                      value="2 спальни"
+                      hidden
+                    >
+                  </label>
 
-                <button class="btn-border dark-100 filters__btn" type="button">
-                  Бассейн
-                </button>
+                  <label class="btn-border dark-100 filters__btn" for="6-bedrooms">
+                    6 спальни
 
-                <button class="btn-border dark-100 filters__btn" type="button">
-                  Плоская крыша
-                </button>
+                    <input
+                      type="radio"
+                      name="bedrooms-number"
+                      id="6-bedrooms"
+                      value="6 спальни"
+                      hidden
+                    >
+                  </label>
+                </div>
+              </li>
 
-                <button class="btn-border dark-100 filters__btn" type="button">
-                  Сауна
-                </button>
+              <li class="disabled">
+                <span>
+                  Дополнительно
+                </span>
 
-                <button class="btn-border dark-100 filters__btn" type="button">
-                  Баня
-                </button>
+                <div>
+                  <label class="btn-border dark-100 filters__btn" for="boiler-room">
+                    Котельная
 
-                <button class="btn-border dark-100 filters__btn" type="button">
-                  Вальмовая крыша
-                </button>
-              </div>
-            </li>
-          </ul>
+                    <input
+                      type="radio"
+                      name="additionally"
+                      id="boiler-room"
+                      value="Котельная"
+                      hidden
+                    >
+                  </label>
+
+                  <label class="btn-border dark-100 filters__btn" for="duplex">
+                    Дуплекс
+
+                    <input
+                      type="radio"
+                      name="additionally"
+                      id="duplex"
+                      value="Дуплекс"
+                      hidden
+                    >
+                  </label>
+
+                  <label class="btn-border dark-100 filters__btn" for="balcony">
+                    Балкон
+
+                    <input
+                      type="radio"
+                      name="additionally"
+                      id="balcony"
+                      value="Балкон"
+                      hidden
+                    >
+                  </label>
+
+                  <label class="btn-border dark-100 filters__btn" for="barnhouse">
+                    Барнхаус
+
+                    <input
+                      type="radio"
+                      name="additionally"
+                      id="barnhouse"
+                      value="Барнхаус"
+                      hidden
+                    >
+                  </label>
+
+                  <label class="btn-border dark-100 filters__btn" for="half-timbering">
+                    С фахверком
+
+                    <input
+                      type="radio"
+                      name="additionally"
+                      id="half-timbering"
+                      value="С фахверком"
+                      checked
+                      hidden
+                    >
+                  </label>
+
+                  <label class="btn-border dark-100 filters__btn" for="barnhouse-2">
+                    Барнхаус
+
+                    <input
+                      type="radio"
+                      name="additionally"
+                      id="barnhouse-2"
+                      value="Барнхаус"
+                      hidden
+                    >
+                  </label>
+
+                  <label class="btn-border dark-100 filters__btn" for="basement">
+                    Подвал
+
+                    <input
+                      type="radio"
+                      name="additionally"
+                      id="basement"
+                      value="Подвал"
+                      hidden
+                    >
+                  </label>
+
+                  <label class="btn-border dark-100 filters__btn" for="panoramic-windows">
+                    Панорамные окна
+
+                    <input
+                      type="radio"
+                      name="additionally"
+                      id="panoramic-windows"
+                      value="Панорамные окна"
+                      hidden
+                    >
+                  </label>
+
+                  <label class="btn-border dark-100 filters__btn" for="attic">
+                    Мансарда
+
+                    <input
+                      type="radio"
+                      name="additionally"
+                      id="attic"
+                      value="Мансарда"
+                      hidden
+                    >
+                  </label>
+
+                  <label class="btn-border dark-100 filters__btn" for="gable-roof">
+                    Двухскатная крыша
+
+                    <input
+                      type="radio"
+                      name="additionally"
+                      id="gable-roof"
+                      value="Двухскатная крыша"
+                      hidden
+                    >
+                  </label>
+
+                  <label class="btn-border dark-100 filters__btn" for="barnhouse-3">
+                    Барнхаус
+
+                    <input
+                      type="radio"
+                      name="additionally"
+                      id="barnhouse-3"
+                      value="Барнхаус"
+                      hidden
+                    >
+                  </label>
+
+                  <label class="btn-border dark-100 filters__btn" for="bay-window">
+                    С эркером
+
+                    <input
+                      type="radio"
+                      name="additionally"
+                      id="bay-window"
+                      value="С эркером"
+                      hidden
+                    >
+                  </label>
+
+                  <label class="btn-border dark-100 filters__btn" for="fireplace">
+                    Камин
+
+                    <input
+                      type="radio"
+                      name="additionally"
+                      id="fireplace"
+                      value="Камин"
+                      hidden
+                    >
+                  </label>
+
+                  <label class="btn-border dark-100 filters__btn" for="garage">
+                    Гараж
+
+                    <input
+                      type="radio"
+                      name="additionally"
+                      id="garage"
+                      value="Гараж"
+                      hidden
+                    >
+                  </label>
+
+                  <label class="btn-border dark-100 filters__btn" for="shed-roof">
+                    Односкатная крыша
+
+                    <input
+                      type="radio"
+                      name="additionally"
+                      id="shed-roof"
+                      value="Односкатная крыша"
+                      hidden
+                    >
+                  </label>
+
+                  <label class="btn-border dark-100 filters__btn" for="Terrace">
+                    Терраса
+
+                    <input
+                      type="radio"
+                      name="additionally"
+                      id="Terrace"
+                      value="Терраса"
+                      hidden
+                    >
+                  </label>
+
+                  <label class="btn-border dark-100 filters__btn" for="pool">
+                    Бассейн
+
+                    <input
+                      type="radio"
+                      name="additionally"
+                      id="pool"
+                      value="Бассейн"
+                      hidden
+                    >
+                  </label>
+
+                  <label class="btn-border dark-100 filters__btn" for="flat-roof">
+                    Плоская крыша
+
+                    <input
+                      type="radio"
+                      name="additionally"
+                      id="flat-roof"
+                      value="Плоская крыша"
+                      hidden
+                    >
+                  </label>
+
+                  <label class="btn-border dark-100 filters__btn" for="sauna">
+                    Сауна
+
+                    <input
+                      type="radio"
+                      name="additionally"
+                      id="sauna"
+                      value="Сауна"
+                      hidden
+                    >
+                  </label>
+
+                  <label class="btn-border dark-100 filters__btn" for="Bath">
+                    Баня
+
+                    <input
+                      type="radio"
+                      name="additionally"
+                      id="Bath"
+                      value="Баня"
+                      hidden
+                    >
+                  </label>
+
+                  <label class="btn-border dark-100 filters__btn" for="hip-roof">
+                    Вальмовая крыша
+
+                    <input
+                      type="radio"
+                      name="additionally"
+                      id="hip-roof"
+                      value="Вальмовая крыша"
+                      hidden
+                    >
+                  </label>
+                </div>
+              </li>
+            </ul>
+          </form>
 
           <button class="filters__collapse-btn filters__collapse-btn--disabled" type="button">
             Свернуть
@@ -737,215 +1064,542 @@
               </button>
             </div>
 
-            <ul class="filters__list">
-              <li>
-                <span>
-                  Этажность
-                </span>
+            <form>
+              <ul class="filters__list">
+                <li>
+                  <span>
+                    Этажность
+                  </span>
 
-                <div>
-                  <button class="btn-border dark-100 filters__btn" type="button">
-                    1 этаж
-                  </button>
+                  <div>
+                    <label class="btn-border dark-100 filters__btn" for="1-floor-mobile">
+                      Котельная
 
-                  <button class="btn-border dark-100 filters__btn active" type="button">
-                    2 этажа
-                  </button>
+                      <input
+                        type="radio"
+                        name="floor"
+                        id="1-floor-mobile"
+                        value="1 этаж"
+                        hidden
+                      >
+                    </label>
 
-                  <button class="btn-border dark-100 filters__btn" type="button">
-                    3 этажа
-                  </button>
-                </div>
-              </li>
+                    <label class="btn-border dark-100 filters__btn" for="2-floor-mobile">
+                      2 этажа
 
-              <li>
-                <span>
-                  Площадь
-                </span>
+                      <input
+                        type="radio"
+                        name="floor"
+                        id="2-floor-mobile"
+                        value="2 этажа"
+                        checked
+                        hidden
+                      >
+                    </label>
 
-                <div>
-                  <button class="btn-border dark-100 filters__btn" type="button">
-                    до 150м2
-                  </button>
+                    <label class="btn-border dark-100 filters__btn" for="3-floor-mobile">
+                      3 этажа
 
-                  <button class="btn-border dark-100 filters__btn active" type="button">
-                    150 - 300м2
-                  </button>
+                      <input
+                        type="radio"
+                        name="floor"
+                        id="3-floor-mobile"
+                        value="3 этажа"
+                        hidden
+                      >
+                    </label>
+                  </div>
+                </li>
 
-                  <button class="btn-border dark-100 filters__btn" type="button">
-                    300 - 450м2
-                  </button>
+                <li>
+                  <span>
+                    Площадь
+                  </span>
 
-                  <button class="btn-border dark-100 filters__btn" type="button">
-                    450 - 750м2
-                  </button>
-                </div>
-              </li>
+                  <div>
+                    <label class="btn-border dark-100 filters__btn" for="area-150-mobile">
+                      до 150м2
 
-              <li>
-                <span>
-                  Стиль
-                </span>
+                      <input
+                        type="radio"
+                        name="area"
+                        id="area-150-mobile"
+                        value="до 150м2"
+                        checked
+                        hidden
+                      >
+                    </label>
 
-                <div>
-                  <button class="btn-border dark-100 filters__btn" type="button">
-                    Современный
-                  </button>
+                    <label class="btn-border dark-100 filters__btn" for="area-150-300-mobile">
+                      150 - 300м2
 
-                  <button class="btn-border dark-100 filters__btn active" type="button">
-                    Классический
-                  </button>
+                      <input
+                        type="radio"
+                        name="area"
+                        id="area-150-300-mobile"
+                        value="до 150-300м2"
+                        hidden
+                      >
+                    </label>
 
-                  <button class="btn-border dark-100 filters__btn" type="button">
-                    Русский
-                  </button>
+                    <label class="btn-border dark-100 filters__btn" for="area-300-450-mobile">
+                      300 - 450м2
 
-                  <button class="btn-border dark-100 filters__btn" type="button">
-                    Американский
-                  </button>
-                </div>
-              </li>
+                      <input
+                        type="radio"
+                        name="area"
+                        id="area-300-450-mobile"
+                        value="300 - 450м2"
+                        hidden
+                      >
+                    </label>
 
-              <li>
-                <span>
-                  По габаритам
-                </span>
+                    <label class="btn-border dark-100 filters__btn" for="area-450-750-mobile">
+                      450 - 750м2
 
-                <div>
-                  <button class="btn-border dark-100 filters__btn" type="button">
-                    10 на 10
-                  </button>
+                      <input
+                        type="radio"
+                        name="area"
+                        id="area-450-750-mobile"
+                        value="450 - 750м2"
+                        hidden
+                      >
+                    </label>
+                  </div>
+                </li>
 
-                  <button class="btn-border dark-100 filters__btn" type="button">
-                    12 на 12
-                  </button>
+                <li>
+                  <span>
+                    Стиль
+                  </span>
 
-                  <button class="btn-border dark-100 filters__btn" type="button">
-                    14 на 14
-                  </button>
-                </div>
-              </li>
+                  <div>
+                    <label class="btn-border dark-100 filters__btn" for="modern-mobile">
+                      Современный
 
-              <li>
-                <span>
-                  По количеству спален
-                </span>
+                      <input
+                        type="radio"
+                        name="style"
+                        id="modern-mobile"
+                        value="Современный"
+                        checked
+                        hidden
+                      >
+                    </label>
 
-                <div>
-                  <button class="btn-border dark-100 filters__btn" type="button">
-                    2 спални
-                  </button>
+                    <label class="btn-border dark-100 filters__btn" for="classic-mobile">
+                      Классический
 
-                  <button class="btn-border dark-100 filters__btn active" type="button">
-                    3 спальни
-                  </button>
+                      <input
+                        type="radio"
+                        name="style"
+                        id="classic-mobile"
+                        value="Классический"
+                        hidden
+                      >
+                    </label>
 
-                  <button class="btn-border dark-100 filters__btn" type="button">
-                    4 спальни
-                  </button>
+                    <label class="btn-border dark-100 filters__btn" for="Russian-mobile">
+                      Русский
 
-                  <button class="btn-border dark-100 filters__btn" type="button">
-                    5 спален
-                  </button>
+                      <input
+                        type="radio"
+                        name="style"
+                        id="Russian-mobile"
+                        value="Русский"
+                        hidden
+                      >
+                    </label>
 
-                  <button class="btn-border dark-100 filters__btn" type="button">
-                    6 спален
-                  </button>
-                </div>
-              </li>
+                    <label class="btn-border dark-100 filters__btn" for="American-mobile">
+                      Американский
 
-              <li>
-                <span>
-                  Дополнительно
-                </span>
+                      <input
+                        type="radio"
+                        name="style"
+                        id="American-mobile"
+                        value="Американский"
+                        hidden
+                      >
+                    </label>
+                  </div>
+                </li>
 
-                <div>
-                  <button class="btn-border dark-100 filters__btn" type="button">
-                    Котельная
-                  </button>
+                <li>
+                  <span>
+                    По габаритам
+                  </span>
 
-                  <button class="btn-border dark-100 filters__btn active" type="button">
-                    Дуплекс
-                  </button>
+                  <div>
+                    <label class="btn-border dark-100 filters__btn" for="10-by-10-mobile">
+                      10 на 10
 
-                  <button class="btn-border dark-100 filters__btn" type="button">
-                    Балкон
-                  </button>
+                      <input
+                        type="checkbox"
+                        name="by-size"
+                        id="10-by-10-mobile"
+                        value="10 на 10"
+                        hidden
+                      >
+                    </label>
 
-                  <button class="btn-border dark-100 filters__btn" type="button">
-                    Барнхаус
-                  </button>
+                    <label class="btn-border dark-100 filters__btn" for="12-by-12-mobile">
+                      12 на 12
 
-                  <button class="btn-border dark-100 filters__btn" type="button">
-                    С фахверком
-                  </button>
+                      <input
+                        type="checkbox"
+                        name="by-size"
+                        id="12-by-12-mobile"
+                        value="12 на 12"
+                        hidden
+                      >
+                    </label>
 
-                  <button class="btn-border dark-100 filters__btn" type="button">
-                    Барнхаус
-                  </button>
+                    <label class="btn-border dark-100 filters__btn" for="14-by-14-mobile">
+                      14 на 14
 
-                  <button class="btn-border dark-100 filters__btn" type="button">
-                    Подвал
-                  </button>
+                      <input
+                        type="checkbox"
+                        name="by-size"
+                        id="14-by-14-mobile"
+                        value="14 на 14"
+                        hidden
+                      >
+                    </label>
+                  </div>
+                </li>
 
-                  <button class="btn-border dark-100 filters__btn" type="button">
-                    Панорамные окна
-                  </button>
+                <li>
+                  <span>
+                    По количеству спален
+                  </span>
 
-                  <button class="btn-border dark-100 filters__btn" type="button">
-                    Мансарда
-                  </button>
+                  <div>
+                    <label class="btn-border dark-100 filters__btn" for="2-bedrooms-mobile">
+                      2 спальни
 
-                  <button class="btn-border dark-100 filters__btn" type="button">
-                    Двухскатная крыша
-                  </button>
+                      <input
+                        type="radio"
+                        name="bedrooms-number"
+                        id="2-bedrooms-mobile"
+                        value="2 спални"
+                        hidden
+                      >
+                    </label>
 
-                  <button class="btn-border dark-100 filters__btn" type="button">
-                    Барнхаус
-                  </button>
+                    <label class="btn-border dark-100 filters__btn" for="3-bedrooms-mobile">
+                      3 спальни
 
-                  <button class="btn-border dark-100 filters__btn" type="button">
-                    С эркером
-                  </button>
+                      <input
+                        type="radio"
+                        name="bedrooms-number"
+                        id="3-bedrooms-mobile"
+                        value="3 спальни"
+                        checked
+                        hidden
+                      >
+                    </label>
 
-                  <button class="btn-border dark-100 filters__btn" type="button">
-                    Камин
-                  </button>
+                    <label class="btn-border dark-100 filters__btn" for="4-bedrooms-mobile">
+                      4 спальни
 
-                  <button class="btn-border dark-100 filters__btn" type="button">
-                    Гараж
-                  </button>
+                      <input
+                        type="radio"
+                        name="bedrooms-number"
+                        id="4-bedrooms-mobile"
+                        value="4 спальни"
+                        hidden
+                      >
+                    </label>
 
-                  <button class="btn-border dark-100 filters__btn" type="button">
-                    Односкатная крыша
-                  </button>
+                    <label class="btn-border dark-100 filters__btn" for="5-bedrooms-mobile">
+                      5 спальни
 
-                  <button class="btn-border dark-100 filters__btn" type="button">
-                    Терраса
-                  </button>
+                      <input
+                        type="radio"
+                        name="bedrooms-number"
+                        id="5-bedrooms-mobile"
+                        value="2 спальни"
+                        hidden
+                      >
+                    </label>
 
-                  <button class="btn-border dark-100 filters__btn" type="button">
-                    Бассейн
-                  </button>
+                    <label class="btn-border dark-100 filters__btn" for="6-bedrooms-mobile">
+                      6 спальни
 
-                  <button class="btn-border dark-100 filters__btn" type="button">
-                    Плоская крыша
-                  </button>
+                      <input
+                        type="radio"
+                        name="bedrooms-number"
+                        id="6-bedrooms-mobile"
+                        value="6 спальни"
+                        hidden
+                      >
+                    </label>
+                  </div>
+                </li>
 
-                  <button class="btn-border dark-100 filters__btn" type="button">
-                    Сауна
-                  </button>
+                <li>
+                  <span>
+                    Дополнительно
+                  </span>
 
-                  <button class="btn-border dark-100 filters__btn" type="button">
-                    Баня
-                  </button>
+                  <div>
+                    <label class="btn-border dark-100 filters__btn" for="boiler-room-mobile">
+                      Котельная
 
-                  <button class="btn-border dark-100 filters__btn" type="button">
-                    Вальмовая крыша
-                  </button>
-                </div>
-              </li>
-            </ul>
+                      <input
+                        type="radio"
+                        name="additionally"
+                        id="boiler-room-mobile"
+                        value="Котельная"
+                        hidden
+                      >
+                    </label>
+
+                    <label class="btn-border dark-100 filters__btn" for="duplex-mobile">
+                      Дуплекс
+
+                      <input
+                        type="radio"
+                        name="additionally"
+                        id="duplex-mobile"
+                        value="Дуплекс"
+                        hidden
+                      >
+                    </label>
+
+                    <label class="btn-border dark-100 filters__btn" for="balcony-mobile">
+                      Балкон
+
+                      <input
+                        type="radio"
+                        name="additionally"
+                        id="balcony-mobile"
+                        value="Балкон"
+                        hidden
+                      >
+                    </label>
+
+                    <label class="btn-border dark-100 filters__btn" for="barnhouse-mobile">
+                      Барнхаус
+
+                      <input
+                        type="radio"
+                        name="additionally"
+                        id="barnhouse-mobile"
+                        value="Барнхаус"
+                        hidden
+                      >
+                    </label>
+
+                    <label class="btn-border dark-100 filters__btn" for="half-timbering-mobile">
+                      С фахверком
+
+                      <input
+                        type="radio"
+                        name="additionally"
+                        id="half-timbering-mobile"
+                        value="С фахверком"
+                        checked
+                        hidden
+                      >
+                    </label>
+
+                    <label class="btn-border dark-100 filters__btn" for="barnhouse-2-mobile">
+                      Барнхаус
+
+                      <input
+                        type="radio"
+                        name="additionally"
+                        id="barnhouse-2-mobile"
+                        value="Барнхаус"
+                        hidden
+                      >
+                    </label>
+
+                    <label class="btn-border dark-100 filters__btn" for="basement-mobile">
+                      Подвал
+
+                      <input
+                        type="radio"
+                        name="additionally"
+                        id="basement-mobile"
+                        value="Подвал"
+                        hidden
+                      >
+                    </label>
+
+                    <label class="btn-border dark-100 filters__btn" for="panoramic-windows-mobile">
+                      Панорамные окна
+
+                      <input
+                        type="radio"
+                        name="additionally"
+                        id="panoramic-windows-mobile"
+                        value="Панорамные окна"
+                        hidden
+                      >
+                    </label>
+
+                    <label class="btn-border dark-100 filters__btn" for="attic-mobile">
+                      Мансарда
+
+                      <input
+                        type="radio"
+                        name="additionally"
+                        id="attic-mobile"
+                        value="Мансарда"
+                        hidden
+                      >
+                    </label>
+
+                    <label class="btn-border dark-100 filters__btn" for="gable-roof-mobile">
+                      Двухскатная крыша
+
+                      <input
+                        type="radio"
+                        name="additionally"
+                        id="gable-roof-mobile"
+                        value="Двухскатная крыша"
+                        hidden
+                      >
+                    </label>
+
+                    <label class="btn-border dark-100 filters__btn" for="barnhouse-3-mobile">
+                      Барнхаус
+
+                      <input
+                        type="radio"
+                        name="additionally"
+                        id="barnhouse-3-mobile"
+                        value="Барнхаус"
+                        hidden
+                      >
+                    </label>
+
+                    <label class="btn-border dark-100 filters__btn" for="bay-window-mobile">
+                      С эркером
+
+                      <input
+                        type="radio"
+                        name="additionally"
+                        id="bay-window-mobile"
+                        value="С эркером"
+                        hidden
+                      >
+                    </label>
+
+                    <label class="btn-border dark-100 filters__btn" for="fireplace-mobile">
+                      Камин
+
+                      <input
+                        type="radio"
+                        name="additionally"
+                        id="fireplace-mobile"
+                        value="Камин"
+                        hidden
+                      >
+                    </label>
+
+                    <label class="btn-border dark-100 filters__btn" for="garage-mobile">
+                      Гараж
+
+                      <input
+                        type="radio"
+                        name="additionally"
+                        id="garage-mobile"
+                        value="Гараж"
+                        hidden
+                      >
+                    </label>
+
+                    <label class="btn-border dark-100 filters__btn" for="shed-roof-mobile">
+                      Односкатная крыша
+
+                      <input
+                        type="radio"
+                        name="additionally"
+                        id="shed-roof-mobile"
+                        value="Односкатная крыша"
+                        hidden
+                      >
+                    </label>
+
+                    <label class="btn-border dark-100 filters__btn" for="Terrace-mobile">
+                      Терраса
+
+                      <input
+                        type="radio"
+                        name="additionally"
+                        id="Terrace-mobile"
+                        value="Терраса"
+                        hidden
+                      >
+                    </label>
+
+                    <label class="btn-border dark-100 filters__btn" for="pool-mobile">
+                      Бассейн
+
+                      <input
+                        type="radio"
+                        name="additionally"
+                        id="pool-mobile"
+                        value="Бассейн"
+                        hidden
+                      >
+                    </label>
+
+                    <label class="btn-border dark-100 filters__btn" for="flat-roof-mobile">
+                      Плоская крыша
+
+                      <input
+                        type="radio"
+                        name="additionally"
+                        id="flat-roof-mobile"
+                        value="Плоская крыша"
+                        hidden
+                      >
+                    </label>
+
+                    <label class="btn-border dark-100 filters__btn" for="sauna-mobile">
+                      Сауна
+
+                      <input
+                        type="radio"
+                        name="additionally"
+                        id="sauna-mobile"
+                        value="Сауна"
+                        hidden
+                      >
+                    </label>
+
+                    <label class="btn-border dark-100 filters__btn" for="Bath-mobile">
+                      Баня
+
+                      <input
+                        type="radio"
+                        name="additionally"
+                        id="Bath-mobile"
+                        value="Баня"
+                        hidden
+                      >
+                    </label>
+
+                    <label class="btn-border dark-100 filters__btn" for="hip-roof-mobile">
+                      Вальмовая крыша
+
+                      <input
+                        type="radio"
+                        name="additionally"
+                        id="hip-roof-mobile"
+                        value="Вальмовая крыша"
+                        hidden
+                      >
+                    </label>
+                  </div>
+                </li>
+              </ul>
+            </form>
 
             <div class="filters__mobile-bottom">
               <button type="button">

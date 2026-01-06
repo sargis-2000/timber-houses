@@ -705,16 +705,18 @@ input {
   height: 100%;
   z-index: 1;
 }
-.timber-houses__list li:hover .timber-houses__header-items {
-  opacity: unset;
-  visibility: unset;
+@media (hover: hover) {
+  .timber-houses__list li:hover .timber-houses__header-items {
+    opacity: unset;
+    visibility: unset;
+  }
+  .timber-houses__list li:hover img {
+    transform: scale(1.1);
+  }
 }
 .timber-houses__list img {
   width: 100%;
   transition: 0.2s;
-}
-.timber-houses__list li:hover img {
-  transform: scale(1.1);
 }
 @media (max-width: 767px) {
   .timber-houses__list {
@@ -750,6 +752,14 @@ input {
   background-color: #e6e6e6;
   border-radius: 100px;
   padding: 6px 12px;
+}
+@media (max-width: 1199px) {
+  .timber-houses__header-items {
+    opacity: 1;
+    visibility: visible;
+    flex-direction: column;
+    align-items: end;
+  }
 }
 .timber-houses__list-options {
   display: grid;
@@ -788,7 +798,7 @@ input {
 .filters__list {
   display: flex;
   flex-wrap: wrap;
-  gap: clamp(1rem, 0.429rem + 1.19vw, 1.5rem);
+  gap: 16px;
 }
 .filters__list li {
   display: flex;
@@ -816,17 +826,20 @@ input {
 }
 .filters__btn {
   padding: 10px 16px;
+  transition: 0.2s;
 }
-.filters__btn.active {
+.filters__btn:has(input:checked) {
   background-color: #202020;
   border-color: #202020;
   color: #fff;
 }
-.filters__btn:hover {
-  background-color: #202020;
-  border-color: #202020;
-  color: #fff;
-  opacity: 1;
+@media (hover: hover) {
+  .filters__btn:hover {
+    background-color: #202020;
+    border-color: #202020;
+    color: #fff;
+    opacity: 1;
+  }
 }
 .filters__show-btn {
   display: flex;
@@ -885,11 +898,20 @@ input {
   transform: translateX(100%);
 }
 @media (max-width: 767px) {
-  .filters__mobile .filters__list {
+  .filters__mobile form {
     display: flex;
+    flex-direction: column;
     overflow-y: auto;
     margin-inline: 16px;
     padding-bottom: 16px;
+    flex-grow: 1;
+  }
+}
+@media (max-width: 767px) {
+  .filters__mobile .filters__list {
+    display: flex;
+    flex-wrap: unset;
+    flex-direction: column;
   }
 }
 .filters__mobile--active {
