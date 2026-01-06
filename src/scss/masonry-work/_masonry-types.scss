@@ -1,10 +1,25 @@
 @use "../variables" as *;
+@use "../mixins/media" as *;
 
 .masonry-types {
-  padding-block: 120px;
+  padding-block: clamp(4rem, 8.33vw, 7.5rem);
+
+  .container {
+    @include media(1199px) {
+      padding-inline: 0;
+    }
+  }
 
   .section-title {
-    margin-bottom: 64px;
+    margin-bottom: clamp(1.5rem, -1.357rem + 5.95vw, 4rem);
+
+    @include media(1199px) {
+      padding-inline: 24px;
+    }
+
+    @include media(767px) {
+      padding-inline: 15px;
+    }
   }
 
   &__list {
@@ -16,21 +31,63 @@
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      gap: 64px;
+      gap: clamp(1.5rem, -1.357rem + 5.95vw, 4rem);
       font-weight: 500;
-      font-size: 14px;
+      font-size: clamp(0.75rem, 0.607rem + 0.3vw, 0.875rem);
       line-height: 125%;
       color: $dark-2-600;
       border-right: 1px solid $dark-2-100;
       padding: 16px;
+
+      &:nth-child(2n) {
+        @include media(1199px) {
+          border-right: 0;
+        }
+      }
+
+      &:nth-last-child(-n+2) {
+        @include media(1199px) {
+          border-bottom: 0;
+        }
+      }
+
+      &:last-child {
+        @include media(767px) {
+          border-bottom: 0 !important;
+        }
+      }
+
+      @include media(1199px) {
+        border-bottom: 1px solid $dark-2-100;
+        padding: 24px;
+      }
+
+      @include media(767px) {
+        padding: 15px;
+        border-right: 0;
+        border-bottom: 1px solid $dark-2-100 !important;
+      }
     }
 
     h3 {
       font-weight: 500;
-      font-size: 16px;
+      font-size: clamp(0.75rem, 0.464rem + 0.6vw, 1rem);
       line-height: 125%;
       letter-spacing: -0.02em;
       color: $dark-2-500;
     }
+
+    @include media(1199px) {
+      grid-template-columns: repeat(2, 1fr);
+      gap: 0;
+    }
+
+    @include media(767px) {
+      grid-template-columns: repeat(1, 1fr);
+    }
+  }
+
+  @include media(767px) {
+    padding-bottom: 0;
   }
 }
