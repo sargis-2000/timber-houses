@@ -1001,8 +1001,18 @@ input {
 .after-hero--reverse .after-hero__item {
   order: -1;
 }
+@media (max-width: 1199px) {
+  .after-hero--reverse .after-hero__item {
+    order: unset;
+  }
+}
 .after-hero--reverse picture {
   order: 1;
+}
+@media (max-width: 1199px) {
+  .after-hero--reverse picture {
+    order: unset;
+  }
 }
 
 .choice-2 {
@@ -1201,6 +1211,9 @@ input {
   border-bottom: 1px solid #e6e6e6;
   padding: 40px;
 }
+.benefits__list li img {
+  flex-shrink: 0;
+}
 .benefits__list li div {
   display: flex;
   justify-content: space-between;
@@ -1297,6 +1310,42 @@ input {
 }
 .benefits.masonry-benefits li:last-child {
   padding-left: 40px;
+}
+.benefits.facade-benefits li {
+  border-right: 1px solid #e6e6e6;
+}
+.benefits.facade-benefits li:nth-last-child(-n+2) {
+  border-bottom: 0;
+}
+@media (max-width: 1199px) {
+  .benefits.facade-benefits li:nth-child(2n) {
+    border-right: 0;
+  }
+}
+.benefits.facade-benefits li:nth-child(3n) {
+  border-right: 0;
+}
+@media (max-width: 1199px) {
+  .benefits.facade-benefits li:nth-child(3n) {
+    border-right: 1px solid #e6e6e6;
+  }
+}
+.benefits.facade-benefits li:last-child {
+  padding-left: 40px;
+}
+.benefits.facade-benefits li p {
+  font-size: clamp(1.125rem, 0.696rem + 0.89vw, 1.5rem);
+  color: #202020;
+}
+@media (max-width: 1199px) {
+  .benefits.facade-benefits li {
+    flex-direction: row;
+  }
+}
+@media (max-width: 767px) {
+  .benefits.facade-benefits li {
+    padding: 24px !important;
+  }
 }
 @media (max-width: 1199px) {
   .benefits {

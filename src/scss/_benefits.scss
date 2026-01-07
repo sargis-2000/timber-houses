@@ -47,6 +47,10 @@
       border-bottom: 1px solid $dark-2-100;
       padding: 40px;
 
+      img {
+        flex-shrink: 0;
+      }
+
       div {
         display: flex;
         justify-content: space-between;
@@ -149,6 +153,47 @@
 
       &:last-child {
         padding-left: 40px;
+      }
+    }
+  }
+
+  &.facade-benefits {
+    li {
+      border-right: 1px solid $dark-2-100;
+
+      &:nth-last-child(-n+2) {
+        border-bottom: 0;
+      }
+
+      &:nth-child(2n) {
+        @include media(1199px) {
+          border-right: 0;
+        }
+      }
+
+      &:nth-child(3n) {
+        border-right: 0;
+
+        @include media(1199px) {
+          border-right: 1px solid $dark-2-100;
+        }
+      }
+
+      &:last-child {
+        padding-left: 40px;
+      }
+
+      p {
+        font-size: clamp(1.125rem, 0.696rem + 0.89vw, 1.5rem);
+        color: $dark-2-500;
+      }
+
+      @include media(1199px) {
+        flex-direction: row;
+      }
+
+      @include media(767px) {
+        padding: 24px !important;
       }
     }
   }

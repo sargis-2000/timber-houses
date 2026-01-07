@@ -102,10 +102,18 @@
   &--reverse {
     .after-hero__item {
       order: -1;
+
+      @include media(1199px) {
+        order: unset;
+      }
     }
 
     picture {
       order: 1;
+
+      @include media(1199px) {
+        order: unset;
+      }
     }
   }
 }

@@ -1001,8 +1001,18 @@ input {
 .after-hero--reverse .after-hero__item {
   order: -1;
 }
+@media (max-width: 1199px) {
+  .after-hero--reverse .after-hero__item {
+    order: unset;
+  }
+}
 .after-hero--reverse picture {
   order: 1;
+}
+@media (max-width: 1199px) {
+  .after-hero--reverse picture {
+    order: unset;
+  }
 }
 
 .choice-2 {
