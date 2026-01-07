@@ -1,6 +1,6 @@
 {
   "scripts": {
-    "scss": "sass --quiet src/scss/facade-works/facade-works.scss dist/facade-works.css",
+    "scss": "sass --quiet src/scss/monolithic-works/monolithic-works.scss dist/monolithic-works.css",
     "scss:watch": "sass --quiet --watch src/scss:dist"
   },
   "devDependencies": {

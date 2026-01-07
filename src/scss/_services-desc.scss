@@ -1,0 +1,64 @@
+@use "./mixins/media" as *;
+
+.services-desc {
+  padding-block: clamp(4rem, 2.768rem + 5.26vw, 7.5rem);
+
+  .section-title {
+    margin-bottom: clamp(1rem, 0.296rem + 3vw, 3rem);
+  }
+
+  .section-text {
+    margin-bottom: clamp(1.5rem, -0.214rem + 3.57vw, 3rem);
+
+    @include media(767px) {
+      margin-bottom: 0;
+    }
+  }
+
+  img {
+    width: 100%;
+  }
+
+  picture {
+    max-width: 540px;
+    flex: 1;
+
+    @include media(767px) {
+      max-width: unset;
+    }
+  }
+
+  &__row {
+    display: flex;
+    gap: clamp(1.5rem, -5.929rem + 15.48vw, 8rem);
+
+    @include media(767px) {
+      flex-direction: column-reverse;
+      margin-bottom: 24px;
+    }
+  }
+
+  .btn-bg {
+    display: inline-block;
+
+    @include media(767px) {
+      display: none;
+    }
+  }
+
+  &__items {
+    flex: 1;
+  }
+
+  .btn-wrapper {
+    display: none;
+
+    @include media(767px) {
+      display: flex;
+    }
+  }
+
+  @include media(767px) {
+    padding-bottom: 0;
+  }
+}

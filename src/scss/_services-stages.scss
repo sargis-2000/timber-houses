@@ -1,0 +1,132 @@
+@use "./variables" as *;
+@use "./mixins/media" as *;
+
+.services-stages {
+  padding-block: clamp(4rem, 8.33vw, 7.5rem);
+
+  .container {
+    @include media(1199px) {
+      padding-inline: 0;
+    }
+  }
+
+  .section-title {
+    margin-bottom: clamp(1.5rem, -0.071rem + 3.27vw, 2.875rem);
+
+    @include media(1199px) {
+      padding-inline: 24px;
+    }
+
+    @include media(767px) {
+      padding-inline: 15px;
+    }
+  }
+
+  &__list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+
+    li {
+      display: flex;
+      flex-direction: column;
+      gap: clamp(1.5rem, -0.357rem + 3.87vw, 3.125rem);
+      padding: clamp(1.5rem, 0.357rem + 2.38vw, 2.5rem);
+      border-right: 1px solid $dark-2-100;
+      border-bottom: 1px solid $dark-2-100;
+
+      &:nth-child(2n) {
+        @include media(1199px) {
+          border-right: 0 !important;
+        }
+      }
+
+      &:nth-child(3n) {
+        border-right: 0;
+
+        @include media(1199px) {
+          border-right: 1px solid $dark-2-100;
+        }
+      }
+
+      &:nth-last-child(-n+2) {
+        @include media(1199px) {
+          border-bottom: 0 !important;
+        }
+
+        @include media(767px) {
+          border-bottom: 1px solid $dark-2-100 !important;
+        }
+      }
+
+      &:nth-last-child(-n+3) {
+        border-bottom: 0;
+
+        @include media(1199px) {
+          border-bottom: 1px solid $dark-2-100;
+        }
+      }
+
+      &:last-child {
+        @include media(767px) {
+          border-bottom: 0 !important;
+          padding-bottom: 0;
+        }
+      }
+
+      @include media(767px) {
+        padding-inline: 15px;
+        border-right: 0;
+      }
+    }
+
+    @include media(1199px) {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    @include media(767px) {
+      grid-template-columns: repeat(1, 1fr);
+    }
+  }
+
+  &__header {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+
+    span {
+      font-weight: 500;
+      font-size: 12px;
+      line-height: 125%;
+      color: $dark-2-500;
+    }
+
+    h3 {
+      font-weight: 500;
+      font-size: clamp(1.125rem, 0.696rem + 0.89vw, 1.5rem);
+      line-height: 120%;
+      letter-spacing: -0.02em;
+      color: $dark-2-500;
+    }
+  }
+
+  &__footer {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+
+    span {
+      font-weight: 500;
+      font-size: clamp(0.75rem, 0.607rem + 0.3vw, 0.875rem);
+      line-height: 125%;
+      color: $dark-2-400;
+    }
+
+    p {
+      font-weight: 500;
+      font-size: clamp(0.75rem, 0.607rem + 0.3vw, 0.875rem);
+      line-height: 125%;
+      color: $dark-2-500;
+    }
+  }
+}
