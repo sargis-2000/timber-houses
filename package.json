@@ -1,6 +1,6 @@
 {
   "scripts": {
-    "scss": "sass --quiet src/scss/electrical-work/electrical-work.scss dist/electrical-work.css",
+    "scss": "sass --quiet src/scss/waterproofing-works/waterproofing-works.scss dist/waterproofing-works.css",
     "scss:watch": "sass --quiet --watch src/scss:dist"
   },
   "devDependencies": {
