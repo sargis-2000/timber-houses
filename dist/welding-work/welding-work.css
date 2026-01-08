@@ -1442,6 +1442,7 @@ input {
 }
 .welding-selection__list li:hover .btn-link-circle {
   background-color: #202020;
+  color: #fff;
 }
 @media (max-width: 1199px) {
   .welding-selection__list li {

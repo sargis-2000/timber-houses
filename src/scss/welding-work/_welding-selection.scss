@@ -68,6 +68,7 @@
 
       &:hover .btn-link-circle {
         background-color: $dark-2-500;
+        color: $white;
       }
 
       @include media(1199px) {
