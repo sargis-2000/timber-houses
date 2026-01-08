@@ -130,3 +130,25 @@
     }
   }
 }
+
+.foundation-stages {
+  li {
+    &:nth-last-child(-n+3) {
+      border-bottom: 1px solid $dark-2-100;
+    }
+
+    &:nth-child(2n) {
+      @include media(1199px) {
+        border-bottom: 1px solid $dark-2-100 !important;
+      }
+    }
+
+    &:last-child {
+      border-bottom: 0;
+    }
+
+    @include media(767px) {
+      border-right: 0 !important;
+    }
+  }
+}

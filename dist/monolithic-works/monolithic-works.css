@@ -1205,6 +1205,23 @@ input {
   color: #202020;
 }
 
+.foundation-stages li:nth-last-child(-n+3) {
+  border-bottom: 1px solid #e6e6e6;
+}
+@media (max-width: 1199px) {
+  .foundation-stages li:nth-child(2n) {
+    border-bottom: 1px solid #e6e6e6 !important;
+  }
+}
+.foundation-stages li:last-child {
+  border-bottom: 0;
+}
+@media (max-width: 767px) {
+  .foundation-stages li {
+    border-right: 0 !important;
+  }
+}
+
 .statistics {
   position: relative;
 }
