@@ -1,0 +1,72 @@
+@use "../variables" as *;
+@use "../mixins/media" as *;
+
+.engineering-system {
+  padding-bottom: clamp(4rem, 8.33vw, 7.5rem);
+
+  .section-title {
+    margin-bottom: 24px;
+  }
+
+  .section-text {
+    margin-bottom: clamp(1.5rem, -1.357rem + 5.95vw, 4rem);
+  }
+
+  &__list {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 16px;
+
+    li {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: clamp(1.5rem, -6.071rem + 15.77vw, 8.125rem);
+      padding: 16px;
+      border-right: 1px solid $dark-2-100;
+      font-weight: 500;
+      font-size: clamp(0.75rem, 0.607rem + 0.3vw, 0.875rem);
+      line-height: 125%;
+      color: $dark-2-500;
+
+      div {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+
+        span {
+          color: $dark-2-400;
+        }
+      }
+
+      &:last-child {
+        border-right: 0;
+      }
+
+      &:nth-child(2n) {
+        @include media(1199px) {
+          border-right: 0;
+        }
+      }
+
+      &:nth-last-child(-n+2) {
+        @include media(1199px) {
+          border-bottom: 0;
+        }
+      }
+
+      @include media(1199px) {
+        border-bottom: 1px solid $dark-2-100;
+      }
+    }
+
+    @include media(1199px) {
+      grid-template-columns: repeat(2, 1fr);
+      gap: 0;
+    }
+  }
+
+  @include media(1199px) {
+    padding-top: 64px;
+  }
+}

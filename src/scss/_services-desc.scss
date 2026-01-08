@@ -1,4 +1,5 @@
 @use "./mixins/media" as *;
+@use "./variables" as *;
 
 .services-desc {
   padding-block: clamp(4rem, 2.768rem + 5.26vw, 7.5rem);
@@ -48,6 +49,32 @@
 
   &__items {
     flex: 1;
+
+    ul {
+      max-width: 428px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px;
+      margin-bottom: clamp(1rem, -1.286rem + 4.76vw, 3rem);
+
+      li {
+        font-weight: 500;
+        font-size: 12px;
+        line-height: 125%;
+        color: $dark-2-500;
+        padding: 8px 16px;
+        background-color: $dark-2-100;
+        border-radius: 5px;
+      }
+
+      @include media(767px) {
+        margin-bottom: 0;
+      }
+    }
+
+    &:has(ul) .section-text {
+      margin-bottom: clamp(1rem, 0.429rem + 1.19vw, 1.5rem);
+    }
   }
 
   .btn-wrapper {

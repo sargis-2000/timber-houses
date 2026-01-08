@@ -1,0 +1,102 @@
+@use "../variables" as *;
+@use "../mixins/media" as *;
+
+.installation-types {
+  padding-block: clamp(4rem, 1.429rem + 5.36vw, 6.25rem);
+  background-color: $dark-2-950;
+
+  .container {
+    @include media(1199px) {
+      padding-inline: 0;
+    }
+  }
+
+  .section-title {
+    color: $white;
+    margin-bottom: 24px;
+
+    @include media(1199px) {
+      padding-inline: 15px;
+    }
+  }
+
+  .section-text {
+    color: $white;
+    margin-bottom: 46px;
+
+    @include media(1199px) {
+      padding-inline: 15px;
+      display: none;
+    }
+  }
+
+  &__list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+
+    li {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: clamp(1.5rem, -3.214rem + 9.82vw, 5.625rem);
+      font-weight: 500;
+      font-size: clamp(0.75rem, 0.607rem + 0.3vw, 0.875rem);
+      line-height: 125%;
+      color: $dark-2-200;
+      border-right: 1px solid $dark-2-800;
+      border-bottom: 1px solid $dark-2-800;
+      padding: clamp(1.5rem, 0.357rem + 2.38vw, 2.5rem);
+
+      div {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 16px;
+
+        h3 {
+          letter-spacing: -0.02em;
+        }
+      }
+
+      &:nth-child(2n) {
+        @include media(1199px) {
+          border-right: 0;
+        }
+      }
+
+      &:nth-child(3n) {
+        border-right: 0;
+
+        @include media(1199px) {
+          border-right: 1px solid $dark-2-800;
+        }
+      }
+
+      &:nth-last-child(-n+2) {
+        @include media(1199px) {
+          border-bottom: 0;
+        }
+
+        @include media(767px) {
+          border-bottom: 1px solid $dark-2-800;
+        }
+      }
+
+      &:last-child {
+        border-bottom: 0;
+
+        @include media(1199px) {
+
+        }
+      }
+    }
+
+    @include media(1199px) {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    @include media(767px) {
+      grid-template-columns: repeat(1, 1fr);
+    }
+  }
+}

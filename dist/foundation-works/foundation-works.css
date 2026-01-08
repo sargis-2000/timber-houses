@@ -1404,6 +1404,7 @@ input {
 .statistics__row {
   display: grid;
   grid-template-columns: repeat(2, auto);
+  align-items: start;
   gap: 32px 16px;
 }
 @media (max-width: 1199px) {
@@ -1415,6 +1416,7 @@ input {
 .statistics__link {
   text-align: center;
   grid-column: 2;
+  grid-row: span 2;
   justify-self: start;
 }
 @media (max-width: 1199px) {

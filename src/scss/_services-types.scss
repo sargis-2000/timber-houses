@@ -115,3 +115,18 @@
     padding-bottom: 0;
   }
 }
+
+.plumbing-types {
+  h2 {
+    margin-bottom: clamp(1.5rem, 0.357rem + 2.38vw, 2.5rem) !important;
+  }
+
+  li {
+    &:last-child {
+      @include media(1199px) {
+        border-bottom: 1px solid $dark-2-100;
+        padding-bottom: 24px;
+      }
+    }
+  }
+}

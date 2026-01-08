@@ -59,6 +59,7 @@
   &__row {
     display: grid;
     grid-template-columns: repeat(2, auto);
+    align-items: start;
     gap: 32px 16px;
 
     @include media(1199px) {
@@ -70,6 +71,7 @@
   &__link {
     text-align: center;
     grid-column: 2;
+    grid-row: span 2;
     justify-self: start;
 
     @include media(1199px) {
