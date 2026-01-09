@@ -1394,6 +1394,9 @@ input {
     padding-bottom: 24px;
   }
 }
+.services-feature.ventilation-feature {
+  padding-top: clamp(4rem, 8.33vw, 7.5rem);
+}
 
 .statistics {
   position: relative;

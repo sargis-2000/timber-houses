@@ -1569,6 +1569,39 @@ input {
     grid-template-columns: repeat(1, 1fr);
   }
 }
+.benefits-2.ventilation-benefits ul {
+  margin-bottom: 0;
+}
+.benefits-2.ventilation-benefits ul li:nth-last-child(-n+3) {
+  border-bottom: 0;
+}
+@media (max-width: 1199px) {
+  .benefits-2.ventilation-benefits ul li:nth-last-child(-n+3) {
+    border-bottom: 1px solid #333;
+  }
+}
+@media (max-width: 1199px) {
+  .benefits-2.ventilation-benefits ul li:nth-last-child(-n+2) {
+    border-bottom: 0;
+  }
+}
+@media (max-width: 767px) {
+  .benefits-2.ventilation-benefits ul li:nth-last-child(-n+2) {
+    border-bottom: 1px solid #333;
+  }
+}
+@media (max-width: 767px) {
+  .benefits-2.ventilation-benefits ul li:last-child {
+    border-bottom: 0;
+  }
+}
+@media (max-width: 1199px) {
+  .benefits-2.ventilation-benefits ul li {
+    flex-direction: row;
+    align-items: center;
+    justify-content: unset;
+  }
+}
 
 .reliable-banner {
   position: relative;

@@ -111,4 +111,8 @@
   @include media(767px) {
     padding-bottom: 24px;
   }
+
+  &.ventilation-feature {
+    padding-top: clamp(4rem, 8.33vw, 7.5rem);
+  }
 }

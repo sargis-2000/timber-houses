@@ -91,4 +91,42 @@
       grid-template-columns: repeat(1, 1fr);
     }
   }
+
+  &.ventilation-benefits {
+    ul {
+      margin-bottom: 0;
+
+      li {
+        &:nth-last-child(-n+3) {
+          border-bottom: 0;
+
+          @include media(1199px) {
+            border-bottom: 1px solid $dark-2-800;
+          }
+        }
+
+        &:nth-last-child(-n+2) {
+          @include media(1199px) {
+            border-bottom: 0;
+          }
+
+          @include media(767px) {
+            border-bottom: 1px solid $dark-2-800;
+          }
+        }
+
+        &:last-child {
+          @include media(767px) {
+            border-bottom: 0;
+          }
+        }
+
+        @include media(1199px) {
+          flex-direction: row;
+          align-items: center;
+          justify-content: unset;
+        }
+      }
+    }
+  }
 }

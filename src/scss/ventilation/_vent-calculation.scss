@@ -1,0 +1,111 @@
+@use "../variables" as *;
+@use "../mixins/media" as *;
+
+.vent-calculation {
+  padding-bottom: clamp(4rem, 8.33vw, 7.5rem);
+
+  .section-title {
+    margin-bottom: clamp(1.5rem, -1.357rem + 5.95vw, 4rem);
+  }
+
+  &__list {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 16px;
+    margin-bottom: clamp(1.5rem, -1.357rem + 5.95vw, 4rem);
+
+    li {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: clamp(1.5rem, -6.071rem + 15.77vw, 8.125rem);
+      font-weight: 500;
+      font-size: 14px;
+      line-height: 125%;
+      color: $dark-2-500;
+      border-right: 1px solid $dark-2-100;
+      padding: 16px;
+
+      div {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+
+        span {
+          color: $dark-2-400;
+        }
+      }
+
+      &:last-child {
+        border-right: 0;
+      }
+
+      &:nth-child(3n) {
+        @include media(1199px) {
+          border-right: 0;
+        }
+
+        @include media(767px) {
+          border-right: 1px solid $dark-2-100;
+        }
+      }
+
+      &:nth-child(2n) {
+        @include media(767px) {
+          border-right: 0;
+        }
+      }
+
+      &:nth-last-child(-n+3) {
+        border-bottom: 0;
+
+        @include media(1199px) {
+          border-bottom: 1px solid $dark-2-100;
+        }
+      }
+
+      &:nth-last-child(-n+2) {
+        @include media(767px) {
+          border-bottom: 0;
+        }
+      }
+
+      @include media(1199px) {
+        border-bottom: 1px solid $dark-2-100;
+      }
+    }
+
+    @include media(1199px) {
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0;
+    }
+
+    @include media(767px) {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  &__bottom {
+    max-width: 630px;
+    display: flex;
+    align-items: start;
+    gap: 16px;
+    font-weight: 500;
+    font-size: clamp(0.875rem, 0.732rem + 0.3vw, 1rem);
+    line-height: 125%;
+    letter-spacing: -0.02em;
+    color: $dark-2-600;
+
+    svg {
+      flex-shrink: 0;
+    }
+  }
+
+  @include media(1199px) {
+    padding-top: 64px;
+  }
+
+  @include media(767px) {
+    padding-bottom: 24px;
+  }
+}
