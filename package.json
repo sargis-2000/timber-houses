@@ -1,6 +1,6 @@
 {
   "scripts": {
-    "scss": "sass --quiet src/scss/plumbing-works/plumbing-works.scss dist/plumbing-works.css",
+    "scss": "sass --quiet src/scss/gasification/gasification.scss dist/gasification.css",
     "scss:watch": "sass --quiet --watch src/scss:dist"
   },
   "devDependencies": {
