@@ -1,0 +1,92 @@
+@use "../variables" as *;
+@use "../mixins/media" as *;
+
+.calculation {
+  padding-bottom: clamp(4rem, 8.33vw, 7.5rem);
+
+  .section-title {
+    margin-bottom: clamp(1.5rem, -1.357rem + 5.95vw, 4rem);
+  }
+
+  &__list {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 16px;
+
+    li {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: clamp(2.5rem, -3.929rem + 13.39vw, 8.125rem);
+      border-right: 1px solid $dark-2-100;
+      font-weight: 500;
+      font-size: clamp(0.75rem, 0.607rem + 0.3vw, 0.875rem);
+      line-height: 125%;
+      color: $dark-2-500;
+      padding: 16px;
+
+      div {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+
+        span {
+          color: $dark-2-400;
+        }
+      }
+
+      &:last-child {
+        border-right: 0;
+      }
+
+      &:nth-child(3n) {
+        @include media(1199px) {
+          border-right: 0;
+        }
+
+        @include media(767px) {
+          border-right: 1px solid $dark-2-100;
+        }
+      }
+
+      &:nth-child(2n) {
+        @include media(767px) {
+          border-right: 0;
+        }
+      }
+
+      &:nth-last-child(-n+3) {
+        @include media(1199px) {
+          border-bottom: 0;
+        }
+
+        @include media(767px) {
+          border-bottom: 1px solid $dark-2-100;
+        }
+      }
+
+      &:nth-last-child(-n+2) {
+        @include media(767px) {
+          border-bottom: 0;
+        }
+      }
+
+      @include media(1199px) {
+        border-bottom: 1px solid $dark-2-100;
+      }
+
+      @include media(767px) {
+        gap: 24px;
+      }
+    }
+
+    @include media(1199px) {
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0;
+    }
+
+    @include media(767px) {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+}

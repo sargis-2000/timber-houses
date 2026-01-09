@@ -1,0 +1,114 @@
+@use "./variables" as *;
+@use "./mixins/media" as *;
+
+.services-feature {
+  padding-bottom: clamp(4rem, 8.33vw, 7.5rem);
+
+  .section-title {
+    margin-bottom: clamp(1rem, 0.523rem + 2.04vw, 1.5rem);
+  }
+
+  .section-text {
+    margin-bottom: clamp(1.5rem, -1.357rem + 5.95vw, 4rem);
+  }
+
+  &__content {
+    display: flex;
+    align-items: start;
+    justify-content: space-between;
+    gap: 16px;
+
+    @include media(1199px) {
+      flex-direction: row-reverse;
+      align-items: initial;
+    }
+
+    @include media(767px) {
+      flex-direction: column;
+    }
+  }
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  picture {
+    max-width: 875px;
+    flex: 1;
+
+    @include media(1199px) {
+      width: 50%;
+    }
+
+    @include media(767px) {
+      width: unset;
+    }
+  }
+
+  &__item {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 190px;
+    flex: 1;
+    max-width: 324px;
+    background-color: $dark-2-500;
+    padding: 24px;
+    overflow: hidden;
+
+    span {
+      position: relative;
+      font-weight: 500;
+      font-size: 14px;
+      line-height: 125%;
+      color: $white;
+    }
+
+    h3 {
+      position: relative;
+      font-weight: 500;
+      font-size: 16px;
+      line-height: 125%;
+      letter-spacing: -0.02em;
+      color: $white;
+      margin-bottom: 16px;
+    }
+
+    &::before {
+      position: absolute;
+      content: '';
+      right: -52px;
+      top: -23px;
+      width: 228px;
+      height: 228px;
+      background: url("/images/common/ruler.svg") no-repeat;
+      background-size: cover;
+    }
+
+    @include media(1199px) {
+      width: 50%;
+      max-width: unset;
+    }
+
+    @include media(1199px) {
+      width: unset;
+    }
+  }
+
+  .btn-wrapper {
+    position: relative;
+    max-width: 216px;
+    color: $dark-2-500;
+
+    span {
+      color: $dark-2-500;
+    }
+  }
+
+  @include media(767px) {
+    padding-bottom: 24px;
+  }
+}
