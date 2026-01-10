@@ -1,0 +1,11 @@
+@use "../mixins/media" as *;
+
+.landscape-completed {
+  @include media(1199px) {
+    padding-top: 64px;
+  }
+
+  .section-title {
+    margin-bottom: clamp(1.5rem, -0.214rem + 3.57vw, 3rem);
+  }
+}
