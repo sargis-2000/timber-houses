@@ -129,4 +129,68 @@
       }
     }
   }
+
+  &.architectural-benefits {
+    .section-title {
+      @include media(1199px) {
+        padding-inline: 24px;
+      }
+
+      @include media(767px) {
+        padding-inline: 15px;
+      }
+    }
+
+    ul {
+      grid-template-columns: repeat(4, 1fr);
+
+      li {
+        border-bottom: 0;
+        border-right: 1px solid $dark-2-800;
+
+        h3 {
+          font-size: 16px;
+        }
+
+        &:last-child {
+          border-right: 0;
+
+          @include media(767px) {
+            padding-bottom: 0;
+            border-bottom: 0 !important;
+          }
+        }
+
+        &:nth-last-child(-n+2) {
+          @include media(1199px) {
+            border-bottom: 0;
+          }
+
+          @include media(767px) {
+            border-bottom: 1px solid $dark-2-800;
+          }
+        }
+
+        @include media(1199px) {
+          flex-direction: row;
+          gap: 32px;
+          justify-content: unset;
+          align-items: center;
+          border-bottom: 1px solid $dark-2-800;
+        }
+
+        @include media(767px) {
+          padding-inline: 15px;
+        }
+      }
+
+      @include media(1199px) {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      @include media(767px) {
+        grid-template-columns: repeat(1, 1fr);
+      }
+    }
+  }
 }
