@@ -1,0 +1,51 @@
+@use "./variables" as *;
+@use "./mixins/media" as *;
+
+.questions {
+  padding-block: clamp(4rem, 8.33vw, 7.5rem);
+
+  .section-title {
+    margin-bottom: clamp(1.5rem, -1.357rem + 5.95vw, 4rem);
+  }
+
+  &__list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+
+    li {
+      display: grid;
+      grid-template-columns: repeat(2, auto);
+      column-gap: 8px;
+      justify-content: space-between;
+      align-items: center;
+      cursor: pointer;
+
+      h3 {
+        font-weight: 500;
+        font-size: clamp(1.125rem, 0.696rem + 0.89vw, 1.5rem);
+        line-height: 120%;
+        letter-spacing: -0.02em;
+        color: $dark-500;
+      }
+
+      .btn-link-circle {
+        &--active {
+          transform: rotate(45deg);
+        }
+      }
+
+      p {
+        max-width: 710px;
+        font-weight: 500;
+        font-size: clamp(0.875rem, 0.732rem + 0.3vw, 1rem);
+        line-height: 125%;
+        letter-spacing: -0.02em;
+        color: $dark-600;
+        transition: .2s;
+        height: 0;
+        overflow: hidden;
+      }
+    }
+  }
+}

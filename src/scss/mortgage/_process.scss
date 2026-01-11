@@ -1,0 +1,118 @@
+@use "../variables" as *;
+@use "../mixins/media" as *;
+
+.process {
+  padding-bottom: clamp(4rem, 8.33vw, 7.5rem);
+
+  .container {
+    @include media(1199px) {
+      padding-inline: 0;
+    }
+  }
+
+  .section-title {
+    margin-bottom: clamp(1.5rem, -0.214rem + 3.57vw, 3rem);
+
+    @include media(1199px) {
+      padding-inline: 24px;
+    }
+
+    @include media(767px) {
+      padding-inline: 15px;
+    }
+  }
+
+  &__list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+
+    li {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: clamp(1.5rem, -2.214rem + 7.74vw, 4.75rem);
+      font-weight: 500;
+      font-size: 14px;
+      line-height: 125%;
+      border-right: 1px solid $dark-2-100;
+      border-bottom: 1px solid $dark-2-100;
+      padding: clamp(1.5rem, 0.357rem + 2.38vw, 2.5rem);
+
+      div {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+
+        span {
+          color: $dark-2-700;
+        }
+
+        h3 {
+          font-size: clamp(1.125rem, 0.696rem + 0.89vw, 1.5rem);
+          line-height: 120%;
+          letter-spacing: -0.02em;
+          color: $dark-2-500;
+        }
+
+        p {
+          color: $dark-2-500;
+        }
+      }
+
+      &:nth-child(3n) {
+        border-right: 0;
+
+        @include media(1199px) {
+          border-right: 1px solid $dark-2-100;
+        }
+      }
+
+      &:nth-child(2n) {
+        @include media(1199px) {
+          border-right: 0;
+        }
+      }
+
+      &:nth-last-child(-n+3) {
+        border-bottom: 0;
+
+        @include media(1199px) {
+          border-bottom: 1px solid $dark-2-100;
+        }
+      }
+
+      &:nth-last-child(-n+2) {
+        @include media(1199px) {
+          border-bottom: 0;
+        }
+
+        @include media(767px) {
+          border-bottom: 1px solid $dark-2-100;
+        }
+      }
+
+      &:last-child {
+        @include media(767px) {
+          border-bottom: 0;
+        }
+      }
+
+      @include media(767px) {
+        border-right: 0 !important;
+        padding-inline: 15px;
+      }
+    }
+
+    @include media(1199px) {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    @include media(767px) {
+      grid-template-columns: repeat(1, 1fr);
+    }
+  }
+
+  @include media(1199px) {
+    padding-bottom: 0;
+  }
+}
