@@ -1,0 +1,22 @@
+@use "../mixins/media" as *;
+
+.policy-desc {
+  padding-bottom: clamp(4rem, 8.33vw, 7.5rem);
+
+  .section-title-big {
+    margin-bottom: clamp(2rem, -0.286rem + 4.76vw, 4rem);
+  }
+
+  p {
+    max-width: 875px;
+    font-weight: 500;
+    font-size: clamp(0.875rem, 0.756rem + 0.51vw, 1rem);
+    line-height: 125%;
+    letter-spacing: -0.02em;
+    color: #000;
+  }
+
+  @include media(1199px) {
+    padding-top: 24px;
+  }
+}
