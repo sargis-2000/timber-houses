@@ -1630,6 +1630,30 @@ input {
     padding: 24px !important;
   }
 }
+.benefits.about-benefits .section-title {
+  margin-bottom: clamp(1.5rem, -0.214rem + 3.57vw, 3rem);
+}
+.benefits.about-benefits li {
+  border-right: 1px solid #e6e6e6;
+}
+.benefits.about-benefits li:nth-child(3n) {
+  border-right: 0;
+}
+@media (max-width: 1199px) {
+  .benefits.about-benefits li:nth-child(3n) {
+    border-right: 1px solid #e6e6e6;
+  }
+}
+@media (max-width: 1199px) {
+  .benefits.about-benefits li:nth-child(2n) {
+    border-right: 0;
+  }
+}
+@media (max-width: 767px) {
+  .benefits.about-benefits {
+    padding-top: 48px;
+  }
+}
 @media (max-width: 1199px) {
   .benefits {
     padding-bottom: 0;

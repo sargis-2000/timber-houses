@@ -198,6 +198,34 @@
     }
   }
 
+  &.about-benefits {
+    .section-title {
+      margin-bottom: clamp(1.5rem, -0.214rem + 3.57vw, 3rem);
+    }
+
+    li {
+      border-right: 1px solid $dark-2-100;
+
+      &:nth-child(3n) {
+        border-right: 0;
+
+        @include media(1199px) {
+          border-right: 1px solid $dark-2-100;
+        }
+      }
+
+      &:nth-child(2n) {
+        @include media(1199px) {
+          border-right: 0;
+        }
+      }
+    }
+
+    @include media(767px) {
+      padding-top: 48px;
+    }
+  }
+
   @include media(1199px) {
     padding-bottom: 0;
   }
