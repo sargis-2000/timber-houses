@@ -1,0 +1,40 @@
+@use "../variables" as *;
+@use "../mixins/media" as *;
+
+.error {
+  padding-bottom: clamp(4rem, 2.768rem + 5.26vw, 7.5rem);
+
+  &__content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    h1 {
+      font-weight: 500;
+      font-size: clamp(3.5rem, 2.092rem + 6.01vw, 7.5rem);
+      line-height: 90%;
+      letter-spacing: -0.03em;
+      text-align: center;
+      color: $dark-2-500;
+      margin-bottom: 24px;
+    }
+
+    h2 {
+      font-weight: 500;
+      font-size: clamp(1.5rem, 0.708rem + 3.38vw, 3.75rem);
+      line-height: 90%;
+      letter-spacing: -0.03em;
+      text-align: center;
+      color: $dark-2-500;
+      margin-bottom: clamp(1.875rem, 0.802rem + 4.58vw, 3rem);
+    }
+
+    picture {
+      margin-bottom: clamp(1.875rem, 0.802rem + 4.58vw, 3rem);
+    }
+  }
+
+  @include media(1199px) {
+    padding-top: 24px;
+  }
+}
