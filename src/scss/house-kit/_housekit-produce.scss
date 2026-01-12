@@ -1,0 +1,102 @@
+@use "../variables" as *;
+@use "../mixins/media" as *;
+@use "../mixins/hover" as *;
+
+.housekit-produce {
+  padding-block: clamp(4rem, 8.33vw, 7.5rem);
+  background-color: $dark-2-950;
+
+  .section-title {
+    margin-bottom: clamp(1.5rem, 0.972rem + 2.25vw, 3rem);
+    color: $white;
+  }
+
+  &__list {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+
+    li {
+      position: relative;
+      overflow: hidden;
+      min-height: clamp(13.125rem, -8.804rem + 45.68vw, 32.313rem);
+
+      a {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        z-index: 2;
+      }
+
+      &::before {
+        position: absolute;
+        content: '';
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: radial-gradient(207.63% 144.97% at 50% -2.38%, rgba(33, 33, 33, 0) 0%, rgba(33, 33, 33, 0.26) 75.67%, rgba(33, 33, 33, 0.65) 100%);
+        z-index: 1;
+      }
+
+      img {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: .2s;
+      }
+
+      @include hover() {
+        &:hover img {
+          transform: scale(1.1);
+        }
+
+        &:hover .btn-link-circle {
+          transform: rotate(45deg);
+        }
+      }
+    }
+
+    @include media(1199px) {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    @include media(767px) {
+      grid-template-columns: repeat(1, 1fr);
+    }
+  }
+
+  &__content {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 10px;
+    padding: clamp(1rem, 0.429rem + 1.19vw, 1.5rem);
+    height: 100%;
+    z-index: 1;
+  }
+
+  &__bottom {
+    h3 {
+      font-weight: 500;
+      font-size: clamp(1.125rem, 0.696rem + 0.89vw, 1.5rem);
+      line-height: 120%;
+      letter-spacing: -0.02em;
+      color: $white;
+      margin-bottom: 8px;
+    }
+
+    p {
+      font-weight: 500;
+      font-size: 14px;
+      line-height: 125%;
+      color: $dark-2-100;
+    }
+  }
+}
