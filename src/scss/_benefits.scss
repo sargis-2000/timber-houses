@@ -226,6 +226,37 @@
     }
   }
 
+  &.housekit-benefits {
+    padding-top: 0;
+
+    li {
+      border-right: 1px solid $dark-2-100;
+      padding: clamp(1.5rem, 0.357rem + 2.38vw, 2.5rem);
+
+      &:nth-child(3n) {
+        border-right: 0;
+
+        @include media(1199px) {
+          border-right: 1px solid $dark-2-100;
+        }
+      }
+
+      &:nth-child(2n) {
+        @include media(1199px) {
+          border-right: 0;
+        }
+      }
+
+      &:nth-last-child(-n+2) {
+        border-bottom: 0;
+      }
+    }
+
+    @include media(1199px) {
+      padding-top: 64px;
+    }
+  }
+
   @include media(1199px) {
     padding-bottom: 0;
   }
