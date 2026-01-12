@@ -892,6 +892,58 @@ input {
 .services-hero picture {
   flex: 1;
 }
+.services-hero__video-wrapper {
+  max-width: 270px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 8px;
+  background-color: #f2f2f2;
+  margin-top: clamp(1rem, -0.143rem + 2.38vw, 2rem);
+}
+.services-hero__video-wrapper div {
+  position: relative;
+}
+.services-hero__video-wrapper div::before {
+  position: absolute;
+  content: "";
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(223.9deg, rgba(33, 33, 33, 0) -1.99%, rgba(33, 33, 33, 0.176) 0.42%, rgba(33, 33, 33, 0.44) 100%);
+}
+.services-hero__video-wrapper .play-btn {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+@media (max-width: 767px) {
+  .services-hero__video-wrapper {
+    max-width: unset;
+    width: calc(100% - 16px);
+    margin-inline: auto;
+    margin-bottom: 24px;
+    margin-top: 0;
+  }
+}
+@media (max-width: 767px) {
+  .services-hero:has(.services-hero__video-wrapper) .services-hero__content-header {
+    display: flex;
+    flex-direction: column;
+  }
+}
+@media (max-width: 767px) {
+  .services-hero:has(.services-hero__video-wrapper) .services-hero__title {
+    order: 0;
+  }
+}
+@media (max-width: 767px) {
+  .services-hero:has(.services-hero__video-wrapper) .services-hero__btn-wrapper {
+    order: 1;
+  }
+}
 
 .tab-slider {
   padding-block: clamp(4rem, 8.33vw, 7.5rem);
