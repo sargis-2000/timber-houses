@@ -1578,6 +1578,103 @@ input {
   }
 }
 
+.manufacture-benefits {
+  padding-block: clamp(4rem, 8.33vw, 7.5rem);
+}
+@media (max-width: 1199px) {
+  .manufacture-benefits .container {
+    padding-inline: 0;
+  }
+}
+.manufacture-benefits .section-title {
+  margin-bottom: clamp(2rem, 0.857rem + 2.38vw, 3rem);
+}
+@media (max-width: 1199px) {
+  .manufacture-benefits .section-title {
+    padding-inline: 15px;
+  }
+}
+.manufacture-benefits__list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: clamp(0.5rem, -0.071rem + 1.19vw, 1rem);
+}
+.manufacture-benefits__list li {
+  position: relative;
+  min-height: clamp(25rem, 17.857rem + 14.88vw, 31.25rem);
+  overflow: hidden;
+}
+.manufacture-benefits__list li a {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+.manufacture-benefits__list li img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+  transition: 0.2s;
+}
+@media (hover: hover) {
+  .manufacture-benefits__list li:hover img {
+    transform: scale(1.1);
+  }
+  .manufacture-benefits__list li:hover .btn-link-circle {
+    background-color: #202020;
+    color: #fff;
+  }
+}
+@media (max-width: 1199px) {
+  .manufacture-benefits__list li {
+    flex-shrink: 0;
+    width: 310px;
+  }
+}
+@media (max-width: 1199px) {
+  .manufacture-benefits__list {
+    display: flex;
+    overflow-x: auto;
+    padding-inline: 15px;
+  }
+}
+.manufacture-benefits__content {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 10px;
+  height: 100%;
+}
+.manufacture-benefits__content .btn-link-circle {
+  align-self: end;
+  margin-top: 16px;
+  margin-right: 16px;
+}
+@media (max-width: 1199px) {
+  .manufacture-benefits__content .btn-link-circle {
+    background-color: #202020;
+    color: #fff;
+  }
+}
+.manufacture-benefits__bottom {
+  backdrop-filter: blur(1px);
+  background: linear-gradient(181.01deg, rgba(13, 13, 13, 0) 0.87%, rgba(13, 13, 13, 0.8) 60.42%, rgba(13, 13, 13, 0.9) 99.13%);
+  padding: 16px;
+}
+.manufacture-benefits__bottom h3 {
+  font-weight: 500;
+  font-size: clamp(1.125rem, 0.696rem + 0.89vw, 1.5rem);
+  line-height: 120%;
+  letter-spacing: -0.02em;
+  color: #fff;
+}
+
 .reliable-banner {
   position: relative;
 }
