@@ -1165,9 +1165,118 @@ input {
 }
 .housekit-produce__bottom p {
   font-weight: 500;
-  font-size: 14px;
+  font-size: clamp(0.75rem, 0.607rem + 0.3vw, 0.875rem);
   line-height: 125%;
   color: #e6e6e6;
+}
+
+.housekit-included {
+  padding-block: clamp(4rem, 8.33vw, 7.5rem);
+}
+@media (max-width: 1199px) {
+  .housekit-included .container {
+    padding-inline: 0;
+  }
+}
+.housekit-included .section-title {
+  margin-bottom: 24px;
+}
+@media (max-width: 1199px) {
+  .housekit-included .section-title {
+    padding-inline: 15px;
+  }
+}
+.housekit-included .section-text {
+  margin-bottom: clamp(1.5rem, -0.214rem + 3.57vw, 3rem);
+}
+@media (max-width: 1199px) {
+  .housekit-included .section-text {
+    padding-inline: 15px;
+  }
+}
+.housekit-included__list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: clamp(0.5rem, -0.071rem + 1.19vw, 1rem);
+}
+.housekit-included__list li {
+  position: relative;
+  min-height: clamp(25.5rem, 18.929rem + 13.69vw, 31.25rem);
+  overflow: hidden;
+}
+.housekit-included__list li a {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+.housekit-included__list li img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+  transition: 0.2s;
+}
+@media (hover: hover) {
+  .housekit-included__list li:hover img {
+    transform: scale(1.1);
+  }
+  .housekit-included__list li:hover .btn-link-circle {
+    background-color: #202020;
+    color: #fff;
+  }
+}
+@media (max-width: 1199px) {
+  .housekit-included__list li {
+    flex-shrink: 0;
+    width: 310px;
+  }
+}
+@media (max-width: 1199px) {
+  .housekit-included__list {
+    display: flex;
+    overflow-x: auto;
+    padding-inline: 15px;
+  }
+}
+.housekit-included__content {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+}
+.housekit-included__content .btn-link-circle {
+  align-self: end;
+  margin-top: 16px;
+  margin-right: 16px;
+}
+@media (max-width: 1199px) {
+  .housekit-included__content .btn-link-circle {
+    background-color: #202020;
+    color: #fff;
+  }
+}
+.housekit-included__bottom {
+  backdrop-filter: blur(1px);
+  background: linear-gradient(181.01deg, rgba(13, 13, 13, 0) 0.87%, rgba(13, 13, 13, 0.8) 60.42%, rgba(13, 13, 13, 0.9) 99.13%);
+  padding: 16px;
+}
+.housekit-included__bottom h3 {
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 120%;
+  letter-spacing: -0.02em;
+  color: #fff;
+}
+@media (max-width: 1199px) {
+  .housekit-included {
+    padding-bottom: 0;
+  }
 }
 
 .statistics {
