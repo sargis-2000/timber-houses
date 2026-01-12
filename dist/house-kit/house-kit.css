@@ -1510,6 +1510,11 @@ input {
   border-bottom: 0;
 }
 @media (max-width: 1199px) {
+  .benefits.housekit-benefits li:nth-last-child(-n+2) {
+    border-bottom: 1px solid #e6e6e6;
+  }
+}
+@media (max-width: 1199px) {
   .benefits.housekit-benefits {
     padding-top: 64px;
   }
@@ -1668,6 +1673,84 @@ input {
 @media (max-width: 767px) {
   .statistics__content-list {
     grid-template-columns: repeat(1, 1fr);
+  }
+}
+
+.housekit-future {
+  padding-block: clamp(4rem, 8.33vw, 7.5rem);
+}
+.housekit-future .section-title {
+  margin-bottom: clamp(1.5rem, -1.357rem + 5.95vw, 4rem);
+}
+.housekit-future__list {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 16px;
+}
+.housekit-future__list li {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: clamp(1.5rem, -6.643rem + 16.96vw, 8.625rem);
+  border-right: 1px solid #e6e6e6;
+  padding: 16px;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 125%;
+  color: #202020;
+}
+.housekit-future__list li:last-child {
+  border-right: 0;
+}
+@media (max-width: 1199px) {
+  .housekit-future__list li:nth-child(3n) {
+    border-right: 0;
+  }
+}
+@media (max-width: 767px) {
+  .housekit-future__list li:nth-child(3n) {
+    border-right: 1px solid #e6e6e6;
+  }
+}
+@media (max-width: 1199px) {
+  .housekit-future__list li:nth-last-child(-n+3) {
+    border-bottom: 0;
+  }
+}
+@media (max-width: 767px) {
+  .housekit-future__list li:nth-last-child(-n+3) {
+    border-bottom: 1px solid #e6e6e6;
+  }
+}
+@media (max-width: 767px) {
+  .housekit-future__list li:nth-child(2n) {
+    border-right: 0;
+  }
+}
+@media (max-width: 767px) {
+  .housekit-future__list li:nth-last-child(-n+2) {
+    border-bottom: 0;
+  }
+}
+@media (max-width: 1199px) {
+  .housekit-future__list li {
+    border-bottom: 1px solid #e6e6e6;
+  }
+}
+@media (max-width: 1199px) {
+  .housekit-future__list {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0;
+  }
+}
+@media (max-width: 767px) {
+  .housekit-future__list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 1199px) {
+  .housekit-future {
+    padding-bottom: 24px;
   }
 }
 

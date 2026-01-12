@@ -249,6 +249,10 @@
 
       &:nth-last-child(-n+2) {
         border-bottom: 0;
+
+        @include media(1199px) {
+          border-bottom: 1px solid $dark-2-100;
+        }
       }
     }
 
