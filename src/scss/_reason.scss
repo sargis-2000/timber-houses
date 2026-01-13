@@ -56,6 +56,10 @@
             letter-spacing: -0.02em;
             color: $dark-2-500;
           }
+
+          img {
+            flex-shrink: 0;
+          }
         }
 
         p {
@@ -99,6 +103,27 @@
 
     @include media(767px) {
       display: none;
+    }
+  }
+
+  &.article-reason {
+    .reason__items {
+      padding-top: 0;
+    }
+
+    .temperature__btn-wrapper {
+      @include media(767px) {
+        display: none;
+      }
+    }
+
+    .temperature__btn-wrapper-mobile {
+      display: none;
+
+      @include media(767px) {
+        display: flex;
+        max-width: unset;
+      }
     }
   }
 }

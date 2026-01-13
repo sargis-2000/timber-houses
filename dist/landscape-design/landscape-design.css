@@ -1433,6 +1433,9 @@ input {
   letter-spacing: -0.02em;
   color: #202020;
 }
+.reason__content ul li div img {
+  flex-shrink: 0;
+}
 .reason__content ul li p {
   font-weight: 500;
   font-size: clamp(0.75rem, 0.607rem + 0.3vw, 0.875rem);
@@ -1473,6 +1476,23 @@ input {
 @media (max-width: 767px) {
   .reason .btn-wrapper {
     display: none;
+  }
+}
+.reason.article-reason .reason__items {
+  padding-top: 0;
+}
+@media (max-width: 767px) {
+  .reason.article-reason .temperature__btn-wrapper {
+    display: none;
+  }
+}
+.reason.article-reason .temperature__btn-wrapper-mobile {
+  display: none;
+}
+@media (max-width: 767px) {
+  .reason.article-reason .temperature__btn-wrapper-mobile {
+    display: flex;
+    max-width: unset;
   }
 }
 
