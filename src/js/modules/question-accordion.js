@@ -30,4 +30,6 @@ export function questionAccordion() {
       }
     })
   })
+
+  window.addEventListener('load', () => accordionItems[0].click())
 }

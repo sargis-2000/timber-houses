@@ -1,0 +1,66 @@
+@use "../variables" as *;
+@use "../mixins/media" as *;
+
+.maintenance {
+  padding-block: clamp(4rem, 8.33vw, 7.5rem);
+
+  &__content {
+    max-width: 874px;
+    margin-inline: auto;
+  }
+
+  &__title {
+    font-weight: 500;
+    font-size: clamp(1.5rem, 0.357rem + 2.38vw, 2.5rem);
+    line-height: 100%;
+    letter-spacing: -0.02em;
+    color: $dark-2-500;
+    margin-bottom: 16px;
+  }
+
+  .section-text {
+    margin-bottom: 32px;
+  }
+
+  img {
+    margin-bottom: 32px;
+  }
+
+  h3 {
+    font-weight: 500;
+    font-size: clamp(0.875rem, 0.732rem + 0.3vw, 1rem);
+    line-height: 125%;
+    letter-spacing: -0.02em;
+    color: $dark-2-500;
+    margin-bottom: 16px;
+  }
+
+  ul {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-weight: 500;
+    font-size: clamp(0.75rem, 0.607rem + 0.3vw, 0.875rem);
+    line-height: 125%;
+    color: $dark-2-600;
+    padding-left: 25px;
+    margin-bottom: 32px;
+
+    li {
+      list-style: disc;
+    }
+  }
+
+  &__advice {
+    max-width: 603px;
+    font-weight: 500;
+    font-size: clamp(0.875rem, 0.732rem + 0.3vw, 1rem);
+    line-height: 125%;
+    letter-spacing: -0.02em;
+    color: #000;
+  }
+
+  @include media(1199px) {
+    padding-bottom: 0;
+  }
+}

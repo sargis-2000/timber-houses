@@ -1418,6 +1418,14 @@ input {
   height: 0;
   overflow: hidden;
 }
+.questions.article-questions {
+  padding-top: 64px;
+  padding-bottom: 0;
+}
+.questions.article-questions .section-title {
+  font-size: clamp(1.5rem, 0.357rem + 2.38vw, 2.5rem);
+  margin-bottom: 24px;
+}
 
 .process {
   padding-bottom: clamp(4rem, 8.33vw, 7.5rem);
