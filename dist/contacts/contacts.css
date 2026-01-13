@@ -793,6 +793,199 @@ input {
   flex: 1;
 }
 
+.contacts-map__wrapper {
+  display: flex;
+}
+.contacts-map__image {
+  flex: 1;
+  position: relative;
+  background-color: #e5e5e5;
+  aspect-ratio: 16/9;
+}
+.contacts-map__image #map {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+.contacts-map__tabs {
+  display: flex;
+  flex-direction: column;
+  max-width: 446px;
+  width: 100%;
+  flex-shrink: 0;
+  z-index: 2;
+}
+.contacts-map__tab {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 24px;
+  padding: 24px;
+  background-color: #333;
+  border-top: 1px solid #666;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  position: relative;
+}
+.contacts-map__tab:first-child {
+  border-top: none;
+}
+.contacts-map__tab.is-active {
+  background-color: #202020;
+  border-top-color: #fff;
+}
+.contacts-map__tab.is-active .contacts-map__tab-title {
+  color: #fff;
+}
+.contacts-map__tab.is-active .contacts-map__tab-address,
+.contacts-map__tab.is-active .contacts-map__tab-text {
+  color: #ccc;
+}
+.contacts-map__tab.is-active .contacts-map__tab-icon {
+  display: flex;
+}
+.contacts-map__tab:not(.is-active) .contacts-map__tab-title {
+  color: #ccc;
+}
+.contacts-map__tab:not(.is-active) .contacts-map__tab-address,
+.contacts-map__tab:not(.is-active) .contacts-map__tab-text {
+  color: #999;
+}
+.contacts-map__tab:hover:not(.is-active) {
+  background-color: #4d4d4d;
+}
+.contacts-map__tab-info, .contacts-map__tab-hours {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.contacts-map__tab-title {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 125%;
+  letter-spacing: -0.02em;
+  transition: color 0.3s ease;
+}
+.contacts-map__tab-address, .contacts-map__tab-text {
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 125%;
+  transition: color 0.3s ease;
+}
+.contacts-map__tab-icon {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  top: 50%;
+  right: 24px;
+  transform: translateY(-50%);
+  width: 24px;
+  height: 24px;
+  color: #fff;
+}
+@media (max-width: 1199px) {
+  .contacts-map__wrapper {
+    flex-direction: column;
+  }
+  .contacts-map__image {
+    aspect-ratio: 16/9;
+    order: 1;
+  }
+  .contacts-map__tabs {
+    width: 100%;
+    flex-direction: row;
+    overflow-x: auto;
+    order: 2;
+    -webkit-overflow-scrolling: touch;
+  }
+  .contacts-map__tabs::-webkit-scrollbar {
+    display: none;
+  }
+  .contacts-map__tab {
+    flex: 0 0 auto;
+    max-width: 323px;
+    min-width: 300px;
+    border-top: none;
+    border-left: 1px solid #666;
+  }
+  .contacts-map__tab:first-child {
+    border-left: none;
+  }
+  .contacts-map__tab.is-active {
+    border-left-color: #fff;
+  }
+  .contacts-map__tab-icon {
+    display: none !important;
+  }
+}
+@media (max-width: 767px) {
+  .contacts-map__image {
+    aspect-ratio: 4/3;
+  }
+  .contacts-map__tab {
+    min-width: 280px;
+    padding: 16px;
+    gap: 16px;
+  }
+  .contacts-map__tab-title {
+    font-size: 14px;
+  }
+  .contacts-map__tab-address, .contacts-map__tab-text {
+    font-size: 12px;
+  }
+  .contacts-map__tab-icon {
+    right: 16px;
+  }
+}
+
+.custom-marker {
+  background: none !important;
+  border: none !important;
+}
+.custom-marker .marker-circle {
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  border: 2px solid #202020;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  transition: all 0.3s ease;
+}
+.custom-marker .marker-circle svg {
+  width: 41px;
+  height: 12px;
+}
+.custom-marker.active .marker-circle {
+  background-color: #fff;
+}
+.custom-marker.active .marker-circle svg path {
+  fill: #322d2a;
+}
+.custom-marker.inactive .marker-circle {
+  background-color: rgba(232, 212, 212, 0.8);
+}
+.custom-marker.inactive .marker-circle svg path {
+  fill: rgba(50, 45, 42, 0.5);
+}
+
+.leaflet-popup-content-wrapper {
+  border-radius: 8px;
+  font-family: "Manrope", sans-serif;
+}
+
+.leaflet-popup-content {
+  margin: 12px 16px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #322d2a;
+}
+
 .timber-projects {
   padding-block: clamp(4rem, 8.33vw, 7.5rem);
   background-color: #0d0d0d;

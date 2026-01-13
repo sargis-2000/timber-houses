@@ -15,6 +15,10 @@
     rel="stylesheet"
     href="./dist/contacts/contacts.css"
   >
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+  >
 </head>
 <body>
   <div class="notification">
@@ -686,6 +690,50 @@
         </ul>
       </div>
     </div>
+
+    <section class="contacts-map">
+      <div class="contacts-map__wrapper">
+        <div class="contacts-map__image">
+          <div id="map"></div>
+        </div>
+
+        <div class="contacts-map__tabs">
+          <div class="contacts-map__tab is-active" data-tab="office" data-lat="55.5318" data-lng="37.3847" data-zoom="15">
+            <div class="contacts-map__tab-info">
+              <span class="contacts-map__tab-title">Офис</span>
+              <span class="contacts-map__tab-address">ул. Кронбургская, д. 7 корп. 5, дер. Губкино, поселение Воскресенское, г. Москва, 108803</span>
+            </div>
+            <div class="contacts-map__tab-hours">
+              <span class="contacts-map__tab-title">Время работы</span>
+              <span class="contacts-map__tab-text">Будни с 9:00 до 20:00<br>Суббота с 10:00 до 18:00, Воскресенье – выходной</span>
+            </div>
+
+          </div>
+
+          <div class="contacts-map__tab" data-tab="showroom" data-lat="54.9558" data-lng="37.3075" data-zoom="15">
+            <div class="contacts-map__tab-info">
+              <span class="contacts-map__tab-title">Выставочный дом, офис продаж</span>
+              <span class="contacts-map__tab-address">тер. дачного потребительского кооператива Вяземские сады 1, участок 1, д. Нижние Велеми, г. Серпухов, Московская обл., 142271</span>
+            </div>
+            <div class="contacts-map__tab-hours">
+              <span class="contacts-map__tab-title">Время работы</span>
+              <span class="contacts-map__tab-text">Будни с 9:00 до 20:00<br>Суббота с 10:00 до 18:00, Воскресенье – выходной</span>
+            </div>
+          </div>
+
+          <div class="contacts-map__tab" data-tab="production" data-lat="58.7104" data-lng="50.1824" data-zoom="13">
+            <div class="contacts-map__tab-info">
+              <span class="contacts-map__tab-title">Производство</span>
+              <span class="contacts-map__tab-address">с.п. Бобинское, стр. 2Ц, Слободской р-н,<br>Кировская обл., 613117</span>
+            </div>
+            <div class="contacts-map__tab-hours">
+              <span class="contacts-map__tab-title">Время работы</span>
+              <span class="contacts-map__tab-text">Будни с 9:00 до 20:00<br>Суббота с 10:00 до 18:00, Воскресенье – выходной</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
     <section class="timber-projects">
       <div class="container">
@@ -1424,6 +1472,7 @@
   </footer>
 
   <script src="./src/js/swiper/swiper-bundle.min.js"></script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script src="./src/js/contacts.js" type="module"></script>
 </body>
 </html>
