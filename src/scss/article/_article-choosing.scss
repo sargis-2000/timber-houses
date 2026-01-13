@@ -48,6 +48,18 @@
       border-right: 1px solid $dark-2-100;
       border-bottom: 1px solid $dark-2-100;
       padding: 24px clamp(1rem, 0.429rem + 1.19vw, 1.5rem);
+      font-weight: 500;
+      font-size: 14px;
+      line-height: 125%;
+      color: $dark-2-600;
+
+      h3 {
+        font-weight: 500;
+        font-size: 16px;
+        line-height: 125%;
+        letter-spacing: -0.02em;
+        color: $dark-2-500;
+      }
 
       div {
         display: flex;
