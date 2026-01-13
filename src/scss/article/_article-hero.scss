@@ -1,0 +1,34 @@
+@use "../variables" as *;
+@use "../mixins/media" as *;
+
+.article-hero {
+  .section-title-big {
+    max-width: 874px;
+    margin-inline: auto;
+    margin-bottom: 24px;
+  }
+
+  .section-text {
+    max-width: 874px;
+    margin-inline: auto;
+    margin-bottom: clamp(1rem, 0.296rem + 3vw, 3rem);
+  }
+
+  &__img-wrapper {
+    position: relative;
+
+    &::before {
+      position: absolute;
+      content: '';
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: radial-gradient(70.55% 100% at 50% 0%, rgba(33, 33, 33, 0) 0%, rgba(33, 33, 33, 0.26) 64.15%, rgba(33, 33, 33, 0.65) 100%);
+    }
+  }
+
+  @include media(1199px) {
+    padding-top: 24px;
+  }
+}
