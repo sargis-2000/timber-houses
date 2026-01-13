@@ -1,0 +1,94 @@
+@use "../variables" as *;
+@use "../mixins/media" as *;
+
+.temperature {
+  &__title {
+    font-weight: 500;
+    font-size: clamp(1.5rem, 0.357rem + 2.38vw, 2.5rem);
+    line-height: 100%;
+    letter-spacing: -0.02em;
+    color: $dark-2-500;
+    margin-bottom: 16px;
+
+    @include media(767px) {
+      padding-inline: 15px;
+    }
+  }
+
+  .container {
+    @include media(767px) {
+      padding-inline: 0;
+    }
+  }
+
+  &__content {
+    max-width: 874px;
+    margin-inline: auto;
+  }
+
+  &__img {
+    @include media(767px) {
+      padding-inline: 15px;
+    }
+  }
+
+  .section-text {
+    margin-bottom: 48px;
+
+    @include media(767px) {
+      padding-inline: 15px;
+    }
+  }
+
+  &__label {
+    font-weight: 500;
+    font-size: clamp(0.875rem, 0.732rem + 0.3vw, 1rem);
+    line-height: 125%;
+    letter-spacing: -0.02em;
+    color: $dark-2-500;
+    margin-top: 32px;
+
+    @include media(767px) {
+      padding-inline: 15px;
+    }
+  }
+
+  &__options {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-weight: 500;
+    font-size: clamp(0.75rem, 0.607rem + 0.3vw, 0.875rem);
+    line-height: 125%;
+    color: $dark-2-600;
+    padding-left: 25px;
+    margin-top: 16px;
+
+    li {
+      list-style: disc;
+    }
+
+    @include media(767px) {
+      padding-inline: 30px;
+    }
+  }
+
+  &__advice {
+    max-width: 736px;
+    font-weight: 500;
+    font-size: clamp(0.875rem, 0.732rem + 0.3vw, 1rem);
+    line-height: 125%;
+    letter-spacing: -0.02em;
+    color: #000;
+    margin-top: 32px;
+
+    @include media(767px) {
+      padding-inline: 15px;
+    }
+  }
+
+  @include media(767px) {
+    padding-top: 32px;
+    padding-bottom: 64px;
+  }
+}

@@ -1,0 +1,33 @@
+@use "../variables" as *;
+@use "../mixins/media" as *;
+
+.conclusion {
+  padding-top: 64px;
+  padding-bottom: clamp(4rem, 8.33vw, 7.5rem);
+
+  &__content {
+    max-width: 874px;
+    margin-inline: auto;
+  }
+
+  h2 {
+    font-weight: 500;
+    font-size: clamp(1.5rem, 0.357rem + 2.38vw, 2.5rem);
+    line-height: 100%;
+    letter-spacing: -0.02em;
+    color: $dark-2-500;
+    margin-bottom: 24px;
+  }
+
+  p {
+    font-weight: 500;
+    font-size: clamp(0.875rem, 0.732rem + 0.3vw, 1rem);
+    line-height: 125%;
+    letter-spacing: -0.02em;
+    color: #000;
+  }
+
+  @include media(767px) {
+    padding-top: 0;
+  }
+}
