@@ -1426,6 +1426,10 @@ input {
   font-size: clamp(1.5rem, 0.357rem + 2.38vw, 2.5rem);
   margin-bottom: 24px;
 }
+.questions.article-questions .article-questions__content {
+  max-width: 864px;
+  margin-inline: auto;
+}
 
 .process {
   padding-bottom: clamp(4rem, 8.33vw, 7.5rem);

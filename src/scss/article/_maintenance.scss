@@ -2,7 +2,7 @@
 @use "../mixins/media" as *;
 
 .maintenance {
-  padding-block: clamp(4rem, 8.33vw, 7.5rem);
+  padding-top: clamp(4rem, 8.33vw, 7.5rem);
 
   &__content {
     max-width: 874px;

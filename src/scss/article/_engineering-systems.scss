@@ -1,0 +1,68 @@
+@use "../variables" as *;
+
+.engineering-systems {
+  padding-top: 64px;
+  padding-bottom: clamp(4rem, 8.33vw, 7.5rem);
+
+  &__content {
+    max-width: 874px;
+    margin-inline: auto;
+  }
+
+  &__title {
+    font-weight: 500;
+    font-size: clamp(1.5rem, 0.357rem + 2.38vw, 2.5rem);
+    line-height: 100%;
+    letter-spacing: -0.02em;
+    color: $dark-2-500;
+    margin-bottom: 16px;
+  }
+
+  .section-text {
+    margin-bottom: 32px;
+  }
+
+  &__list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    margin-bottom: 32px;
+
+    li {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+      font-weight: 500;
+      font-size: clamp(0.75rem, 0.607rem + 0.3vw, 0.875rem);
+      line-height: 125%;
+      color: $dark-2-700;
+      border-right: 1px solid $dark-2-100;
+      border-bottom: 1px solid $dark-2-100;
+      padding: 24px clamp(1rem, 0.429rem + 1.19vw, 1.5rem);
+
+      h3 {
+        font-weight: 500;
+        font-size: clamp(0.75rem, 0.464rem + 0.6vw, 1rem);
+        line-height: 125%;
+        letter-spacing: -0.02em;
+        color: $dark-2-500;
+      }
+
+      &:nth-child(2n) {
+        border-right: 0;
+      }
+
+      &:last-child {
+        border-bottom: 0;
+      }
+    }
+  }
+
+  &__advice {
+    max-width: 577px;
+    font-weight: 500;
+    font-size: clamp(0.875rem, 0.732rem + 0.3vw, 1rem);
+    line-height: 125%;
+    letter-spacing: -0.02em;
+    color: #000;
+  }
+}
