@@ -4,13 +4,17 @@
 .contacts-map {
   &__wrapper {
     display: flex;
+    height: 618px;
+
+    @include media(1199px) {
+      height: unset;
+    }
   }
 
   &__image {
     flex: 1;
     position: relative;
     background-color: #e5e5e5;
-    aspect-ratio: 16 / 9;
 
     #map {
       position: absolute;
@@ -29,6 +33,10 @@
     width: 100%;
     flex-shrink: 0;
     z-index: 2;
+
+    @include media(1199px) {
+      max-width: unset;
+    }
   }
 
   &__tab {
@@ -38,7 +46,7 @@
     gap: 24px;
     padding: 24px;
     background-color: $dark-2-800;
-    border-top: 1px solid $dark-2-600;
+    border-bottom: 1px solid $dark-2-600;
     cursor: pointer;
     transition: background-color 0.3s ease;
     position: relative;
@@ -49,7 +57,7 @@
 
     &.is-active {
       background-color: $dark-2-500;
-      border-top-color: $white;
+      border-bottom-color: $white;
 
       .contacts-map__tab-title {
         color: $white;
@@ -141,10 +149,9 @@
 
     &__tab {
       flex: 0 0 auto;
-      max-width: 323px;
+      width: 323px;
       min-width: 300px;
       border-top: none;
-      border-left: 1px solid $dark-2-600;
 
       &:first-child {
         border-left: none;
@@ -152,6 +159,14 @@
 
       &.is-active {
         border-left-color: $white;
+      }
+
+      @include media(1199px) {
+        width: unset;
+      }
+
+      @include media(970px) {
+        width: 323px;
       }
     }
 
@@ -226,7 +241,6 @@
 
 .leaflet-popup-content-wrapper {
   border-radius: 8px;
-  font-family: 'Manrope', sans-serif;
 }
 
 .leaflet-popup-content {
