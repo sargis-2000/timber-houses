@@ -806,7 +806,7 @@ input {
 }
 
 .hero-slider {
-  margin-bottom: clamp(1rem, 0.648rem + 1.5vw, 2rem);
+  margin-bottom: clamp(1rem, 0.296rem + 3vw, 3rem);
 }
 .hero-slider__btn {
   position: absolute;
@@ -861,7 +861,7 @@ input {
 .hero-desc {
   display: flex;
   gap: 16px;
-  margin-bottom: clamp(1.5rem, 0.929rem + 1.19vw, 2rem);
+  margin-bottom: clamp(1rem, 0.296rem + 3vw, 3rem);
 }
 @media (max-width: 1199px) {
   .hero-desc {
@@ -938,7 +938,7 @@ input {
 .hero-options {
   display: grid;
   grid-template-columns: repeat(8, 1fr);
-  gap: 16px;
+  gap: 8px;
   margin-bottom: clamp(3rem, 0.429rem + 5.36vw, 5.25rem);
 }
 .hero-options li {
@@ -947,7 +947,7 @@ input {
   justify-content: space-between;
   gap: clamp(0.625rem, -5.089rem + 11.9vw, 5.625rem);
   border-right: 1px solid #e6e6e6;
-  padding: 16px;
+  padding: 8px;
   font-weight: 500;
   font-size: 16px;
   line-height: 125%;
