@@ -953,9 +953,8 @@ input {
 }
 @media (hover: hover) {
   .filters__btn:hover {
-    background-color: #202020;
-    border-color: #202020;
-    color: #fff;
+    background-color: #e6e6e6;
+    border-color: #e6e6e6;
     opacity: 1;
   }
 }

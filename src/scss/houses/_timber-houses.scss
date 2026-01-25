@@ -182,9 +182,8 @@
 
     @include hover() {
       &:hover {
-        background-color: $dark-2-500;
-        border-color: $dark-2-500;
-        color: $white;
+        background-color: $dark-2-100;
+        border-color: $dark-2-100;
         opacity: 1;
       }
     }
