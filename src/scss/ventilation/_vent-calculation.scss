@@ -19,12 +19,15 @@
       flex-direction: column;
       justify-content: space-between;
       gap: clamp(1.5rem, -6.071rem + 15.77vw, 8.125rem);
-      font-weight: 500;
-      font-size: 14px;
-      line-height: 125%;
-      color: $dark-2-500;
       border-right: 1px solid $dark-2-100;
       padding: 16px;
+
+      h3 {
+        font-weight: 500;
+        font-size: 14px;
+        line-height: 125%;
+        color: $dark-2-500;
+      }
 
       div {
         display: flex;

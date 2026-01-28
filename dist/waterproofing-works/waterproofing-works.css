@@ -25,12 +25,7 @@ aside, nav, footer, header, section, main {
   display: block;
 }
 
-h1, h2, h3, h4, h5, h6, p {
-  font-size: inherit;
-  font-weight: inherit;
-}
-
-ul, ol, li {
+.list-none ul, .list-none ol, .list-none li {
   list-style: none;
 }
 
@@ -367,6 +362,7 @@ input {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
+  gap: 16px;
   max-width: 652px;
   margin-left: auto;
   padding: 40px;
@@ -1218,6 +1214,7 @@ input {
   flex-shrink: 0;
 }
 .services-types__row h3 {
+  font-weight: 500;
   font-size: clamp(1.5rem, 0.357rem + 2.38vw, 2.5rem);
   line-height: 100%;
   letter-spacing: -0.02em;

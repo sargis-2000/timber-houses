@@ -24,10 +24,13 @@
       gap: clamp(1.5rem, -6.071rem + 15.77vw, 8.125rem);
       padding: 16px;
       border-right: 1px solid $dark-2-100;
-      font-weight: 500;
-      font-size: clamp(0.75rem, 0.607rem + 0.3vw, 0.875rem);
-      line-height: 125%;
-      color: $dark-2-500;
+
+      h3 {
+        font-weight: 500;
+        font-size: clamp(0.75rem, 0.607rem + 0.3vw, 0.875rem);
+        line-height: 125%;
+        color: $dark-2-500;
+      }
 
       div {
         display: flex;

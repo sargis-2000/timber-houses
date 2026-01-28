@@ -25,12 +25,7 @@ aside, nav, footer, header, section, main {
   display: block;
 }
 
-h1, h2, h3, h4, h5, h6, p {
-  font-size: inherit;
-  font-weight: inherit;
-}
-
-ul, ol, li {
+.list-none ul, .list-none ol, .list-none li {
   list-style: none;
 }
 
@@ -367,6 +362,7 @@ input {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
+  gap: 16px;
   max-width: 652px;
   margin-left: auto;
   padding: 40px;
@@ -1352,10 +1348,6 @@ input {
   gap: clamp(2.375rem, -4.196rem + 13.69vw, 8.125rem);
   padding: 16px;
   border-right: 1px solid #e6e6e6;
-  font-weight: 500;
-  font-size: clamp(0.75rem, 0.607rem + 0.3vw, 0.875rem);
-  line-height: 125%;
-  color: #202020;
 }
 .system-install__list li div {
   display: flex;
@@ -1364,6 +1356,12 @@ input {
 }
 .system-install__list li div span {
   color: #999;
+}
+.system-install__list li h3 {
+  font-weight: 500;
+  font-size: clamp(0.75rem, 0.607rem + 0.3vw, 0.875rem);
+  line-height: 125%;
+  color: #202020;
 }
 .system-install__list li:last-child {
   border-right: 0;

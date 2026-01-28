@@ -25,12 +25,7 @@ aside, nav, footer, header, section, main {
   display: block;
 }
 
-h1, h2, h3, h4, h5, h6, p {
-  font-size: inherit;
-  font-weight: inherit;
-}
-
-ul, ol, li {
+.list-none ul, .list-none ol, .list-none li {
   list-style: none;
 }
 
@@ -367,6 +362,7 @@ input {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
+  gap: 16px;
   max-width: 652px;
   margin-left: auto;
   padding: 40px;
@@ -1555,6 +1551,8 @@ input {
   justify-content: space-between;
   align-items: center;
   gap: 16px;
+}
+.benefits__list li h3 {
   font-weight: 500;
   font-size: clamp(0.875rem, 0.732rem + 0.3vw, 1rem);
   line-height: 125%;
@@ -1569,9 +1567,6 @@ input {
 }
 .benefits__list li:first-child {
   padding-left: 0;
-}
-.benefits__list li:nth-child(2n) {
-  border-right: 0;
 }
 @media (max-width: 1199px) {
   .benefits__list li:nth-child(2n) {

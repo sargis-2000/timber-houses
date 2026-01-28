@@ -21,10 +21,13 @@
       gap: clamp(1.5rem, -6.643rem + 16.96vw, 8.625rem);
       border-right: 1px solid $dark-2-100;
       padding: 16px;
-      font-weight: 500;
-      font-size: 14px;
-      line-height: 125%;
-      color: $dark-2-500;
+
+      h3 {
+        font-weight: 500;
+        font-size: 14px;
+        line-height: 125%;
+        color: $dark-2-500;
+      }
 
       &:last-child {
         border-right: 0;

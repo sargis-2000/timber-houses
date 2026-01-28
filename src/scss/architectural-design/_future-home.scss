@@ -25,6 +25,11 @@
       border-right: 1px solid $dark-2-100;
       padding: 16px;
 
+      h3 {
+        font-weight: inherit;
+        font-size: inherit;
+      }
+
       div {
         display: flex;
         flex-direction: column;
