@@ -17,6 +17,10 @@
   >
   <link
     rel="stylesheet"
+    href="./dist/fancybox.css"
+  >
+  <link
+    rel="stylesheet"
     href="./dist/contacts/contacts.css"
   >
 </head>
@@ -553,41 +557,45 @@
             </h2>
 
             <div>
-              <picture>
-                <source
-                  media="(max-width: 767px)"
-                  srcset="/images/contacts-certificates/img-mobile.png"
-                >
-                <source
-                  media="(max-width: 1199px)"
-                  srcset="/images/contacts-certificates/img-tablet.png"
-                >
-                <img
-                  src="/images/contacts-certificates/img.png"
-                  alt="img"
-                  width="318"
-                  height="446"
-                  loading="lazy"
-                >
-              </picture>
+              <a href="/images/contacts-certificates/img.png" data-fancybox="certificate">
+                <picture>
+                  <source
+                    media="(max-width: 767px)"
+                    srcset="/images/contacts-certificates/img-mobile.png"
+                  >
+                  <source
+                    media="(max-width: 1199px)"
+                    srcset="/images/contacts-certificates/img-tablet.png"
+                  >
+                  <img
+                    src="/images/contacts-certificates/img.png"
+                    alt="img"
+                    width="318"
+                    height="446"
+                    loading="lazy"
+                  >
+                </picture>
+              </a>
 
-              <picture>
-                <source
-                  media="(max-width: 767px)"
-                  srcset="/images/contacts-certificates/img2-mobile.png"
-                >
-                <source
-                  media="(max-width: 1199px)"
-                  srcset="/images/contacts-certificates/img2-tablet.png"
-                >
-                <img
-                  src="/images/contacts-certificates/img2.png"
-                  alt="img"
-                  width="318"
-                  height="446"
-                  loading="lazy"
-                >
-              </picture>
+              <a href="/images/contacts-certificates/img2.png" data-fancybox="certificate">
+                <picture>
+                  <source
+                    media="(max-width: 767px)"
+                    srcset="/images/contacts-certificates/img2-mobile.png"
+                  >
+                  <source
+                    media="(max-width: 1199px)"
+                    srcset="/images/contacts-certificates/img2-tablet.png"
+                  >
+                  <img
+                    src="/images/contacts-certificates/img2.png"
+                    alt="img"
+                    width="318"
+                    height="446"
+                    loading="lazy"
+                  >
+                </picture>
+              </a>
             </div>
           </li>
         </ul>
@@ -1425,6 +1433,7 @@
   </div>
 
   <script src="./src/js/swiper/swiper-bundle.min.js"></script>
+  <script src="./src/js/fancybox/fancybox.umd.js"></script>
   <script src="./src/js/leaflet/leaflet.js"></script>
   <script src="./src/js/contacts.js" type="module"></script>
 </body>
