@@ -7,6 +7,7 @@ import { feedbacksSlider } from "./modules/feedbacks-slider.js"
 import { videoModal } from "./modules/video-modal.js"
 import { customSelect } from "./modules/custom-select.js"
 import { setHeaderActive } from "./modules/set-header-active.js"
+import { hideApplicationModal } from "./modules/hide-application-modal.js"
 
 projectCalcModal()
 menu()
@@ -17,3 +18,4 @@ feedbacksSlider()
 videoModal()
 customSelect()
 setHeaderActive()
+hideApplicationModal()

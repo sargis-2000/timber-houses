@@ -337,6 +337,51 @@ input {
   color: #b3b3b3;
 }
 
+.modal-close {
+  display: none;
+  position: relative;
+  width: 52px;
+  height: 52px;
+  border-radius: 100%;
+  background-color: #fff;
+  align-self: center;
+  flex-shrink: 0;
+}
+.modal-close::before {
+  position: absolute;
+  content: "";
+  width: 32px;
+  height: 2px;
+  left: 50%;
+  translate: -50%;
+  transform: rotate(-45deg);
+  background-color: #202020;
+}
+.modal-close::after {
+  position: absolute;
+  content: "";
+  width: 32px;
+  height: 2px;
+  right: 50%;
+  translate: 50%;
+  transform: rotate(45deg);
+  background-color: #202020;
+}
+@media (max-width: 650px) {
+  .modal-close {
+    display: block;
+  }
+}
+
+.error-message {
+  display: none;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 125%;
+  color: #ff383c;
+  margin-top: 8px;
+}
+
 .menu {
   position: fixed;
   top: 128px;
@@ -426,12 +471,21 @@ input {
   opacity: 0;
   visibility: hidden;
 }
+.project-calc .container {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  height: 100%;
+}
+@media (max-width: 650px) {
+  .project-calc .container {
+    margin: auto;
+    height: unset;
+  }
+}
 .project-calc.has-fixed {
   top: 80px;
   height: calc(100% - 80px);
-}
-.project-calc .container {
-  height: 100%;
 }
 .project-calc.active {
   opacity: unset;
@@ -463,6 +517,9 @@ input {
   flex: 1;
   margin-bottom: 0;
 }
+.project-calc__inner label:has(input:focus:invalid) .error-message {
+  display: block;
+}
 @media (max-width: 920px) {
   .project-calc__inner label {
     flex: unset;
@@ -477,11 +534,11 @@ input {
   font-weight: 500;
   line-height: 120%;
   letter-spacing: -0.02em;
-  color: #666;
+  color: #202020;
 }
 .project-calc__inner input[type=text]::placeholder,
 .project-calc__inner input[type=tel]::placeholder {
-  color: #666;
+  color: #999;
 }
 .project-calc__inner input[type=text]:focus,
 .project-calc__inner input[type=tel]:focus {
@@ -501,8 +558,15 @@ input {
 .project-calc__inner button[type=submit]:hover {
   background-color: #4d4d4d;
 }
+@media (max-width: 650px) {
+  .project-calc__inner {
+    min-height: 612px;
+    padding: 32px 16px;
+  }
+}
 .project-calc__title {
   max-width: 703px;
+  font-size: clamp(1.5rem, 0.972rem + 2.25vw, 3rem);
   color: #202020;
 }
 .project-calc__link {
@@ -524,9 +588,18 @@ input {
   gap: 4px;
 }
 @media (max-width: 650px) {
+  .project-calc__social {
+    display: none;
+  }
+}
+@media (max-width: 650px) {
   .project-calc {
+    display: flex;
+    flex-direction: column;
     top: 60px;
     height: calc(100% - 60px);
+    overflow-y: auto;
+    padding-block: 15px;
   }
 }
 
@@ -2277,6 +2350,9 @@ input {
 }
 .contacts form ul li {
   flex: 1;
+}
+.contacts form ul li:has(input:focus:invalid) .error-message {
+  display: block;
 }
 @media (max-width: 1199px) {
   .contacts form ul {

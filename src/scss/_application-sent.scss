@@ -1,0 +1,56 @@
+@use "./variables" as *;
+@use "./mixins/media" as *;
+
+.application-sent {
+  display: flex;
+  flex-direction: column;
+  position: fixed;
+  top: 128px;
+  left: 0;
+  width: 100%;
+  height: calc(100% - 128px);
+  padding: 24px;
+  backdrop-filter: blur(6px);
+  background: rgba(32, 32, 32, 0.65);
+  z-index: 20;
+  transition: .2s;
+
+  &__inner {
+    width: 100%;
+    max-width: 900px;
+    padding: 40px;
+    background-color: $white;
+    margin: auto;
+    text-align: center;
+
+    p {
+      font-weight: 500;
+      font-size: clamp(1.5rem, 0.972rem + 2.25vw, 3rem);
+      line-height: 105%;
+      letter-spacing: -0.03em;
+      text-align: center;
+      color: $dark-2-500;
+      margin-top: 16px;
+      margin-bottom: 48px;
+    }
+  }
+
+  &.has-fixed {
+    top: 80px;
+    height: calc(100% - 80px);
+  }
+
+  &--hidden {
+    opacity: 0;
+    visibility: hidden;
+  }
+
+  @include media(767px) {
+    padding: 16px;
+  }
+
+  @include media(650px) {
+    top: 60px;
+    height: calc(100% - 60px);
+  }
+}

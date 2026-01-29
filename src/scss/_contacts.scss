@@ -22,6 +22,10 @@
 
       li {
         flex: 1;
+
+        &:has(input:focus:invalid) .error-message {
+          display: block;
+        }
       }
 
       @include media(1199px) {
