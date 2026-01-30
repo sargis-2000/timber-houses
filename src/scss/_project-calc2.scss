@@ -1,0 +1,165 @@
+@use "./variables" as *;
+@use "./mixins/media" as *;
+
+.project-calc2 {
+  position: fixed;
+  top: 128px;
+  left: 0;
+  width: 100%;
+  height: calc(100% - 128px);
+  backdrop-filter: blur(6px);
+  background: rgba(32, 32, 32, 0.65);
+  z-index: 10;
+  padding-block: 24px;
+  transition: .2s;
+  opacity: 0;
+  visibility: hidden;
+
+  .container {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    height: 100%;
+
+    @include media(650px) {
+      margin: auto;
+      height: unset;
+    }
+  }
+
+  &.has-fixed {
+    top: 80px;
+    height: calc(100% - 80px);
+  }
+
+  &.active {
+    opacity: unset;
+    visibility: unset;
+  }
+
+  &__inner {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 10px;
+    background-color: $white;
+    height: 100%;
+    padding: clamp(1.5rem, 0.546rem + 4.07vw, 2.5rem);
+    overflow-y: auto;
+
+    // Стилизация формы через родительский блок
+    form {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 48px;
+
+      @include media(1199px) {
+        grid-template-columns: repeat(1, 1fr);
+      }
+    }
+
+    label {
+      flex: 1;
+      margin-bottom: 0;
+
+      &[for="project2-message"] {
+        grid-column: span 2;
+
+        @include media(1199px) {
+          grid-column: unset;
+        }
+      }
+
+      &:has(input:focus:invalid) .error-message {
+        display: block;
+      }
+
+      @include media(920px) {
+        flex: unset;
+      }
+    }
+
+    input[type="text"],
+    input[type="tel"] {
+      width: 100%;
+      padding-bottom: 16px;
+      border-bottom: 1px solid $dark-2-600;
+      font-size: 24px;
+      font-weight: 500;
+      line-height: 120%;
+      letter-spacing: -0.02em;
+      color: $dark-2-500;
+
+      &::placeholder {
+        color: $dark-2-400;
+      }
+
+      &:focus {
+        border-color: $dark-2-500;
+      }
+    }
+
+    button[type="submit"] {
+      max-width: 176px;
+      border: none;
+      background-color: $dark-2-500;
+      color: $white;
+      font-weight: 500;
+      font-size: 14px;
+      line-height: 125%;
+      padding: 19px 24px;
+      border-radius: 100px;
+      transition: .2s;
+
+      &:hover {
+        background-color: $dark-2-700;
+      }
+    }
+
+    @include media(650px) {
+      min-height: 612px;
+      padding: 32px 16px;
+    }
+  }
+
+  &__title {
+    max-width: 703px;
+    font-size: clamp(1.5rem, 0.972rem + 2.25vw, 3rem);
+    color: $dark-2-500;
+  }
+
+  &__link {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 56px;
+    height: 56px;
+    border-radius: 100px;
+    background-color: $dark-2-100;
+    color: $dark-2-400;
+
+    &:hover {
+      background-color: darken($dark-2-100, 10%);
+      opacity: 1;
+    }
+  }
+
+  &__social {
+    display: flex;
+    gap: 4px;
+
+    @include media(650px) {
+      display: none;
+    }
+  }
+
+  @include media(650px) {
+    display: flex;
+    flex-direction: column;
+    top: 60px;
+    height: calc(100% - 60px);
+    overflow-y: auto;
+    padding-block: 15px;
+  }
+}
+

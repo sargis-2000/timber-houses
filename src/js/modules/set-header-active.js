@@ -7,14 +7,14 @@ export function setHeaderActive() {
   // Блок меню (фиксируется при скролле)
   const menu = document.querySelector('.menu')
 
-  // Модальное окно / блок калькулятора проекта
+  // Модальное окно
   // которому тоже нужно поведение fixed
-  const projectCalcModal = document.querySelector('.project-calc')
+  const modals = document.querySelectorAll('.modal')
 
   const applicationSentModal = document.querySelector('.application-sent')
 
   // Если хотя бы один элемент не найден — выходим из функции
-  if (!header || !menu || !projectCalcModal || !applicationSentModal) return
+  if (!header || !menu || !modals.length || !applicationSentModal) return
 
   // Функция проверки положения страницы
   function toggle() {
@@ -28,7 +28,9 @@ export function setHeaderActive() {
     menu.classList.toggle('has-fixed', isActive)
 
     // Фиксируем калькулятор проекта при скролле
-    projectCalcModal.classList.toggle('has-fixed', isActive && mq)
+    modals.forEach(modal => {
+      modal.classList.toggle('has-fixed', isActive && mq)
+    })
 
     applicationSentModal.classList.toggle('has-fixed', isActive && mq)
   }
