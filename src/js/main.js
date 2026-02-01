@@ -8,6 +8,7 @@ import { customSelect } from "./modules/custom-select.js"
 import { setHeaderActive } from "./modules/set-header-active.js"
 import { hideApplicationModal } from "./modules/hide-application-modal.js"
 import { modal } from "./modules/modal.js"
+import { projectsGeography } from "./modules/projects-geography.js"
 
 modal()
 menu()
@@ -19,3 +20,4 @@ videoModal()
 customSelect()
 setHeaderActive()
 hideApplicationModal()
+projectsGeography()

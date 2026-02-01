@@ -1956,26 +1956,58 @@
       </div>
     </section>
 
-<!--    <section class="projects-geography">-->
-<!--      <div class="container">-->
-<!--        <h2 class="section-title">-->
-<!--          География проектов-->
-<!--        </h2>-->
+    <section class="projects-geography">
+      <div class="container">
+        <div class="projects-geography__header">
+          <h2 class="section-title">
+            География проектов
+          </h2>
+        </div>
 
-<!--        <img-->
-<!--          src="/images/projects-geography/map.png"-->
-<!--          alt="map"-->
-<!--          width="1293"-->
-<!--          height="781"-->
-<!--        >-->
-<!--      </div>-->
-
-<!--      <div class="projects-geography__slider swiper">-->
-<!--        <div class="swiper-wrapper">-->
-
-<!--        </div>-->
-<!--      </div>-->
-<!--    </section>-->
+        <div class="projects-geography__map-wrapper">
+          <div class="projects-geography__map-svg" id="russia-map">
+            <!-- SVG будет загружен через JavaScript -->
+          </div>
+          
+          <!-- Popup карточка проекта -->
+          <div class="projects-geography__popup" id="region-popup">
+            <button class="projects-geography__popup-close" aria-label="Закрыть"></button>
+            <div class="projects-geography__popup-header">
+              <span class="projects-geography__popup-region">Амурская область</span>
+              <div class="projects-geography__popup-counter">
+                <span class="projects-geography__popup-current">1</span>
+                <span class="projects-geography__popup-sep">/</span>
+                <span class="projects-geography__popup-total">15</span>
+              </div>
+            </div>
+            <div class="projects-geography__popup-image">
+              <img src="images/home-projects/img.jpg" alt="Проект дома">
+              <div class="projects-geography__popup-nav">
+                <button class="projects-geography__popup-arrow projects-geography__popup-arrow--prev" aria-label="Предыдущий">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                    <path d="M15 18l-6-6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </button>
+                <button class="projects-geography__popup-arrow projects-geography__popup-arrow--next" aria-label="Следующий">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                    <path d="M9 18l6-6-6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </button>
+              </div>
+              <div class="projects-geography__popup-bottom">
+                <div class="projects-geography__popup-info">
+                  <span class="projects-geography__popup-title">Проект Комо</span>
+                  <span class="projects-geography__popup-area">Площадь: <strong>551.93 м2</strong></span>
+                </div>
+                <a href="house-card.html" class="projects-geography__popup-btn">
+                  Смотреть проект
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
     <section class="advantages">
       <div class="container">

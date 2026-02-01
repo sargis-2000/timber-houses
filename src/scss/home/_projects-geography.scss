@@ -1,3 +1,296 @@
-.projects-geography {
+@use "../variables" as *;
+@use "../mixins/media" as *;
+@use "../mixins/hover" as *;
 
+.projects-geography {
+  padding-block: 80px;
+  overflow: hidden;
+
+  @include media(767px) {
+    padding-top: 60px;
+    padding-bottom: 0;
+  }
+
+  &__title {
+    margin-bottom: 40px;
+
+    @include media(767px) {
+      margin-bottom: 24px;
+    }
+  }
+
+  &__map-wrapper {
+    position: relative;
+    margin-top: 10px;
+
+    @include media(991px) {
+      display: flex;
+      align-items: flex-start;
+      gap: 20px;
+    }
+
+    @include media(767px) {
+      display: block;
+    }
+  }
+
+  &__map-svg,
+  #russia-map {
+    display: block;
+    width: 100%;
+    height: auto;
+
+    @include media(991px) {
+      flex: 1;
+      min-width: 0;
+    }
+
+    svg {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+  }
+
+  // Popup карточка проекта
+  &__popup {
+    position: absolute;
+    width: 375px;
+    background: #0d0d0d;
+    border-radius: 8px;
+    overflow: visible;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s, visibility 0.3s;
+    z-index: 20;
+    pointer-events: none;
+
+    &.active {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+    }
+
+    // Стрелка снизу popup - всегда по центру
+    &::after {
+      content: '';
+      position: absolute;
+      bottom: -12px;
+      left: 50%;
+      transform: translateX(-50%);
+      border-left: 12px solid transparent;
+      border-right: 12px solid transparent;
+      border-top: 12px solid #0d0d0d;
+    }
+
+    // На планшете - статичный блок справа от карты
+    @include media(991px) {
+      position: static;
+      flex-shrink: 0;
+      width: 320px;
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+
+      // Скрываем стрелку на планшете
+      &::after {
+        display: none;
+      }
+    }
+
+    // На телефоне - статичный блок под картой
+    @include media(767px) {
+      position: static;
+      width: calc(100% + 32px);
+      margin-top: 24px;
+      margin-left: -16px;
+      margin-right: -16px;
+      border-radius: 0;
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+    }
+  }
+
+  // Кнопка закрытия popup (для планшетов, не для мобильных)
+  &__popup-close {
+    display: none;
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    width: 32px;
+    height: 32px;
+    background: rgba(255, 255, 255, 0.2);
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    z-index: 5;
+
+    &::before,
+    &::after {
+      content: '';
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 16px;
+      height: 2px;
+      background: $white;
+    }
+
+    &::before {
+      transform: translate(-50%, -50%) rotate(45deg);
+    }
+
+    &::after {
+      transform: translate(-50%, -50%) rotate(-45deg);
+    }
+
+    // Кнопка закрытия не нужна - popup всегда виден на планшете и мобильном
+  }
+
+  &__popup-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    background: #0d0d0d;
+  }
+
+  &__popup-region {
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 18px;
+    color: $white;
+  }
+
+  &__popup-counter {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+  }
+
+  &__popup-current,
+  &__popup-sep,
+  &__popup-total {
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 18px;
+    color: #cccccc;
+  }
+
+  &__popup-image {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 375 / 332;
+    border-radius: 0 0 8px 8px;
+    overflow: hidden;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    @include media(767px) {
+      aspect-ratio: 4 / 3;
+      border-radius: 0;
+    }
+  }
+
+  &__popup-nav {
+    position: absolute;
+    top: 50%;
+    left: 16px;
+    right: 16px;
+    transform: translateY(-50%);
+    display: flex;
+    justify-content: space-between;
+    pointer-events: none;
+  }
+
+  &__popup-arrow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    background: rgba(0, 0, 0, 0.5);
+    border-radius: 50%;
+    border: none;
+    cursor: pointer;
+    pointer-events: auto;
+    transition: background 0.3s;
+    color: $white;
+
+    @include hover() {
+      &:hover {
+        background: rgba(0, 0, 0, 0.7);
+      }
+    }
+
+    svg {
+      width: 24px;
+      height: 24px;
+    }
+  }
+
+  &__popup-bottom {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 9px 16px 16px;
+    background: linear-gradient(180deg, rgba(13, 13, 13, 0) 0%, rgba(13, 13, 13, 0.8) 100%);
+  }
+
+  &__popup-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  &__popup-title {
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 20px;
+    letter-spacing: -0.32px;
+    color: $white;
+  }
+
+  &__popup-area {
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 17.5px;
+    color: #e6e6e6;
+
+    strong {
+      color: $white;
+    }
+  }
+
+  &__popup-btn {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    padding: 12px 16px;
+    background: $white;
+    border-radius: 100px;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 17.5px;
+    color: #202020;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: background 0.3s;
+
+    @include hover() {
+      &:hover {
+        background: #f0f0f0;
+      }
+    }
+  }
 }

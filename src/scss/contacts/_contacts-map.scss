@@ -231,20 +231,20 @@
   }
 
   &.inactive .marker-circle {
-    background-color: rgba(#E8D4D4, 0.8);
+    background-color: rgba(#c9a227, 0.6);
 
     svg path {
-      fill: rgba($dark-500, 0.5);
+      fill: $white;
     }
   }
 }
 
-.leaflet-popup-content-wrapper {
+// Стили для Yandex Maps balloon
+.ymaps-2-1-79-balloon {
   border-radius: 8px;
 }
 
-.leaflet-popup-content {
-  margin: 12px 16px;
+.ymaps-2-1-79-balloon__content {
   font-size: 14px;
   font-weight: 500;
   color: $dark-500;

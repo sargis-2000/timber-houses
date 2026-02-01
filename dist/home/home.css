@@ -2961,6 +2961,269 @@ input {
   }
 }
 
+.projects-geography {
+  padding-block: 80px;
+  overflow: hidden;
+}
+@media (max-width: 767px) {
+  .projects-geography {
+    padding-top: 60px;
+    padding-bottom: 0;
+  }
+}
+.projects-geography__title {
+  margin-bottom: 40px;
+}
+@media (max-width: 767px) {
+  .projects-geography__title {
+    margin-bottom: 24px;
+  }
+}
+.projects-geography__map-wrapper {
+  position: relative;
+  margin-top: 10px;
+}
+@media (max-width: 991px) {
+  .projects-geography__map-wrapper {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+  }
+}
+@media (max-width: 767px) {
+  .projects-geography__map-wrapper {
+    display: block;
+  }
+}
+.projects-geography__map-svg,
+.projects-geography #russia-map {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+@media (max-width: 991px) {
+  .projects-geography__map-svg,
+  .projects-geography #russia-map {
+    flex: 1;
+    min-width: 0;
+  }
+}
+.projects-geography__map-svg svg,
+.projects-geography #russia-map svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.projects-geography__popup {
+  position: absolute;
+  width: 375px;
+  background: #0d0d0d;
+  border-radius: 8px;
+  overflow: visible;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s, visibility 0.3s;
+  z-index: 20;
+  pointer-events: none;
+}
+.projects-geography__popup.active {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+.projects-geography__popup::after {
+  content: "";
+  position: absolute;
+  bottom: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-left: 12px solid transparent;
+  border-right: 12px solid transparent;
+  border-top: 12px solid #0d0d0d;
+}
+@media (max-width: 991px) {
+  .projects-geography__popup {
+    position: static;
+    flex-shrink: 0;
+    width: 320px;
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+  }
+  .projects-geography__popup::after {
+    display: none;
+  }
+}
+@media (max-width: 767px) {
+  .projects-geography__popup {
+    position: static;
+    width: calc(100% + 32px);
+    margin-top: 24px;
+    margin-left: -16px;
+    margin-right: -16px;
+    border-radius: 0;
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+  }
+}
+.projects-geography__popup-close {
+  display: none;
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 32px;
+  height: 32px;
+  background: rgba(255, 255, 255, 0.2);
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  z-index: 5;
+}
+.projects-geography__popup-close::before, .projects-geography__popup-close::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 16px;
+  height: 2px;
+  background: #fff;
+}
+.projects-geography__popup-close::before {
+  transform: translate(-50%, -50%) rotate(45deg);
+}
+.projects-geography__popup-close::after {
+  transform: translate(-50%, -50%) rotate(-45deg);
+}
+.projects-geography__popup-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  background: #0d0d0d;
+}
+.projects-geography__popup-region {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 18px;
+  color: #fff;
+}
+.projects-geography__popup-counter {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.projects-geography__popup-current, .projects-geography__popup-sep, .projects-geography__popup-total {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 18px;
+  color: #cccccc;
+}
+.projects-geography__popup-image {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 375/332;
+  border-radius: 0 0 8px 8px;
+  overflow: hidden;
+}
+.projects-geography__popup-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+@media (max-width: 767px) {
+  .projects-geography__popup-image {
+    aspect-ratio: 4/3;
+    border-radius: 0;
+  }
+}
+.projects-geography__popup-nav {
+  position: absolute;
+  top: 50%;
+  left: 16px;
+  right: 16px;
+  transform: translateY(-50%);
+  display: flex;
+  justify-content: space-between;
+  pointer-events: none;
+}
+.projects-geography__popup-arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  background: rgba(0, 0, 0, 0.5);
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  pointer-events: auto;
+  transition: background 0.3s;
+  color: #fff;
+}
+@media (hover: hover) {
+  .projects-geography__popup-arrow:hover {
+    background: rgba(0, 0, 0, 0.7);
+  }
+}
+.projects-geography__popup-arrow svg {
+  width: 24px;
+  height: 24px;
+}
+.projects-geography__popup-bottom {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 9px 16px 16px;
+  background: linear-gradient(180deg, rgba(13, 13, 13, 0) 0%, rgba(13, 13, 13, 0.8) 100%);
+}
+.projects-geography__popup-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.projects-geography__popup-title {
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 20px;
+  letter-spacing: -0.32px;
+  color: #fff;
+}
+.projects-geography__popup-area {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 17.5px;
+  color: #e6e6e6;
+}
+.projects-geography__popup-area strong {
+  color: #fff;
+}
+.projects-geography__popup-btn {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 12px 16px;
+  background: #fff;
+  border-radius: 100px;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 17.5px;
+  color: #202020;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background 0.3s;
+}
+@media (hover: hover) {
+  .projects-geography__popup-btn:hover {
+    background: #f0f0f0;
+  }
+}
+
 .advantages {
   padding-block: clamp(4rem, 8.33vw, 7.5rem);
   background-color: #0e0c0c;
