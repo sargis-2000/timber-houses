@@ -100,15 +100,13 @@
       overflow: hidden;
       -webkit-box-orient: vertical;
       -webkit-line-clamp: 3;
-      min-height: 62px;
+      min-height: 64px;
       max-width: unset;
       grid-column: span 2;
       margin-bottom: 24px;
 
       &.active {
-        display: initial;
-        overflow: visible;
-        min-height: unset;
+        -webkit-line-clamp: unset;
       }
     }
 
